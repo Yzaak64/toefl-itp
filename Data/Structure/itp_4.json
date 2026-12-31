@@ -1,0 +1,199 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 1,
+   "question": "The Mississippi River ___ into the Gulf of Mexico south of New Orleans.",
+   "options": [
+    "A. to empty",
+    "B. empties",
+    "C. which empties",
+    "D. emptying"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El sujeto \"River\" necesita un verbo conjugado: \"empties\"."
+  },
+  {
+   "id": 2,
+   "skill": 2,
+   "question": "Because of the thick fog over the harbor, ___ was delayed for several hours.",
+   "options": [
+    "A. for the ship's departure",
+    "B. the ship departed",
+    "C. the ship's departure",
+    "D. when the ship departed"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Fog\" y \"harbor\" son objetos de preposición. Falta el sujeto de \"was delayed\"."
+  },
+  {
+   "id": 3,
+   "skill": 3,
+   "question": "Quartz, ___, is found in nearly every type of rock.",
+   "options": [
+    "A. one of the most common minerals",
+    "B. it is one of the most common minerals",
+    "C. is one of the most common minerals",
+    "D. one of the most common minerals is"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Entre comas va una aposición, sin verbo conjugado."
+  },
+  {
+   "id": 4,
+   "skill": 6,
+   "question": "The female cuckoo does not build a nest, ___ in the nests of other birds.",
+   "options": [
+    "A. her eggs laying",
+    "B. but she lays her eggs",
+    "C. she lays her eggs",
+    "D. lays her eggs"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Dos cláusulas completas se unen con conector: \"but she lays\"."
+  },
+  {
+   "id": 5,
+   "skill": 5,
+   "question": "The paintings ___ on the walls of the cave are about seventeen thousand years old.",
+   "options": [
+    "A. discovered",
+    "B. were discovered",
+    "C. they discovered",
+    "D. that discovered"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "El verbo principal es \"are\". \"Discovered\" es participio usado como adjetivo."
+  },
+  {
+   "id": 6,
+   "skill": 7,
+   "question": "___ rises, it expands and becomes cooler.",
+   "options": [
+    "A. Warm air",
+    "B. Warm air that",
+    "C. The warm air which",
+    "D. As warm air"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Falta un conector de tiempo que una las dos cláusulas: \"As warm air rises\"."
+  },
+  {
+   "id": 7,
+   "skill": 12,
+   "question": "The heart is an organ ___ blood to every part of the body.",
+   "options": [
+    "A. pumps",
+    "B. it pumps",
+    "C. that it pumps",
+    "D. that pumps"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"That\" conecta y es el sujeto de \"pumps\"."
+  },
+  {
+   "id": 8,
+   "skill": 9,
+   "question": "Scientists have not yet determined ___ certain species of whales strand themselves on beaches.",
+   "options": [
+    "A. of",
+    "B. which",
+    "C. why",
+    "D. what"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Why\" introduce la cláusula completa que es objeto de \"determined\"."
+  },
+  {
+   "id": 9,
+   "skill": 16,
+   "question": "At the northern end of the island ___ a lighthouse that has guided ships since 1820.",
+   "options": [
+    "A. which stands",
+    "B. standing",
+    "C. it stands",
+    "D. stands"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Lugar al inicio: verbo + sujeto, sin \"it\"."
+  },
+  {
+   "id": 10,
+   "skill": 11,
+   "question": "The language ___ the ancient Etruscans spoke has never been fully understood.",
+   "options": [
+    "A. whose",
+    "B. it",
+    "C. when",
+    "D. that"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"That\" conecta y es objeto de \"spoke\"."
+  },
+  {
+   "id": 11,
+   "skill": 13,
+   "question": "Bridges ___ of steel can span much greater distances than stone bridges.",
+   "options": [
+    "A. which constructed",
+    "B. they are constructed",
+    "C. constructed",
+    "D. are constructed"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Reducción de \"which are constructed\": se omiten el conector y \"be\"."
+  },
+  {
+   "id": 12,
+   "skill": 4,
+   "question": "Tides, ___ mainly by the gravitational pull of the Moon, occur twice a day in most places.",
+   "options": [
+    "A. are caused",
+    "B. caused",
+    "C. which cause",
+    "D. they are caused"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El verbo principal es \"occur\". Hace falta un participio pasado sin \"be\"."
+  },
+  {
+   "id": 13,
+   "skill": 10,
+   "question": "___ makes the platypus so unusual is that it lays eggs although it is a mammal.",
+   "options": [
+    "A. What",
+    "B. That",
+    "C. It",
+    "D. Which it"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"What\" es el sujeto de \"makes\" y toda la cláusula es sujeto de \"is\"."
+  },
+  {
+   "id": 14,
+   "skill": 17,
+   "question": "Only after 1945 ___ widely available to the general public.",
+   "options": [
+    "A. penicillin did become",
+    "B. did penicillin become",
+    "C. became penicillin",
+    "D. penicillin became"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Only\" + tiempo al inicio exige inversión con auxiliar."
+  },
+  {
+   "id": 15,
+   "skill": 18,
+   "question": "___ more accurate instruments, the astronomers would have identified the planet years earlier.",
+   "options": [
+    "A. Had they possessed",
+    "B. They had possessed",
+    "C. If they possessed",
+    "D. Possessed they"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Had they possessed\" = \"If they had possessed\"."
+  }
+ ]
+}

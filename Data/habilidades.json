@@ -1,0 +1,490 @@
+{
+ "Estructura": {
+  "1": {
+   "titulo": "Asegúrate de que la oración tenga sujeto y verbo",
+   "ancla_html": "#habilidad-1-asegurate-de-que-la-oracion-tenga-sujeto-y-verbo",
+   "explicacion": "Cada oración en inglés debe tener un sujeto y un verbo. Los errores más comunes son falta de sujeto, falta de verbo, o ambos."
+  },
+  "2": {
+   "titulo": "Cuidado con los objetos de preposiciones",
+   "ancla_html": "#habilidad-2-cuidado-con-los-objetos-de-preposiciones",
+   "explicacion": "Un objeto de una preposición NO es el sujeto de la oración, aunque aparezca antes del verbo."
+  },
+  "3": {
+   "titulo": "Cuidado con las aposiciones",
+   "ancla_html": "#habilidad-3-cuidado-con-las-aposiciones",
+   "explicacion": "Una aposición es un sustantivo que describe a otro sustantivo. NO es el sujeto ni el verbo principal."
+  },
+  "4": {
+   "titulo": "Cuidado con los participios presentes",
+   "ancla_html": "#habilidad-4-cuidado-con-los-participios-presentes",
+   "explicacion": "Un participio presente (-ing) es parte del verbo solo si va con 'be'. Si no, funciona como adjetivo."
+  },
+  "5": {
+   "titulo": "Cuidado con los participios pasados",
+   "ancla_html": "#habilidad-5-cuidado-con-los-participios-pasados",
+   "explicacion": "Un participio pasado es parte del verbo con 'have' o 'be'. Sin ellos, funciona como adjetivo."
+  },
+  "6": {
+   "titulo": "Usa correctamente los conectores coordinantes",
+   "ancla_html": "#habilidad-6-usa-correctamente-los-conectores-coordinantes",
+   "explicacion": "And, but, or, so, yet conectan dos cláusulas completas, generalmente precedidas por una coma."
+  },
+  "7": {
+   "titulo": "Usa correctamente los conectores de tiempo y causa",
+   "ancla_html": "#habilidad-7-usa-correctamente-los-conectores-de-tiempo-y-causa",
+   "explicacion": "Los conectores adverbiales de tiempo y causa siguen dos patrones: S V (conector) S V, o (conector) S V, S V."
+  },
+  "8": {
+   "titulo": "Usa correctamente otros conectores adverbiales",
+   "ancla_html": "#habilidad-8-usa-correctamente-otros-conectores-adverbiales",
+   "explicacion": "Además de tiempo y causa, existen conectores de condición, contraste, manera y lugar."
+  },
+  "9": {
+   "titulo": "Usa correctamente los conectores de cláusulas sustantivas",
+   "ancla_html": "#habilidad-9-usa-correctamente-los-conectores-de-clausulas-sustantivas",
+   "explicacion": "Las cláusulas sustantivas funcionan como sustantivo y usan conectores como what, when, where, why, how, whether, if, that."
+  },
+  "10": {
+   "titulo": "Usa correctamente los conectores/sujetos de cláusulas sustantivas",
+   "ancla_html": "#habilidad-10-usa-correctamente-los-conectores-sujetos-de-clausulas-sustantivas",
+   "explicacion": "Algunos conectores también son el sujeto de la cláusula (who, what, which, whoever, whatever, whichever)."
+  },
+  "11": {
+   "titulo": "Usa correctamente los conectores de cláusulas adjetivas",
+   "ancla_html": "#habilidad-11-usa-correctamente-los-conectores-de-clausulas-adjetivas",
+   "explicacion": "Las cláusulas adjetivas describen sustantivos y usan whom, which, that, whose, where."
+  },
+  "12": {
+   "titulo": "Usa correctamente los conectores/sujetos de cláusulas adjetivas",
+   "ancla_html": "#habilidad-12-usa-correctamente-los-conectores-sujetos-de-clausulas-adjetivas",
+   "explicacion": "Cuando el conector de cláusula adjetiva es también el sujeto (who, which, that), no se añade otro sujeto."
+  },
+  "13": {
+   "titulo": "Usa correctamente las cláusulas adjetivas reducidas",
+   "ancla_html": "#habilidad-13-usa-correctamente-las-clausulas-adjetivas-reducidas",
+   "explicacion": "En las cláusulas adjetivas reducidas se omite el conector y el verbo 'be', dejando solo el participio."
+  },
+  "14": {
+   "titulo": "Usa correctamente las cláusulas adverbiales reducidas",
+   "ancla_html": "#habilidad-14-usa-correctamente-las-clausulas-adverbiales-reducidas",
+   "explicacion": "Para reducir una cláusula adverbial, se omite el sujeto y el verbo be, o se cambia el verbo a -ing."
+  },
+  "15": {
+   "titulo": "Inversión sujeto-verbo con palabras de pregunta",
+   "ancla_html": "#habilidad-15-inversion-sujeto-verbo-con-palabras-de-pregunta",
+   "explicacion": "Cuando la palabra de pregunta introduce una pregunta, hay inversión. Si conecta cláusulas, no hay inversión."
+  },
+  "16": {
+   "titulo": "Invertir sujeto y verbo con expresiones de lugar",
+   "ancla_html": "#habilidad-16-invertir-sujeto-y-verbo-con-expresiones-de-lugar",
+   "explicacion": "Cuando la expresión de lugar es necesaria al inicio de la oración, el sujeto y el verbo se invierten."
+  },
+  "17": {
+   "titulo": "Invertir sujeto y verbo con negativos",
+   "ancla_html": "#habilidad-17-invertir-sujeto-y-verbo-con-negativos",
+   "explicacion": "Cuando una expresión negativa (never, not, hardly, only, rarely) va al inicio, se invierte el sujeto y el verbo."
+  },
+  "18": {
+   "titulo": "Invertir sujeto y verbo con condicionales",
+   "ancla_html": "#habilidad-18-invertir-sujeto-y-verbo-con-condicionales",
+   "explicacion": "Cuando se omite 'if' en condicionales con had, should o were, se invierten sujeto y verbo."
+  },
+  "19": {
+   "titulo": "Invertir sujeto y verbo con comparaciones",
+   "ancla_html": "#habilidad-19-invertir-sujeto-y-verbo-con-comparaciones",
+   "explicacion": "Después de una comparación, la inversión del sujeto y verbo es opcional (más formal)."
+  }
+ },
+ "Gramática": {
+  "20": {
+   "titulo": "Hacer que los verbos concuerden después de frases preposicionales",
+   "ancla_html": "#habilidad-20-hacer-que-los-verbos-concuerden-despues-de-frases-preposicionales",
+   "explicacion": "Cuando una frase preposicional va entre sujeto y verbo, el verbo concuerda con el sujeto, no con el objeto de la preposición."
+  },
+  "21": {
+   "titulo": "Hacer que los verbos concuerden después de expresiones de cantidad",
+   "ancla_html": "#habilidad-21-hacer-que-los-verbos-concuerden-despues-de-expresiones-de-cantidad",
+   "explicacion": "Con 'all/most/some of the...', el verbo concuerda con el objeto de 'of'."
+  },
+  "22": {
+   "titulo": "Hacer que los verbos invertidos concuerden",
+   "ancla_html": "#habilidad-22-hacer-que-los-verbos-invertidos-concuerden",
+   "explicacion": "Cuando el sujeto y el verbo están invertidos, es fácil equivocarse en la concordancia."
+  },
+  "23": {
+   "titulo": "Hacer que los verbos concuerden después de ciertas palabras",
+   "ancla_html": "#habilidad-23-hacer-que-los-verbos-concuerden-despues-de-ciertas-palabras",
+   "explicacion": "Palabras como everybody, anyone, each, every son gramaticalmente singulares."
+  },
+  "24": {
+   "titulo": "Usa estructura paralela con conjunciones coordinantes",
+   "ancla_html": "#habilidad-24-usa-estructura-paralela-con-conjunciones-coordinantes",
+   "explicacion": "Lo que está a un lado de and/but/or debe ser paralelo al otro lado."
+  },
+  "25": {
+   "titulo": "Usa estructura paralela con conjunciones pareadas",
+   "ancla_html": "#habilidad-25-usa-estructura-paralela-con-conjunciones-pareadas",
+   "explicacion": "Both...and, either...or, neither...nor, not only...but also requieren paralelismo."
+  },
+  "27": {
+   "titulo": "Formar correctamente comparativos y superlativos",
+   "ancla_html": "#habilidad-27-formar-correctamente-comparativos-y-superlativos",
+   "explicacion": "Comparativo: -er/more + than. Superlativo: the -est/the most + in/of."
+  },
+  "28": {
+   "titulo": "Usar correctamente comparativos y superlativos",
+   "ancla_html": "#habilidad-28-usar-correctamente-comparativos-y-superlativos",
+   "explicacion": "Comparativo para dos cosas. Superlativo para tres o más."
+  },
+  "29": {
+   "titulo": "Usar correctamente la estructura irregular -er, -er",
+   "ancla_html": "#habilidad-29-usar-correctamente-la-estructura-irregular-er-er",
+   "explicacion": "La estructura 'the -er..., the -er...' expresa relaciones proporcionales."
+  },
+  "30": {
+   "titulo": "Después de have, usa el participio pasado",
+   "ancla_html": "#habilidad-30-despues-de-have-usa-el-participio-pasado",
+   "explicacion": "Después de have/has/had/having siempre va el participio pasado."
+  },
+  "31": {
+   "titulo": "Después de be, usa el participio presente o el participio pasado",
+   "ancla_html": "#habilidad-31-despues-de-be-usa-el-participio-presente-o-el-participio-pasado",
+   "explicacion": "Después de be (am, is, are, was, were) va participio presente (-ing) o pasado."
+  },
+  "32": {
+   "titulo": "Después de will, would u otros modales, usa la forma base del verbo",
+   "ancla_html": "#habilidad-32-despues-de-will-would-u-otros-modales-usa-la-forma-base-del-verbo",
+   "explicacion": "Después de modales (will, would, can, could, may, might, must, shall, should) va la forma base."
+  },
+  "33": {
+   "titulo": "Saber cuándo usar el pasado con el presente",
+   "ancla_html": "#habilidad-33-saber-cuando-usar-el-pasado-con-el-presente",
+   "explicacion": "No mezcles pasado y presente sin razón."
+  },
+  "34": {
+   "titulo": "Usar have y had correctamente",
+   "ancla_html": "#habilidad-34-usar-have-y-had-correctamente",
+   "explicacion": "Presente perfecto (have + pp). Pasado perfecto (had + pp)."
+  },
+  "35": {
+   "titulo": "Usar el tiempo correcto con expresiones de tiempo",
+   "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo",
+   "explicacion": "Expresiones como by 1920, two years ago, since 1980 indican qué tiempo usar."
+  },
+  "36": {
+   "titulo": "Usar el tiempo correcto con will y would",
+   "ancla_html": "#habilidad-36-usar-el-tiempo-correcto-con-will-y-would",
+   "explicacion": "Presente + will. Pasado + would. No mezclar."
+  },
+  "37": {
+   "titulo": "Usar la forma correcta del pasivo",
+   "ancla_html": "#habilidad-37-usar-la-forma-correcta-del-pasivo",
+   "explicacion": "El pasivo se forma con be + participio pasado."
+  },
+  "38": {
+   "titulo": "Reconocer significados activos y pasivos",
+   "ancla_html": "#habilidad-38-reconocer-significados-activos-y-pasivos",
+   "explicacion": "Si el sujeto hace la acción → activo. Si la recibe → pasivo."
+  },
+  "39": {
+   "titulo": "Usar el sustantivo singular o plural correcto",
+   "ancla_html": "#habilidad-39-usar-el-sustantivo-singular-o-plural-correcto",
+   "explicacion": "Palabras como each, every, one van con singular."
+  },
+  "40": {
+   "titulo": "Distinguir sustantivos contables e incontables",
+   "ancla_html": "#habilidad-40-distinguir-sustantivos-contables-e-incontables",
+   "explicacion": "Much/little para incontables. Many/few para contables."
+  },
+  "41": {
+   "titulo": "Reconocer plurales irregulares de sustantivos",
+   "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos",
+   "explicacion": "Palabras como criteria, phenomena, data son plurales irregulares."
+  },
+  "42": {
+   "titulo": "Distinguir la persona de la cosa",
+   "ancla_html": "#habilidad-42-distinguir-la-persona-de-la-cosa",
+   "explicacion": "Autoridad (persona) vs autorización (cosa)."
+  },
+  "43": {
+   "titulo": "Distinguir pronombres sujeto y objeto",
+   "ancla_html": "#habilidad-43-distinguir-pronombres-sujeto-y-objeto",
+   "explicacion": "I/he/she/we/they como sujeto. Me/him/her/us/them como objeto."
+  },
+  "44": {
+   "titulo": "Distinguir adjetivos posesivos y pronombres posesivos",
+   "ancla_html": "#habilidad-44-distinguir-adjetivos-posesivos-y-pronombres-posesivos",
+   "explicacion": "Adjetivos posesivos van con sustantivo. Pronombres posesivos van solos."
+  },
+  "45": {
+   "titulo": "Verificar la referencia del pronombre para concordancia",
+   "ancla_html": "#habilidad-45-verificar-la-referencia-del-pronombre-para-concordancia",
+   "explicacion": "El pronombre debe concordar en número y género con el sustantivo."
+  },
+  "46": {
+   "titulo": "Usar correctamente adjetivos y adverbios básicos",
+   "ancla_html": "#habilidad-46-usar-correctamente-adjetivos-y-adverbios-basicos",
+   "explicacion": "Adjetivos describen sustantivos. Adverbios describen verbos."
+  },
+  "47": {
+   "titulo": "Usar adjetivos después de verbos de enlace",
+   "ancla_html": "#habilidad-47-usar-adjetivos-despues-de-verbos-de-enlace",
+   "explicacion": "Después de be, look, seem, feel, taste, smell, become va un adjetivo."
+  },
+  "48": {
+   "titulo": "Posicionar correctamente adjetivos y adverbios",
+   "ancla_html": "#habilidad-48-posicionar-correctamente-adjetivos-y-adverbios",
+   "explicacion": "El adjetivo va antes del sustantivo."
+  },
+  "49": {
+   "titulo": "Reconocer adjetivos terminados en -ly",
+   "ancla_html": "#habilidad-49-reconocer-adjetivos-terminados-en-ly",
+   "explicacion": "Palabras como friendly, lovely, weekly son adjetivos, no adverbios."
+  },
+  "50": {
+   "titulo": "Usar correctamente los adjetivos predicativos",
+   "ancla_html": "#habilidad-50-usar-correctamente-los-adjetivos-predicativos",
+   "explicacion": "Adjetivos como alike, alive, alone, afraid solo van después del verbo."
+  },
+  "51": {
+   "titulo": "Usar correctamente los adjetivos terminados en -ed e -ing",
+   "ancla_html": "#habilidad-51-usar-correctamente-los-adjetivos-terminados-en-ed-e-ing",
+   "explicacion": "-ing significa activo. -ed significa pasivo."
+  },
+  "52": {
+   "titulo": "Usar correctamente a y an",
+   "ancla_html": "#habilidad-52-usar-correctamente-a-y-an",
+   "explicacion": "'a' antes de sonido consonante, 'an' antes de sonido vocal."
+  },
+  "53": {
+   "titulo": "Usar correctamente the",
+   "ancla_html": "#habilidad-53-usar-correctamente-the",
+   "explicacion": "'The' se usa cuando el sustantivo es único o específico."
+  },
+  "56": {
+   "titulo": "Reconocer preposiciones incorrectas",
+   "ancla_html": "#habilidad-56-reconocer-preposiciones-incorrectas",
+   "explicacion": "Algunas expresiones idiomáticas requieren preposiciones específicas."
+  },
+  "57": {
+   "titulo": "Reconocer cuándo se han omitido preposiciones",
+   "ancla_html": "#habilidad-57-reconocer-cuando-se-han-omitido-preposiciones",
+   "explicacion": "Algunos verbos requieren preposición obligatoria."
+  },
+  "58": {
+   "titulo": "Distinguir make y do",
+   "ancla_html": "#habilidad-58-distinguir-make-y-do",
+   "explicacion": "'Make' = crear/construir. 'Do' = completar/realizar."
+  },
+  "59": {
+   "titulo": "Distinguir like, alike, unlike y dislike",
+   "ancla_html": "#habilidad-59-distinguir-like-alike-unlike-y-dislike",
+   "explicacion": "'Like' y 'unlike' son preposiciones. 'Alike' es adjetivo."
+  },
+  "60": {
+   "titulo": "Distinguir other, another y others",
+   "ancla_html": "#habilidad-60-distinguir-other-another-y-others",
+   "explicacion": "'Another' = singular indefinido. 'Other' = adjetivo. 'Others' = pronombre plural."
+  },
+  "26": {
+   "titulo": "Usa estructura paralela con comparaciones",
+   "ancla_html": "#parte-8-problemas-de-estructura-paralela",
+   "explicacion": "Las dos cosas que se comparan deben tener la misma forma gramatical."
+  },
+  "54": {
+   "titulo": "Usar correctamente some y any",
+   "ancla_html": "#parte-17-problemas-con-articulos",
+   "explicacion": "\"Some\" va en oraciones afirmativas; \"any\", en negativas y preguntas."
+  },
+  "55": {
+   "titulo": "Usar correctamente a few y a little",
+   "ancla_html": "#parte-17-problemas-con-articulos",
+   "explicacion": "\"Few\" y \"a few\" van con contables; \"little\" y \"a little\", con incontables."
+  }
+ },
+ "Lectura": {
+  "1": {
+   "titulo": "Responder correctamente las preguntas de idea principal",
+   "ancla_html": "#habilidad-1-responder-correctamente-las-preguntas-de-idea-principal",
+   "explicacion": "La idea principal suele estar en la primera oración de cada párrafo (oración temática)."
+  },
+  "2": {
+   "titulo": "Reconocer la organización de ideas",
+   "ancla_html": "#habilidad-2-reconocer-la-organizacion-de-ideas",
+   "explicacion": "Determinar cómo se relacionan las ideas entre párrafos."
+  },
+  "3": {
+   "titulo": "Responder correctamente las preguntas de detalle declarado",
+   "ancla_html": "#habilidad-3-responder-correctamente-las-preguntas-de-detalle-declarado",
+   "explicacion": "Las respuestas suelen ser paráfrasis de lo que está en el pasaje, en orden."
+  },
+  "4": {
+   "titulo": "Encontrar detalles no declarados",
+   "ancla_html": "#habilidad-4-encontrar-detalles-no-declarados",
+   "explicacion": "Tres respuestas son verdaderas en el pasaje, una no. Hay que encontrar la que NO aparece."
+  },
+  "5": {
+   "titulo": "Encontrar referencias de pronombres",
+   "ancla_html": "#habilidad-5-encontrar-referencias-de-pronombres",
+   "explicacion": "Los pronombres generalmente se refieren a un sustantivo que aparece antes."
+  },
+  "6": {
+   "titulo": "Responder correctamente las preguntas de detalle implícito",
+   "ancla_html": "#habilidad-6-responder-correctamente-las-preguntas-de-detalle-implicito",
+   "explicacion": "Se infiere a partir de la información dada, no se declara directamente."
+  },
+  "7": {
+   "titulo": "Responder correctamente las preguntas de transición",
+   "ancla_html": "#habilidad-7-responder-correctamente-las-preguntas-de-transicion",
+   "explicacion": "Se pregunta qué podría venir antes o después del pasaje."
+  },
+  "8": {
+   "titulo": "Encontrar definiciones a partir de pistas estructurales",
+   "ancla_html": "#habilidad-8-encontrar-definiciones-a-partir-de-pistas-estructurales",
+   "explicacion": "Guiones (—), comas, y expresiones como 'tales como' suelen introducir definiciones."
+  },
+  "9": {
+   "titulo": "Determinar significados a partir de partes de palabras",
+   "ancla_html": "#habilidad-9-determinar-significados-a-partir-de-partes-de-palabras",
+   "explicacion": "Reconocer prefijos, raíces y sufijos ayuda a deducir significados."
+  },
+  "10": {
+   "titulo": "Usar el contexto para determinar significados de palabras difíciles",
+   "ancla_html": "#habilidad-10-usar-el-contexto-para-determinar-significados-de-palabras-dificiles",
+   "explicacion": "El contexto da pistas sobre palabras desconocidas."
+  },
+  "11": {
+   "titulo": "Usar el contexto para determinar significados de palabras simples",
+   "ancla_html": "#habilidad-11-usar-el-contexto-para-determinar-significados-de-palabras-simples",
+   "explicacion": "Palabras comunes pueden tener significados específicos según el contexto."
+  },
+  "12": {
+   "titulo": "Determinar dónde se encuentra información específica",
+   "ancla_html": "#habilidad-12-determinar-donde-se-encuentra-informacion-especifica",
+   "explicacion": "Se busca la información en las líneas mencionadas en la pregunta."
+  },
+  "13": {
+   "titulo": "Determinar el tono, propósito o curso",
+   "ancla_html": "#habilidad-13-determinar-el-tono-proposito-o-curso",
+   "explicacion": "El tono puede ser informativo, humorístico, apasionado. El propósito indica qué busca el autor. El curso indica en qué materia se usaría."
+  }
+ },
+ "Listening": {
+  "1": {
+   "titulo": "Concéntrate en la segunda línea",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "2": {
+   "titulo": "Elige respuestas con sinónimos",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "3": {
+   "titulo": "Evita los sonidos similares",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "4": {
+   "titulo": "Saca conclusiones sobre quién, qué y dónde",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "5": {
+   "titulo": "Escucha quién y qué en la voz pasiva",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "6": {
+   "titulo": "Escucha quién y qué con sustantivos múltiples",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "7": {
+   "titulo": "Escucha las expresiones negativas",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "8": {
+   "titulo": "Escucha las expresiones doblemente negativas",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "9": {
+   "titulo": "Escucha las expresiones casi negativas",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "10": {
+   "titulo": "Escucha los negativos con comparativos",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "11": {
+   "titulo": "Escucha las expresiones de acuerdo",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "12": {
+   "titulo": "Escucha la incertidumbre y las sugerencias",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "13": {
+   "titulo": "Escucha las expresiones enfáticas de sorpresa",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "14": {
+   "titulo": "Escucha los deseos (wishes)",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "15": {
+   "titulo": "Escucha las condiciones irreales",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "16": {
+   "titulo": "Escucha los phrasal verbs",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "17": {
+   "titulo": "Escucha los modismos",
+   "ancla_html": "#habilidad-1-concentrate-en-la-segunda-linea",
+   "explicacion": ""
+  },
+  "20": {
+   "titulo": "Determina el tema de la conversación",
+   "ancla_html": "#estrategias-para-las-preguntas-de-la-parte-b",
+   "explicacion": ""
+  },
+  "21": {
+   "titulo": "Saca conclusiones sobre la conversación",
+   "ancla_html": "#estrategias-para-las-preguntas-de-la-parte-b",
+   "explicacion": ""
+  },
+  "22": {
+   "titulo": "Escucha las respuestas en orden (conversaciones)",
+   "ancla_html": "#estrategias-para-las-preguntas-de-la-parte-b",
+   "explicacion": ""
+  },
+  "25": {
+   "titulo": "Determina el tema de la charla",
+   "ancla_html": "#estrategias-para-las-preguntas-de-la-parte-c",
+   "explicacion": ""
+  },
+  "26": {
+   "titulo": "Saca conclusiones sobre la charla",
+   "ancla_html": "#estrategias-para-las-preguntas-de-la-parte-c",
+   "explicacion": ""
+  },
+  "27": {
+   "titulo": "Escucha las respuestas en orden (charlas)",
+   "ancla_html": "#estrategias-para-las-preguntas-de-la-parte-c",
+   "explicacion": ""
+  }
+ }
+}

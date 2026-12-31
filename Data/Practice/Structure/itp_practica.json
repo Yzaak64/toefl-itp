@@ -1,0 +1,652 @@
+{
+ "section": "Structure",
+ "skills": [
+  {
+   "skill": 1,
+   "titulo": "Asegúrate de que la oración tenga sujeto y verbo",
+   "ancla_html": "#habilidad-1-asegurate-de-que-la-oracion-tenga-sujeto-y-verbo",
+   "explicacion": "Cada oración en inglés debe tener un sujeto y un verbo. Los errores más comunes son falta de sujeto, falta de verbo, o ambos.",
+   "preguntas": [
+    {
+     "question": "The Mississippi River ___ into the Gulf of Mexico south of New Orleans.",
+     "options": [
+      "A. to empty",
+      "B. empties",
+      "C. which empties",
+      "D. emptying"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El sujeto \"River\" necesita un verbo conjugado: \"empties\"."
+    },
+    {
+     "question": "___ the largest organ of the human body.",
+     "options": [
+      "A. The skin, which is",
+      "B. That the skin is",
+      "C. The skin is",
+      "D. The skin"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Faltan sujeto y verbo: \"The skin is\"."
+    },
+    {
+     "question": "Thomas Jefferson ___ the main author of the Declaration of Independence.",
+     "options": [
+      "A. was",
+      "B. he was",
+      "C. being",
+      "D. who was"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Hay sujeto; falta el verbo. \"He was\" repetiría el sujeto."
+    }
+   ]
+  },
+  {
+   "skill": 2,
+   "titulo": "Cuidado con los objetos de preposiciones",
+   "ancla_html": "#habilidad-2-cuidado-con-los-objetos-de-preposiciones",
+   "explicacion": "Un objeto de una preposición NO es el sujeto de la oración, aunque aparezca antes del verbo.",
+   "preguntas": [
+    {
+     "question": "Because of the thick fog over the harbor, ___ was delayed for several hours.",
+     "options": [
+      "A. for the ship's departure",
+      "B. the ship departed",
+      "C. the ship's departure",
+      "D. when the ship departed"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Fog\" y \"harbor\" son objetos de preposición. Falta el sujeto de \"was delayed\"."
+    },
+    {
+     "question": "In the first half of the nineteenth century, ___ linked the farms of the Midwest with the cities of the East.",
+     "options": [
+      "A. by canals",
+      "B. when canals",
+      "C. canals",
+      "D. canals that"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Half\" y \"century\" son objetos de preposición. Falta el sujeto de \"linked\"."
+    },
+    {
+     "question": "With its powerful jaws, ___ can crush the bones of large animals.",
+     "options": [
+      "A. and the hyena",
+      "B. it is the hyena",
+      "C. the hyena which",
+      "D. the hyena"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Jaws\" es objeto de \"with\". Falta el sujeto de \"can crush\"."
+    }
+   ]
+  },
+  {
+   "skill": 3,
+   "titulo": "Cuidado con las aposiciones",
+   "ancla_html": "#habilidad-3-cuidado-con-las-aposiciones",
+   "explicacion": "Una aposición es un sustantivo que describe a otro sustantivo. NO es el sujeto ni el verbo principal.",
+   "preguntas": [
+    {
+     "question": "Quartz, ___, is found in nearly every type of rock.",
+     "options": [
+      "A. one of the most common minerals",
+      "B. it is one of the most common minerals",
+      "C. is one of the most common minerals",
+      "D. one of the most common minerals is"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Entre comas va una aposición, sin verbo conjugado."
+    },
+    {
+     "question": "___, Emily Dickinson published only a handful of poems during her lifetime.",
+     "options": [
+      "A. A very private person",
+      "B. Was a very private person",
+      "C. She was a very private person",
+      "D. A very private person was"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Antes del sujeto va una aposición, sin verbo."
+    },
+    {
+     "question": "The capital of the Inca Empire, ___ more than 11,000 feet above sea level.",
+     "options": [
+      "A. Cuzco, which is located",
+      "B. is located Cuzco",
+      "C. Cuzco is located",
+      "D. Cuzco located"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "La aposición va al inicio; faltan sujeto y verbo: \"Cuzco is located\"."
+    }
+   ]
+  },
+  {
+   "skill": 4,
+   "titulo": "Cuidado con los participios presentes",
+   "ancla_html": "#habilidad-4-cuidado-con-los-participios-presentes",
+   "explicacion": "Un participio presente (-ing) es parte del verbo solo si va con 'be'. Si no, funciona como adjetivo.",
+   "preguntas": [
+    {
+     "question": "Tides, ___ mainly by the gravitational pull of the Moon, occur twice a day in most places.",
+     "options": [
+      "A. are caused",
+      "B. caused",
+      "C. which cause",
+      "D. they are caused"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El verbo principal es \"occur\". Hace falta un participio pasado sin \"be\"."
+    },
+    {
+     "question": "The scientist ___ the volcano was forced to leave the island when it began to erupt.",
+     "options": [
+      "A. studied",
+      "B. studying",
+      "C. she studied",
+      "D. was studying"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El verbo principal es \"was forced\"; \"studying\" describe a \"scientist\"."
+    }
+   ]
+  },
+  {
+   "skill": 5,
+   "titulo": "Cuidado con los participios pasados",
+   "ancla_html": "#habilidad-5-cuidado-con-los-participios-pasados",
+   "explicacion": "Un participio pasado es parte del verbo con 'have' o 'be'. Sin ellos, funciona como adjetivo.",
+   "preguntas": [
+    {
+     "question": "The paintings ___ on the walls of the cave are about seventeen thousand years old.",
+     "options": [
+      "A. discovered",
+      "B. were discovered",
+      "C. they discovered",
+      "D. that discovered"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El verbo principal es \"are\". \"Discovered\" es participio usado como adjetivo."
+    },
+    {
+     "question": "The first subway system in the United States, ___ in Boston, opened in 1897.",
+     "options": [
+      "A. it was built",
+      "B. which built",
+      "C. built",
+      "D. was built"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El verbo principal es \"opened\". \"Built\" describe a \"system\"."
+    }
+   ]
+  },
+  {
+   "skill": 6,
+   "titulo": "Usa correctamente los conectores coordinantes",
+   "ancla_html": "#habilidad-6-usa-correctamente-los-conectores-coordinantes",
+   "explicacion": "And, but, or, so, yet conectan dos cláusulas completas, generalmente precedidas por una coma.",
+   "preguntas": [
+    {
+     "question": "The female cuckoo does not build a nest, ___ in the nests of other birds.",
+     "options": [
+      "A. her eggs laying",
+      "B. but she lays her eggs",
+      "C. she lays her eggs",
+      "D. lays her eggs"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Dos cláusulas completas se unen con conector: \"but she lays\"."
+    },
+    {
+     "question": "Penguins cannot fly, ___ they are excellent swimmers.",
+     "options": [
+      "A. despite",
+      "B. or",
+      "C. because of",
+      "D. but"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Contraste entre dos cláusulas: \"but\"."
+    },
+    {
+     "question": "Lead is poisonous, ___ it is no longer used in household paint.",
+     "options": [
+      "A. or",
+      "B. so",
+      "C. yet",
+      "D. for"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "La segunda cláusula es el resultado de la primera: \"so\"."
+    }
+   ]
+  },
+  {
+   "skill": 7,
+   "titulo": "Usa correctamente los conectores de tiempo y causa",
+   "ancla_html": "#habilidad-7-usa-correctamente-los-conectores-de-tiempo-y-causa",
+   "explicacion": "Los conectores adverbiales de tiempo y causa siguen dos patrones: S V (conector) S V, o (conector) S V, S V.",
+   "preguntas": [
+    {
+     "question": "___ rises, it expands and becomes cooler.",
+     "options": [
+      "A. Warm air",
+      "B. Warm air that",
+      "C. The warm air which",
+      "D. As warm air"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Falta un conector de tiempo que una las dos cláusulas: \"As warm air rises\"."
+    },
+    {
+     "question": "The bark of the birch tree was used for making canoes ___ it is light and waterproof.",
+     "options": [
+      "A. therefore",
+      "B. because of",
+      "C. due to",
+      "D. because"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Sigue una cláusula completa: \"because\"."
+    }
+   ]
+  },
+  {
+   "skill": 8,
+   "titulo": "Usa correctamente otros conectores adverbiales",
+   "ancla_html": "#habilidad-8-usa-correctamente-otros-conectores-adverbiales",
+   "explicacion": "Además de tiempo y causa, existen conectores de condición, contraste, manera y lugar.",
+   "preguntas": [
+    {
+     "question": "___ gold is a metal, it is soft enough to be shaped by hand.",
+     "options": [
+      "A. In spite of",
+      "B. Although",
+      "C. Nevertheless",
+      "D. But"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Although\" introduce la cláusula de contraste; \"in spite of\" pide un sustantivo."
+    },
+    {
+     "question": "___ a cactus stores water in its stem, a camel stores fat in its hump.",
+     "options": [
+      "A. Unlike",
+      "B. Whereas",
+      "C. However",
+      "D. Despite"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Contraste entre dos cláusulas completas: \"whereas\"."
+    }
+   ]
+  },
+  {
+   "skill": 9,
+   "titulo": "Usa correctamente los conectores de cláusulas sustantivas",
+   "ancla_html": "#habilidad-9-usa-correctamente-los-conectores-de-clausulas-sustantivas",
+   "explicacion": "Las cláusulas sustantivas funcionan como sustantivo y usan conectores como what, when, where, why, how, whether, if, that.",
+   "preguntas": [
+    {
+     "question": "Scientists have not yet determined ___ certain species of whales strand themselves on beaches.",
+     "options": [
+      "A. of",
+      "B. which",
+      "C. why",
+      "D. what"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Why\" introduce la cláusula completa que es objeto de \"determined\"."
+    },
+    {
+     "question": "___ the continents were once joined together is supported by evidence from fossils.",
+     "options": [
+      "A. That",
+      "B. It is that",
+      "C. There",
+      "D. Because of"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "La cláusula \"That the continents were once joined\" es el sujeto de \"is supported\"."
+    }
+   ]
+  },
+  {
+   "skill": 10,
+   "titulo": "Usa correctamente los conectores/sujetos de cláusulas sustantivas",
+   "ancla_html": "#habilidad-10-usa-correctamente-los-conectores-sujetos-de-clausulas-sustantivas",
+   "explicacion": "Algunos conectores también son el sujeto de la cláusula (who, what, which, whoever, whatever, whichever).",
+   "preguntas": [
+    {
+     "question": "___ makes the platypus so unusual is that it lays eggs although it is a mammal.",
+     "options": [
+      "A. What",
+      "B. That",
+      "C. It",
+      "D. Which it"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"What\" es el sujeto de \"makes\" y toda la cláusula es sujeto de \"is\"."
+    },
+    {
+     "question": "Economists disagree about ___ caused the crisis to spread so quickly.",
+     "options": [
+      "A. how",
+      "B. that",
+      "C. it",
+      "D. what"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"What\" conecta y a la vez es el sujeto de \"caused\"."
+    }
+   ]
+  },
+  {
+   "skill": 11,
+   "titulo": "Usa correctamente los conectores de cláusulas adjetivas",
+   "ancla_html": "#habilidad-11-usa-correctamente-los-conectores-de-clausulas-adjetivas",
+   "explicacion": "Las cláusulas adjetivas describen sustantivos y usan whom, which, that, whose, where.",
+   "preguntas": [
+    {
+     "question": "The language ___ the ancient Etruscans spoke has never been fully understood.",
+     "options": [
+      "A. whose",
+      "B. it",
+      "C. when",
+      "D. that"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"That\" conecta y es objeto de \"spoke\"."
+    },
+    {
+     "question": "The composer ___ the festival is named was born in this village in 1756.",
+     "options": [
+      "A. which",
+      "B. for who",
+      "C. for whom",
+      "D. whom"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Named for\" alguien: la preposición va delante de \"whom\"."
+    },
+    {
+     "question": "The conditions under ___ diamonds are formed are found only deep within the Earth.",
+     "options": [
+      "A. which",
+      "B. whom",
+      "C. them",
+      "D. that"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Tras una preposición, para cosas se usa \"which\"."
+    }
+   ]
+  },
+  {
+   "skill": 12,
+   "titulo": "Usa correctamente los conectores/sujetos de cláusulas adjetivas",
+   "ancla_html": "#habilidad-12-usa-correctamente-los-conectores-sujetos-de-clausulas-adjetivas",
+   "explicacion": "Cuando el conector de cláusula adjetiva es también el sujeto (who, which, that), no se añade otro sujeto.",
+   "preguntas": [
+    {
+     "question": "The heart is an organ ___ blood to every part of the body.",
+     "options": [
+      "A. pumps",
+      "B. it pumps",
+      "C. that it pumps",
+      "D. that pumps"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"That\" conecta y es el sujeto de \"pumps\"."
+    },
+    {
+     "question": "Plants ___ in the desert often have long roots or thick, waxy leaves.",
+     "options": [
+      "A. grow",
+      "B. they grow",
+      "C. that grow",
+      "D. which growing"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"That\" conecta y es sujeto de \"grow\". El verbo principal es \"have\"."
+    },
+    {
+     "question": "The microscope, ___ in the seventeenth century, made it possible to study bacteria.",
+     "options": [
+      "A. it was perfected",
+      "B. which was perfected",
+      "C. that perfected it",
+      "D. was perfected"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Which\" conecta y es sujeto de \"was perfected\"."
+    }
+   ]
+  },
+  {
+   "skill": 13,
+   "titulo": "Usa correctamente las cláusulas adjetivas reducidas",
+   "ancla_html": "#habilidad-13-usa-correctamente-las-clausulas-adjetivas-reducidas",
+   "explicacion": "En las cláusulas adjetivas reducidas se omite el conector y el verbo 'be', dejando solo el participio.",
+   "preguntas": [
+    {
+     "question": "Bridges ___ of steel can span much greater distances than stone bridges.",
+     "options": [
+      "A. which constructed",
+      "B. they are constructed",
+      "C. constructed",
+      "D. are constructed"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Reducción de \"which are constructed\": se omiten el conector y \"be\"."
+    },
+    {
+     "question": "The theory of continental drift, first ___ in 1912, was not widely accepted until the 1960s.",
+     "options": [
+      "A. proposed",
+      "B. was proposed",
+      "C. it was proposed",
+      "D. proposing"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Reducción de \"which was first proposed\"."
+    },
+    {
+     "question": "The rubber ___ automobile tires is a mixture of natural and synthetic materials.",
+     "options": [
+      "A. it is used to make",
+      "B. used to make",
+      "C. is used to make",
+      "D. which used to make"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Reducción de \"which is used to make\"."
+    }
+   ]
+  },
+  {
+   "skill": 14,
+   "titulo": "Usa correctamente las cláusulas adverbiales reducidas",
+   "ancla_html": "#habilidad-14-usa-correctamente-las-clausulas-adverbiales-reducidas",
+   "explicacion": "Para reducir una cláusula adverbial, se omite el sujeto y el verbo be, o se cambia el verbo a -ing.",
+   "preguntas": [
+    {
+     "question": "When ___ under a microscope, a snowflake reveals a complex pattern of crystals.",
+     "options": [
+      "A. is viewed",
+      "B. viewed",
+      "C. viewing it",
+      "D. it viewed"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Reducción de \"when it is viewed\": sin sujeto ni \"be\"."
+    },
+    {
+     "question": "After ___ from the mine, the ore is crushed and washed.",
+     "options": [
+      "A. being removed",
+      "B. it removed",
+      "C. is removed",
+      "D. removes"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Tras \"after\", la forma reducida pasiva es \"being removed\"."
+    }
+   ]
+  },
+  {
+   "skill": 15,
+   "titulo": "Inversión sujeto-verbo con palabras de pregunta",
+   "ancla_html": "#habilidad-15-inversion-sujeto-verbo-con-palabras-de-pregunta",
+   "explicacion": "Cuando la palabra de pregunta introduce una pregunta, hay inversión. Si conecta cláusulas, no hay inversión.",
+   "preguntas": [
+    {
+     "question": "Biologists still do not know exactly how ___ their way across the open ocean.",
+     "options": [
+      "A. sea turtles finding",
+      "B. find sea turtles",
+      "C. do sea turtles find",
+      "D. sea turtles find"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Pregunta indirecta: orden sujeto + verbo."
+    },
+    {
+     "question": "The museum guide explained when ___ and who had designed it.",
+     "options": [
+      "A. the palace building",
+      "B. was the palace built",
+      "C. did they build the palace",
+      "D. the palace was built"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"When\" es aquí un conector: orden sujeto + verbo."
+    }
+   ]
+  },
+  {
+   "skill": 16,
+   "titulo": "Invertir sujeto y verbo con expresiones de lugar",
+   "ancla_html": "#habilidad-16-invertir-sujeto-y-verbo-con-expresiones-de-lugar",
+   "explicacion": "Cuando la expresión de lugar es necesaria al inicio de la oración, el sujeto y el verbo se invierten.",
+   "preguntas": [
+    {
+     "question": "At the northern end of the island ___ a lighthouse that has guided ships since 1820.",
+     "options": [
+      "A. which stands",
+      "B. standing",
+      "C. it stands",
+      "D. stands"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Lugar al inicio: verbo + sujeto, sin \"it\"."
+    },
+    {
+     "question": "So fragile ___ that they can be displayed only in dim light.",
+     "options": [
+      "A. the ancient textiles",
+      "B. the ancient textiles are",
+      "C. are the ancient textiles",
+      "D. they are ancient textiles"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"So\" + adjetivo al inicio provoca inversión: verbo + sujeto."
+    }
+   ]
+  },
+  {
+   "skill": 17,
+   "titulo": "Invertir sujeto y verbo con negativos",
+   "ancla_html": "#habilidad-17-invertir-sujeto-y-verbo-con-negativos",
+   "explicacion": "Cuando una expresión negativa (never, not, hardly, only, rarely) va al inicio, se invierte el sujeto y el verbo.",
+   "preguntas": [
+    {
+     "question": "Only after 1945 ___ widely available to the general public.",
+     "options": [
+      "A. penicillin did become",
+      "B. did penicillin become",
+      "C. became penicillin",
+      "D. penicillin became"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Only\" + tiempo al inicio exige inversión con auxiliar."
+    },
+    {
+     "question": "Seldom ___ in the northern part of the state after the middle of April.",
+     "options": [
+      "A. snow does fall",
+      "B. falls snow",
+      "C. snow falls",
+      "D. does snow fall"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Seldom\" al inicio exige inversión con auxiliar."
+    },
+    {
+     "question": "On no account ___ without the written permission of the director.",
+     "options": [
+      "A. the documents may be copied",
+      "B. may be the documents copied",
+      "C. be copied the documents may",
+      "D. may the documents be copied"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Expresión negativa al inicio: auxiliar + sujeto + verbo."
+    }
+   ]
+  },
+  {
+   "skill": 18,
+   "titulo": "Invertir sujeto y verbo con condicionales",
+   "ancla_html": "#habilidad-18-invertir-sujeto-y-verbo-con-condicionales",
+   "explicacion": "Cuando se omite 'if' en condicionales con had, should o were, se invierten sujeto y verbo.",
+   "preguntas": [
+    {
+     "question": "___ more accurate instruments, the astronomers would have identified the planet years earlier.",
+     "options": [
+      "A. Had they possessed",
+      "B. They had possessed",
+      "C. If they possessed",
+      "D. Possessed they"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Had they possessed\" = \"If they had possessed\"."
+    },
+    {
+     "question": "___ to stop rotating, one side of the planet would become extremely hot.",
+     "options": [
+      "A. Was the Earth if",
+      "B. If the Earth",
+      "C. Were the Earth",
+      "D. The Earth were"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Were the Earth to stop\" = \"If the Earth were to stop\"."
+    }
+   ]
+  },
+  {
+   "skill": 19,
+   "titulo": "Invertir sujeto y verbo con comparaciones",
+   "ancla_html": "#habilidad-19-invertir-sujeto-y-verbo-con-comparaciones",
+   "explicacion": "Después de una comparación, la inversión del sujeto y verbo es opcional (más formal).",
+   "preguntas": [
+    {
+     "question": "Sound travels through water more rapidly than ___ through air.",
+     "options": [
+      "A. traveling it",
+      "B. it does",
+      "C. it is",
+      "D. does"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"It does\" reemplaza a \"sound travels\"; hacen falta sujeto y verbo."
+    }
+   ]
+  }
+ ]
+}

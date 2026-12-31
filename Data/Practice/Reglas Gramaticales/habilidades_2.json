@@ -1,0 +1,3700 @@
+{
+ "_instrucciones": "Una oración por habilidad (20 a 60). El programa oculta la habilidad y cambia el orden.",
+ "sentences": [
+  {
+   "id": 20,
+   "text": "The price of imported vegetables rises during the winter.",
+   "description": "Oración correcta. El sujeto es \"price\" (singular) y concuerda con \"rises\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "20",
+     "titulo": "Hacer que los verbos concuerden después de frases preposicionales",
+     "ancla_html": "#habilidad-20-hacer-que-los-verbos-concuerden-despues-de-frases-preposicionales",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "price",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t3"
+    },
+    {
+     "text": "imported",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "vegetables",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "rises",
+     "type": "verb",
+     "id": "t6"
+    },
+    {
+     "text": "during",
+     "type": "preposition",
+     "id": "t7"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t8"
+    },
+    {
+     "text": "winter",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t5} es el sujeto de la oración?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Está dentro de la frase \"of imported vegetables\"; el sujeto es \"price\".",
+     "explanationIfWrong": "Está dentro de la frase \"of imported vegetables\"; el sujeto es \"price\".",
+     "rule": "El verbo concuerda con el sujeto, no con el sustantivo que sigue a una preposición."
+    },
+    {
+     "question": "¿{t6} concuerda con un sujeto singular?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Price rises\": singular con singular.",
+     "explanationIfWrong": "\"Price rises\": singular con singular.",
+     "rule": "El verbo concuerda con el sujeto, no con el sustantivo que sigue a una preposición."
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "text": "Some of the coins in the collection was found near the river.",
+   "description": "La oración tiene un error. \"Some of the coins\" es plural: debe ser \"were found\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "21",
+     "titulo": "Hacer que los verbos concuerden después de expresiones de cantidad",
+     "ancla_html": "#habilidad-21-hacer-que-los-verbos-concuerden-despues-de-expresiones-de-cantidad",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Some",
+     "type": "pronoun",
+     "id": "t1"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t2"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t3"
+    },
+    {
+     "text": "coins",
+     "type": "noun",
+     "id": "t4"
+    },
+    {
+     "text": "in",
+     "type": "preposition",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "collection",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": "was",
+     "type": "verb-aux",
+     "id": "t8"
+    },
+    {
+     "text": "found",
+     "type": "verb",
+     "id": "t9"
+    },
+    {
+     "text": "near",
+     "type": "preposition",
+     "id": "t10"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t11"
+    },
+    {
+     "text": "river",
+     "type": "noun",
+     "id": "t12"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t13"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t8} por \"were\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es plural: \"were\".",
+     "explanationIfWrong": "Es plural: \"were\".",
+     "rule": "Con all, most, some, half y part of, el verbo concuerda con el sustantivo que sigue a \"of\"."
+    },
+    {
+     "question": "¿El verbo debe concordar con {t4}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Después de \"some of\" manda el sustantivo: \"coins\".",
+     "explanationIfWrong": "Después de \"some of\" manda el sustantivo: \"coins\".",
+     "rule": "Con all, most, some, half y part of, el verbo concuerda con el sustantivo que sigue a \"of\"."
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "text": "Never have the farmers seen such a dry summer.",
+   "description": "Oración correcta. Con \"never\" al inicio se invierte el orden: \"have the farmers seen\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "22",
+     "titulo": "Hacer que los verbos invertidos concuerden",
+     "ancla_html": "#habilidad-22-hacer-que-los-verbos-invertidos-concuerden",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Never",
+     "type": "adverb",
+     "id": "t1"
+    },
+    {
+     "text": "have",
+     "type": "verb",
+     "id": "t2"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t3"
+    },
+    {
+     "text": "farmers",
+     "type": "noun",
+     "id": "t4"
+    },
+    {
+     "text": "seen",
+     "type": "verb",
+     "id": "t5"
+    },
+    {
+     "text": "such",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "dry",
+     "type": "adjective",
+     "id": "t8"
+    },
+    {
+     "text": "summer",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿El sujeto está después de {t2}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "El orden se invierte por \"never\"; el sujeto es \"the farmers\".",
+     "explanationIfWrong": "El orden se invierte por \"never\"; el sujeto es \"the farmers\".",
+     "rule": "Tras una expresión de lugar o una negación inicial, el sujeto va después del verbo y concuerda con él."
+    },
+    {
+     "question": "¿Debería decir \"has\" en lugar de {t2}?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "\"Farmers\" es plural y pide \"have\".",
+     "explanationIfWrong": "\"Farmers\" es plural y pide \"have\".",
+     "rule": "Tras una expresión de lugar o una negación inicial, el sujeto va después del verbo y concuerda con él."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "text": "Nobody in the northern villages remember the great flood.",
+   "description": "La oración tiene un error. \"Nobody\" es singular: debe ser \"remembers\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "23",
+     "titulo": "Hacer que los verbos concuerden después de ciertas palabras",
+     "ancla_html": "#habilidad-23-hacer-que-los-verbos-concuerden-despues-de-ciertas-palabras",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Nobody",
+     "type": "pronoun",
+     "id": "t1"
+    },
+    {
+     "text": "in",
+     "type": "preposition",
+     "id": "t2"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t3"
+    },
+    {
+     "text": "northern",
+     "type": "adjective",
+     "id": "t4"
+    },
+    {
+     "text": "villages",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "remember",
+     "type": "verb",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "great",
+     "type": "adjective",
+     "id": "t8"
+    },
+    {
+     "text": "flood",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t1} lleva verbo plural?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Siempre es singular: \"remembers\".",
+     "explanationIfWrong": "Siempre es singular: \"remembers\".",
+     "rule": "Everyone, nobody, something, each y every siempre llevan verbo singular."
+    },
+    {
+     "question": "¿El sujeto es {t1}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"In the northern villages\" solo indica el lugar.",
+     "explanationIfWrong": "\"In the northern villages\" solo indica el lugar.",
+     "rule": "Everyone, nobody, something, each y every siempre llevan verbo singular."
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "text": "The engineer designed the engine, tested it, and sold the patent.",
+   "description": "Oración correcta. Se unen tres verbos en pasado: designed, tested y sold.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "24",
+     "titulo": "Usa estructura paralela con conjunciones coordinantes",
+     "ancla_html": "#habilidad-24-usa-estructura-paralela-con-conjunciones-coordinantes",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "engineer",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "designed",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "engine",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t6"
+    },
+    {
+     "text": "tested",
+     "type": "verb",
+     "id": "t7"
+    },
+    {
+     "text": "it",
+     "type": "pronoun",
+     "id": "t8"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t9"
+    },
+    {
+     "text": "and",
+     "type": "connector",
+     "id": "t10"
+    },
+    {
+     "text": "sold",
+     "type": "verb",
+     "id": "t11"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t12"
+    },
+    {
+     "text": "patent",
+     "type": "noun",
+     "id": "t13"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t14"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t3}, {t7} y {t11} tienen la misma forma?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Los tres son verbos en pasado simple.",
+     "explanationIfWrong": "Los tres son verbos en pasado simple.",
+     "rule": "And, but y or unen elementos de la misma forma gramatical."
+    },
+    {
+     "question": "¿Haría falta \"selling\" en lugar de {t11}?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Rompería la serie de verbos en pasado.",
+     "explanationIfWrong": "Rompería la serie de verbos en pasado.",
+     "rule": "And, but y or unen elementos de la misma forma gramatical."
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "text": "The disease affects both cattle or sheep.",
+   "description": "La oración tiene un error. La pareja de \"both\" es \"and\": \"both cattle and sheep\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "25",
+     "titulo": "Usa estructura paralela con conjunciones pareadas",
+     "ancla_html": "#habilidad-25-usa-estructura-paralela-con-conjunciones-pareadas",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "disease",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "affects",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "both",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "cattle",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "or",
+     "type": "connector",
+     "id": "t6"
+    },
+    {
+     "text": "sheep",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t8"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t6} por \"and\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Debe ser \"both... and\".",
+     "explanationIfWrong": "Debe ser \"both... and\".",
+     "rule": "Both...and, either...or, neither...nor y not only...but also van en pareja y unen formas iguales."
+    },
+    {
+     "question": "¿{t5} y {t7} tienen la misma forma?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Los dos son sustantivos; por ese lado no hay problema.",
+     "explanationIfWrong": "Los dos son sustantivos; por ese lado no hay problema.",
+     "rule": "Both...and, either...or, neither...nor y not only...but also van en pareja y unen formas iguales."
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "text": "The population of Canada is smaller than that of Mexico.",
+   "description": "Oración correcta. \"That of Mexico\" significa \"la población de México\": se comparan dos poblaciones.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "26",
+     "titulo": "Usa estructura paralela con comparaciones",
+     "ancla_html": "#parte-8-problemas-de-estructura-paralela",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "population",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t3"
+    },
+    {
+     "text": "Canada",
+     "type": "noun",
+     "id": "t4"
+    },
+    {
+     "text": "is",
+     "type": "verb-aux",
+     "id": "t5"
+    },
+    {
+     "text": "smaller",
+     "type": "adjective",
+     "id": "t6"
+    },
+    {
+     "text": "than",
+     "type": "preposition",
+     "id": "t7"
+    },
+    {
+     "text": "that",
+     "type": "pronoun",
+     "id": "t8"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t9"
+    },
+    {
+     "text": "Mexico",
+     "type": "noun",
+     "id": "t10"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t11"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t8} se refiere a {t2}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Evita repetir \"the population\".",
+     "explanationIfWrong": "Evita repetir \"the population\".",
+     "rule": "En una comparación, los dos elementos comparados deben tener la misma forma y ser comparables."
+    },
+    {
+     "question": "¿Sería mejor decir \"smaller than Mexico\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Se compararía una población con un país.",
+     "explanationIfWrong": "Se compararía una población con un país.",
+     "rule": "En una comparación, los dos elementos comparados deben tener la misma forma y ser comparables."
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "text": "The second experiment was importanter than the first.",
+   "description": "La oración tiene un error. \"Important\" es largo: debe ser \"more important\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "27",
+     "titulo": "Formar correctamente comparativos y superlativos",
+     "ancla_html": "#habilidad-27-formar-correctamente-comparativos-y-superlativos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "second",
+     "type": "adjective",
+     "id": "t2"
+    },
+    {
+     "text": "experiment",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "was",
+     "type": "verb-aux",
+     "id": "t4"
+    },
+    {
+     "text": "importanter",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "than",
+     "type": "preposition",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "first",
+     "type": "adjective",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿La forma correcta lleva \"more\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"More important than\".",
+     "explanationIfWrong": "\"More important than\".",
+     "rule": "Adjetivos cortos: -er / -est. Adjetivos largos: more / most. Nunca los dos a la vez."
+    },
+    {
+     "question": "¿\"Important\" es un adjetivo corto?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Tiene tres sílabas, así que se considera largo.",
+     "explanationIfWrong": "Tiene tres sílabas, así que se considera largo.",
+     "rule": "Adjetivos cortos: -er / -est. Adjetivos largos: more / most. Nunca los dos a la vez."
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "text": "Of the twins, Daniel is the taller.",
+   "description": "Oración correcta. Los gemelos son dos: se usa \"the taller\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "28",
+     "titulo": "Usar correctamente comparativos y superlativos",
+     "ancla_html": "#habilidad-28-usar-correctamente-comparativos-y-superlativos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Of",
+     "type": "preposition",
+     "id": "t1"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t2"
+    },
+    {
+     "text": "twins",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t4"
+    },
+    {
+     "text": "Daniel",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "is",
+     "type": "verb-aux",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "taller",
+     "type": "adjective",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Se comparan solo dos personas?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Twins\" son dos.",
+     "explanationIfWrong": "\"Twins\" son dos.",
+     "rule": "El comparativo compara dos elementos; el superlativo destaca uno entre tres o más."
+    },
+    {
+     "question": "¿Sería un error decir \"tallest\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "El superlativo es para tres o más.",
+     "explanationIfWrong": "El superlativo es para tres o más.",
+     "rule": "El comparativo compara dos elementos; el superlativo destaca uno entre tres o más."
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "text": "The older the painting is, the most valuable it becomes.",
+   "description": "La oración tiene un error. Ambas partes llevan comparativo: \"the more valuable\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "29",
+     "titulo": "Usar correctamente la estructura irregular -er, -er",
+     "ancla_html": "#habilidad-29-usar-correctamente-la-estructura-irregular-er-er",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "pronoun",
+     "id": "t1"
+    },
+    {
+     "text": "older",
+     "type": "adjective",
+     "id": "t2"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t3"
+    },
+    {
+     "text": "painting",
+     "type": "noun",
+     "id": "t4"
+    },
+    {
+     "text": "is",
+     "type": "verb-aux",
+     "id": "t5"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "most",
+     "type": "adverb",
+     "id": "t8"
+    },
+    {
+     "text": "valuable",
+     "type": "adjective",
+     "id": "t9"
+    },
+    {
+     "text": "it",
+     "type": "pronoun",
+     "id": "t10"
+    },
+    {
+     "text": "becomes",
+     "type": "verb",
+     "id": "t11"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t12"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t8} es una forma comparativa?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Es superlativo; debe ser \"more\".",
+     "explanationIfWrong": "Es superlativo; debe ser \"more\".",
+     "rule": "\"The\" + comparativo..., \"the\" + comparativo: las dos partes llevan \"the\" y la forma comparativa."
+    },
+    {
+     "question": "¿\"The older\" es una forma comparativa?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "La primera parte está bien.",
+     "explanationIfWrong": "La primera parte está bien.",
+     "rule": "\"The\" + comparativo..., \"the\" + comparativo: las dos partes llevan \"the\" y la forma comparativa."
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "text": "The birds have flown south for the winter.",
+   "description": "Oración correcta. \"Flown\" es el participio de \"fly\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "30",
+     "titulo": "Después de have, usa el participio pasado",
+     "ancla_html": "#habilidad-30-despues-de-have-usa-el-participio-pasado",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "birds",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "have",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "flown",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "south",
+     "type": "adverb",
+     "id": "t5"
+    },
+    {
+     "text": "for",
+     "type": "preposition",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "winter",
+     "type": "noun",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t4} es el participio de \"fly\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Fly, flew, flown.",
+     "explanationIfWrong": "Fly, flew, flown.",
+     "rule": "Después de have, has o had va el participio pasado."
+    },
+    {
+     "question": "¿Debería decir \"have flew\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "\"Flew\" es pasado simple y no va con \"have\".",
+     "explanationIfWrong": "\"Flew\" es pasado simple y no va con \"have\".",
+     "rule": "Después de have, has o had va el participio pasado."
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "text": "The students are prepare a play for the end of the year.",
+   "description": "La oración tiene un error. Después de \"are\" va -ing: \"are preparing\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "31",
+     "titulo": "Después de be, usa el participio presente o el participio pasado",
+     "ancla_html": "#habilidad-31-despues-de-be-usa-el-participio-presente-o-el-participio-pasado",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "students",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "are",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "prepare",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t5"
+    },
+    {
+     "text": "play",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": "for",
+     "type": "preposition",
+     "id": "t7"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t8"
+    },
+    {
+     "text": "end",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t10"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t11"
+    },
+    {
+     "text": "year",
+     "type": "noun",
+     "id": "t12"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t13"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t4} puede ir después de {t3}?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Debe ser \"preparing\".",
+     "explanationIfWrong": "Debe ser \"preparing\".",
+     "rule": "Después de be va el participio presente (-ing) o el participio pasado."
+    },
+    {
+     "question": "¿{t3} es una forma de \"be\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Por eso no puede seguirle la forma base.",
+     "explanationIfWrong": "Por eso no puede seguirle la forma base.",
+     "rule": "Después de be va el participio presente (-ing) o el participio pasado."
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "text": "The new drug could save thousands of lives.",
+   "description": "Oración correcta. Después de \"could\" va la forma base \"save\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "32",
+     "titulo": "Después de will, would u otros modales, usa la forma base del verbo",
+     "ancla_html": "#habilidad-32-despues-de-will-would-u-otros-modales-usa-la-forma-base-del-verbo",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "new",
+     "type": "adjective",
+     "id": "t2"
+    },
+    {
+     "text": "drug",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "could",
+     "type": "verb-aux",
+     "id": "t4"
+    },
+    {
+     "text": "save",
+     "type": "verb",
+     "id": "t5"
+    },
+    {
+     "text": "thousands",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t7"
+    },
+    {
+     "text": "lives",
+     "type": "noun",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t5} está en forma base?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es lo que pide un modal.",
+     "explanationIfWrong": "Es lo que pide un modal.",
+     "rule": "Después de will, would, can, could, may, might, must y should va la forma base."
+    },
+    {
+     "question": "¿Como el sujeto es singular, debería decir \"could saves\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "El verbo después de un modal nunca lleva -s.",
+     "explanationIfWrong": "El verbo después de un modal nunca lleva -s.",
+     "rule": "Después de will, would, can, could, may, might, must y should va la forma base."
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "text": "When the king entered the room, everyone stands up.",
+   "description": "La oración tiene un error. Las dos acciones son pasadas: debe ser \"stood\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "33",
+     "titulo": "Saber cuándo usar el pasado con el presente",
+     "ancla_html": "#habilidad-33-saber-cuando-usar-el-pasado-con-el-presente",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "When",
+     "type": "connector",
+     "id": "t1"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t2"
+    },
+    {
+     "text": "king",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "entered",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t5"
+    },
+    {
+     "text": "room",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t7"
+    },
+    {
+     "text": "everyone",
+     "type": "pronoun",
+     "id": "t8"
+    },
+    {
+     "text": "stands",
+     "type": "verb",
+     "id": "t9"
+    },
+    {
+     "text": "up",
+     "type": "preposition",
+     "id": "t10"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t11"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t9} por \"stood\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Está en presente; debe ser \"stood\".",
+     "explanationIfWrong": "Está en presente; debe ser \"stood\".",
+     "rule": "No se mezcla el pasado con el presente si las dos acciones ocurren en el mismo tiempo."
+    },
+    {
+     "question": "¿{t4} está en pasado?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Sitúa la escena en el pasado.",
+     "explanationIfWrong": "Sitúa la escena en el pasado.",
+     "rule": "No se mezcla el pasado con el presente si las dos acciones ocurren en el mismo tiempo."
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "text": "The guests had left before the fire started.",
+   "description": "Oración correcta. \"Had left\" es anterior a \"started\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "34",
+     "titulo": "Usar have y had correctamente",
+     "ancla_html": "#habilidad-34-usar-have-y-had-correctamente",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "guests",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "had",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "left",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "before",
+     "type": "connector",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "fire",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": "started",
+     "type": "verb",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿La salida ocurrió antes que el incendio?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Lo indica \"before\".",
+     "explanationIfWrong": "Lo indica \"before\".",
+     "rule": "\"Have\" + participio llega hasta el presente; \"had\" + participio es anterior a otra acción pasada."
+    },
+    {
+     "question": "¿Debería decir \"have left\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Antes de otra acción pasada se usa \"had\".",
+     "explanationIfWrong": "Antes de otra acción pasada se usa \"had\".",
+     "rule": "\"Have\" + participio llega hasta el presente; \"had\" + participio es anterior a otra acción pasada."
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "text": "The two countries have signed the treaty in 1978.",
+   "description": "La oración tiene un error. \"In 1978\" es un momento terminado: debe ser \"signed\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "35",
+     "titulo": "Usar el tiempo correcto con expresiones de tiempo",
+     "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "two",
+     "type": "number",
+     "id": "t2"
+    },
+    {
+     "text": "countries",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "have",
+     "type": "verb-aux",
+     "id": "t4"
+    },
+    {
+     "text": "signed",
+     "type": "verb",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "treaty",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": "in",
+     "type": "preposition",
+     "id": "t8"
+    },
+    {
+     "text": "1978",
+     "type": "number",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿El presente perfecto puede ir con \"in 1978\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Se usa el pasado simple: \"signed\".",
+     "explanationIfWrong": "Se usa el pasado simple: \"signed\".",
+     "rule": "\"Ago\", \"last\" e \"in + año\" piden pasado simple; \"since\" y \"lately\" piden presente perfecto; \"by + pasado\", pasado perfecto."
+    },
+    {
+     "question": "¿\"in 1978\" es un momento terminado?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Indica un punto concreto del pasado.",
+     "explanationIfWrong": "Indica un punto concreto del pasado.",
+     "rule": "\"Ago\", \"last\" e \"in + año\" piden pasado simple; \"since\" y \"lately\" piden presente perfecto; \"by + pasado\", pasado perfecto."
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "text": "The pilot promised that the plane would arrive on time.",
+   "description": "Oración correcta. Con \"promised\" (pasado) va \"would arrive\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "36",
+     "titulo": "Usar el tiempo correcto con will y would",
+     "ancla_html": "#habilidad-36-usar-el-tiempo-correcto-con-will-y-would",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "pilot",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "promised",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "that",
+     "type": "connector",
+     "id": "t4"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t5"
+    },
+    {
+     "text": "plane",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": "would",
+     "type": "verb-aux",
+     "id": "t7"
+    },
+    {
+     "text": "arrive",
+     "type": "verb",
+     "id": "t8"
+    },
+    {
+     "text": "on",
+     "type": "preposition",
+     "id": "t9"
+    },
+    {
+     "text": "time",
+     "type": "noun",
+     "id": "t10"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t11"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t3} está en pasado?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Por eso va con \"would\".",
+     "explanationIfWrong": "Por eso va con \"would\".",
+     "rule": "\"Will\" va con verbos en presente; \"would\", con verbos en pasado."
+    },
+    {
+     "question": "¿Debería decir \"will arrive\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "\"Will\" acompaña a un verbo en presente.",
+     "explanationIfWrong": "\"Will\" acompaña a un verbo en presente.",
+     "rule": "\"Will\" va con verbos en presente; \"would\", con verbos en pasado."
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "text": "The windows were broke by the strong wind.",
+   "description": "La oración tiene un error. El participio de \"break\" es \"broken\": \"were broken\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "37",
+     "titulo": "Usar la forma correcta del pasivo",
+     "ancla_html": "#habilidad-37-usar-la-forma-correcta-del-pasivo",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "windows",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "were",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "broke",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "by",
+     "type": "preposition",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "strong",
+     "type": "adjective",
+     "id": "t7"
+    },
+    {
+     "text": "wind",
+     "type": "noun",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t4} por \"broken\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es pasado simple; el participio es \"broken\".",
+     "explanationIfWrong": "Es pasado simple; el participio es \"broken\".",
+     "rule": "Pasiva: be + participio pasado; si se dice quién actúa, va después de \"by\"."
+    },
+    {
+     "question": "¿Las ventanas reciben la acción?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "La realiza el viento, así que la pasiva es adecuada.",
+     "explanationIfWrong": "La realiza el viento, así que la pasiva es adecuada.",
+     "rule": "Pasiva: be + participio pasado; si se dice quién actúa, va después de \"by\"."
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "text": "The storm destroyed several houses near the beach.",
+   "description": "Oración correcta. La tormenta realiza la acción: la voz activa es correcta.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "38",
+     "titulo": "Reconocer significados activos y pasivos",
+     "ancla_html": "#habilidad-38-reconocer-significados-activos-y-pasivos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "storm",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "destroyed",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "several",
+     "type": "adjective",
+     "id": "t4"
+    },
+    {
+     "text": "houses",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "near",
+     "type": "preposition",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "beach",
+     "type": "noun",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t2} realiza la acción?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "La tormenta destruye.",
+     "explanationIfWrong": "La tormenta destruye.",
+     "rule": "Si el sujeto recibe la acción, el verbo va en pasiva; si la realiza, en activa."
+    },
+    {
+     "question": "¿Sería un error decir \"was destroyed\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Significaría que la tormenta recibió la acción.",
+     "explanationIfWrong": "Significaría que la tormenta recibió la acción.",
+     "rule": "Si el sujeto recibe la acción, el verbo va en pasiva; si la realiza, en activa."
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "text": "The guide speaks several language and lives near both museums.",
+   "description": "La oración tiene un error. \"Several\" pide plural: \"several languages\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "39",
+     "titulo": "Usar el sustantivo singular o plural correcto",
+     "ancla_html": "#habilidad-39-usar-el-sustantivo-singular-o-plural-correcto",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "guide",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "speaks",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "several",
+     "type": "adjective",
+     "id": "t4"
+    },
+    {
+     "text": "language",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "and",
+     "type": "connector",
+     "id": "t6"
+    },
+    {
+     "text": "lives",
+     "type": "verb",
+     "id": "t7"
+    },
+    {
+     "text": "near",
+     "type": "preposition",
+     "id": "t8"
+    },
+    {
+     "text": "both",
+     "type": "article",
+     "id": "t9"
+    },
+    {
+     "text": "museums",
+     "type": "noun",
+     "id": "t10"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t11"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t5} por \"languages\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Debe ser \"languages\".",
+     "explanationIfWrong": "Debe ser \"languages\".",
+     "rule": "Each, every, one y a van con singular; many, several, both y one of the, con plural."
+    },
+    {
+     "question": "¿\"both museums\" es correcto?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Both\" pide plural y \"museums\" lo es.",
+     "explanationIfWrong": "\"Both\" pide plural y \"museums\" lo es.",
+     "rule": "Each, every, one y a van con singular; many, several, both y one of the, con plural."
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "text": "A large amount of money was spent on the bridge.",
+   "description": "Oración correcta. \"Money\" es incontable y va con \"amount\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "40",
+     "titulo": "Distinguir sustantivos contables e incontables",
+     "ancla_html": "#habilidad-40-distinguir-sustantivos-contables-e-incontables",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "A",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "large",
+     "type": "adjective",
+     "id": "t2"
+    },
+    {
+     "text": "amount",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "of",
+     "type": "preposition",
+     "id": "t4"
+    },
+    {
+     "text": "money",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "was",
+     "type": "verb-aux",
+     "id": "t6"
+    },
+    {
+     "text": "spent",
+     "type": "verb",
+     "id": "t7"
+    },
+    {
+     "text": "on",
+     "type": "preposition",
+     "id": "t8"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t9"
+    },
+    {
+     "text": "bridge",
+     "type": "noun",
+     "id": "t10"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t11"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t5} es incontable en inglés?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "No se dice \"two moneys\".",
+     "explanationIfWrong": "No se dice \"two moneys\".",
+     "rule": "Many, few, fewer y number van con contables; much, little, less y amount, con incontables."
+    },
+    {
+     "question": "¿Debería decir \"a large number of money\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "\"Number\" va con contables.",
+     "explanationIfWrong": "\"Number\" va con contables.",
+     "rule": "Many, few, fewer y number van con contables; much, little, less y amount, con incontables."
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "text": "Three womans were elected to the council last year.",
+   "description": "La oración tiene un error. El plural de \"woman\" es \"women\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "41",
+     "titulo": "Reconocer plurales irregulares de sustantivos",
+     "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Three",
+     "type": "number",
+     "id": "t1"
+    },
+    {
+     "text": "womans",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "were",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "elected",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "to",
+     "type": "preposition",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "council",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": "last",
+     "type": "adjective",
+     "id": "t8"
+    },
+    {
+     "text": "year",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t2} por \"women\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es irregular: \"women\".",
+     "explanationIfWrong": "Es irregular: \"women\".",
+     "rule": "Algunos plurales son irregulares: men, children, teeth, feet, mice, criteria, phenomena, bacteria, analyses."
+    },
+    {
+     "question": "¿{t1} pide un sustantivo plural?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "El problema no es el número, sino cómo se forma.",
+     "explanationIfWrong": "El problema no es el número, sino cómo se forma.",
+     "rule": "Algunos plurales son irregulares: men, children, teeth, feet, mice, criteria, phenomena, bacteria, analyses."
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "text": "The economist predicted a slow recovery.",
+   "description": "Oración correcta. \"Economist\" es la persona que hace la predicción.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "42",
+     "titulo": "Distinguir la persona de la cosa",
+     "ancla_html": "#habilidad-42-distinguir-la-persona-de-la-cosa",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "economist",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "predicted",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "slow",
+     "type": "adjective",
+     "id": "t5"
+    },
+    {
+     "text": "recovery",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t7"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t2} nombra a una persona?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Una persona puede predecir.",
+     "explanationIfWrong": "Una persona puede predecir.",
+     "rule": "Hay que distinguir a la persona (scientist) de la actividad o cosa (science)."
+    },
+    {
+     "question": "¿Sería un error decir \"The economy predicted\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "La economía no puede hacer predicciones.",
+     "explanationIfWrong": "La economía no puede hacer predicciones.",
+     "rule": "Hay que distinguir a la persona (scientist) de la actividad o cosa (science)."
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "text": "The letter from the lawyer was addressed to my parents and he.",
+   "description": "La oración tiene un error. Después de \"to\" va un pronombre objeto: \"him\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "43",
+     "titulo": "Distinguir pronombres sujeto y objeto",
+     "ancla_html": "#habilidad-43-distinguir-pronombres-sujeto-y-objeto",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "letter",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "from",
+     "type": "preposition",
+     "id": "t3"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "lawyer",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "was",
+     "type": "verb-aux",
+     "id": "t6"
+    },
+    {
+     "text": "addressed",
+     "type": "verb",
+     "id": "t7"
+    },
+    {
+     "text": "to",
+     "type": "preposition",
+     "id": "t8"
+    },
+    {
+     "text": "my",
+     "type": "pronoun",
+     "id": "t9"
+    },
+    {
+     "text": "parents",
+     "type": "noun",
+     "id": "t10"
+    },
+    {
+     "text": "and",
+     "type": "connector",
+     "id": "t11"
+    },
+    {
+     "text": "he",
+     "type": "pronoun",
+     "id": "t12"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t13"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t12} por \"him\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es forma de sujeto; debe ser \"him\".",
+     "explanationIfWrong": "Es forma de sujeto; debe ser \"him\".",
+     "rule": "I, he, she, we, they son sujetos; me, him, her, us, them son objetos de verbo o preposición."
+    },
+    {
+     "question": "¿El último pronombre depende de la preposición {t8}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"To my parents and (to)...\".",
+     "explanationIfWrong": "\"To my parents and (to)...\".",
+     "rule": "I, he, she, we, they son sujetos; me, him, her, us, them son objetos de verbo o preposición."
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "text": "Our apartment is smaller than theirs.",
+   "description": "Oración correcta. \"Our\" va antes del sustantivo y \"theirs\" va solo.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "44",
+     "titulo": "Distinguir adjetivos posesivos y pronombres posesivos",
+     "ancla_html": "#habilidad-44-distinguir-adjetivos-posesivos-y-pronombres-posesivos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Our",
+     "type": "pronoun",
+     "id": "t1"
+    },
+    {
+     "text": "apartment",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "is",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "smaller",
+     "type": "adjective",
+     "id": "t4"
+    },
+    {
+     "text": "than",
+     "type": "preposition",
+     "id": "t5"
+    },
+    {
+     "text": "theirs",
+     "type": "pronoun",
+     "id": "t6"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t7"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t6} puede ir sin sustantivo?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Significa \"su apartamento\".",
+     "explanationIfWrong": "Significa \"su apartamento\".",
+     "rule": "My, your, her, our, their van antes de un sustantivo; mine, yours, hers, ours, theirs van solos."
+    },
+    {
+     "question": "¿Sería un error decir \"Ours apartment\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Antes de un sustantivo va \"our\".",
+     "explanationIfWrong": "Antes de un sustantivo va \"our\".",
+     "rule": "My, your, her, our, their van antes de un sustantivo; mine, yours, hers, ours, theirs van solos."
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "text": "If you find the keys, please leave it on the table.",
+   "description": "La oración tiene un error. \"Keys\" es plural: debe ser \"them\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "45",
+     "titulo": "Verificar la referencia del pronombre para concordancia",
+     "ancla_html": "#habilidad-45-verificar-la-referencia-del-pronombre-para-concordancia",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "If",
+     "type": "connector",
+     "id": "t1"
+    },
+    {
+     "text": "you",
+     "type": "pronoun",
+     "id": "t2"
+    },
+    {
+     "text": "find",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "keys",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t6"
+    },
+    {
+     "text": "please",
+     "type": "other",
+     "id": "t7"
+    },
+    {
+     "text": "leave",
+     "type": "verb",
+     "id": "t8"
+    },
+    {
+     "text": "it",
+     "type": "pronoun",
+     "id": "t9"
+    },
+    {
+     "text": "on",
+     "type": "preposition",
+     "id": "t10"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t11"
+    },
+    {
+     "text": "table",
+     "type": "noun",
+     "id": "t12"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t13"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t9} puede referirse a un plural?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Es singular; debe ser \"them\".",
+     "explanationIfWrong": "Es singular; debe ser \"them\".",
+     "rule": "Un pronombre debe concordar con el sustantivo al que se refiere."
+    },
+    {
+     "question": "¿El pronombre se refiere a {t5}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Lo que hay que dejar son las llaves.",
+     "explanationIfWrong": "Lo que hay que dejar son las llaves.",
+     "rule": "Un pronombre debe concordar con el sustantivo al que se refiere."
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "text": "The extremely heavy truck moved slowly.",
+   "description": "Oración correcta. \"Extremely\" modifica a \"heavy\" y \"slowly\", a \"moved\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "46",
+     "titulo": "Usar correctamente adjetivos y adverbios básicos",
+     "ancla_html": "#habilidad-46-usar-correctamente-adjetivos-y-adverbios-basicos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "extremely",
+     "type": "adverb",
+     "id": "t2"
+    },
+    {
+     "text": "heavy",
+     "type": "adjective",
+     "id": "t3"
+    },
+    {
+     "text": "truck",
+     "type": "noun",
+     "id": "t4"
+    },
+    {
+     "text": "moved",
+     "type": "verb",
+     "id": "t5"
+    },
+    {
+     "text": "slowly",
+     "type": "adverb",
+     "id": "t6"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t7"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t2} modifica a un adjetivo?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Modifica a \"heavy\", y para eso se usa un adverbio.",
+     "explanationIfWrong": "Modifica a \"heavy\", y para eso se usa un adverbio.",
+     "rule": "El adjetivo describe a un sustantivo; el adverbio, a un verbo, adjetivo u otro adverbio."
+    },
+    {
+     "question": "¿Debería decir \"moved slow\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Un verbo de acción se describe con un adverbio: \"slowly\".",
+     "explanationIfWrong": "Un verbo de acción se describe con un adverbio: \"slowly\".",
+     "rule": "El adjetivo describe a un sustantivo; el adverbio, a un verbo, adjetivo u otro adverbio."
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "text": "The patient seemed nervously before the operation, but he became calm.",
+   "description": "La oración tiene un error. \"Seemed\" es verbo de enlace: debe ser \"nervous\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "47",
+     "titulo": "Usar adjetivos después de verbos de enlace",
+     "ancla_html": "#habilidad-47-usar-adjetivos-despues-de-verbos-de-enlace",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "patient",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "seemed",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "nervously",
+     "type": "adverb",
+     "id": "t4"
+    },
+    {
+     "text": "before",
+     "type": "preposition",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "operation",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t8"
+    },
+    {
+     "text": "but",
+     "type": "connector",
+     "id": "t9"
+    },
+    {
+     "text": "he",
+     "type": "pronoun",
+     "id": "t10"
+    },
+    {
+     "text": "became",
+     "type": "verb",
+     "id": "t11"
+    },
+    {
+     "text": "calm",
+     "type": "adjective",
+     "id": "t12"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t13"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t4} describe bien el estado del paciente?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Después de \"seemed\" va el adjetivo \"nervous\".",
+     "explanationIfWrong": "Después de \"seemed\" va el adjetivo \"nervous\".",
+     "rule": "Después de be, seem, look, feel, smell, taste, sound y become va un adjetivo que describe al sujeto."
+    },
+    {
+     "question": "¿{t12} es correcto después de {t11}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Become\" es verbo de enlace y lleva adjetivo.",
+     "explanationIfWrong": "\"Become\" es verbo de enlace y lleva adjetivo.",
+     "rule": "Después de be, seem, look, feel, smell, taste, sound y become va un adjetivo que describe al sujeto."
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "text": "The judge carefully read the official document.",
+   "description": "Oración correcta. \"Carefully\" va antes del verbo y \"official\", antes del sustantivo.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "48",
+     "titulo": "Posicionar correctamente adjetivos y adverbios",
+     "ancla_html": "#habilidad-48-posicionar-correctamente-adjetivos-y-adverbios",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "judge",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "carefully",
+     "type": "adverb",
+     "id": "t3"
+    },
+    {
+     "text": "read",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t5"
+    },
+    {
+     "text": "official",
+     "type": "adjective",
+     "id": "t6"
+    },
+    {
+     "text": "document",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t8"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t6} está en la posición correcta?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "El adjetivo va antes del sustantivo.",
+     "explanationIfWrong": "El adjetivo va antes del sustantivo.",
+     "rule": "El adjetivo va antes del sustantivo; el adverbio no va entre el verbo y su objeto."
+    },
+    {
+     "question": "¿Debería decir \"read carefully the official document\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "El adverbio separaría el verbo de su objeto.",
+     "explanationIfWrong": "El adverbio separaría el verbo de su objeto.",
+     "rule": "El adjetivo va antes del sustantivo; el adverbio no va entre el verbo y su objeto."
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "text": "The lawyer sent a friend letter to the neighbors.",
+   "description": "La oración tiene un error. Se necesita el adjetivo \"friendly\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "49",
+     "titulo": "Reconocer adjetivos terminados en -ly",
+     "ancla_html": "#habilidad-49-reconocer-adjetivos-terminados-en-ly",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "lawyer",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "sent",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "friend",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "letter",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": "to",
+     "type": "preposition",
+     "id": "t7"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t8"
+    },
+    {
+     "text": "neighbors",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t5} por \"friendly\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es un sustantivo; el adjetivo es \"friendly\".",
+     "explanationIfWrong": "Es un sustantivo; el adjetivo es \"friendly\".",
+     "rule": "Friendly, lovely, lonely, costly, daily, weekly, monthly, yearly terminan en -ly, pero son adjetivos."
+    },
+    {
+     "question": "¿Antes de {t6} hace falta un adjetivo?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Se describe cómo es la carta.",
+     "explanationIfWrong": "Se describe cómo es la carta.",
+     "rule": "Friendly, lovely, lonely, costly, daily, weekly, monthly, yearly terminan en -ly, pero son adjetivos."
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "text": "The baby was asleep when the visitors arrived.",
+   "description": "Oración correcta. \"Asleep\" va después de \"was\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "50",
+     "titulo": "Usar correctamente los adjetivos predicativos",
+     "ancla_html": "#habilidad-50-usar-correctamente-los-adjetivos-predicativos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "baby",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "was",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "asleep",
+     "type": "adjective",
+     "id": "t4"
+    },
+    {
+     "text": "when",
+     "type": "connector",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "visitors",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": "arrived",
+     "type": "verb",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t4} va después de un verbo de enlace?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Was\" es verbo de enlace.",
+     "explanationIfWrong": "\"Was\" es verbo de enlace.",
+     "rule": "Alike, alive, alone, afraid, asleep van después del verbo de enlace, nunca antes del sustantivo."
+    },
+    {
+     "question": "¿Sería correcto \"the asleep baby\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Antes del sustantivo se dice \"sleeping\".",
+     "explanationIfWrong": "Antes del sustantivo se dice \"sleeping\".",
+     "rule": "Alike, alive, alone, afraid, asleep van después del verbo de enlace, nunca antes del sustantivo."
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "text": "The audience left early because the movie was bored.",
+   "description": "La oración tiene un error. La película causa el aburrimiento: \"boring\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "51",
+     "titulo": "Usar correctamente los adjetivos terminados en -ed e -ing",
+     "ancla_html": "#habilidad-51-usar-correctamente-los-adjetivos-terminados-en-ed-e-ing",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "audience",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "left",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "early",
+     "type": "adverb",
+     "id": "t4"
+    },
+    {
+     "text": "because",
+     "type": "connector",
+     "id": "t5"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t6"
+    },
+    {
+     "text": "movie",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": "was",
+     "type": "verb-aux",
+     "id": "t8"
+    },
+    {
+     "text": "bored",
+     "type": "verb",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿La forma con -ed describe a quien causa la sensación?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Describe a quien la siente; aquí va \"boring\".",
+     "explanationIfWrong": "Describe a quien la siente; aquí va \"boring\".",
+     "rule": "-ing: el sustantivo causa o realiza la acción; -ed: la recibe o la siente."
+    },
+    {
+     "question": "¿La película causa el aburrimiento?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Quien lo siente es el público.",
+     "explanationIfWrong": "Quien lo siente es el público.",
+     "rule": "-ing: el sustantivo causa o realiza la acción; -ed: la recibe o la siente."
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "text": "It is an honor to receive a European award.",
+   "description": "Oración correcta. La \"h\" de \"honor\" es muda y \"European\" suena con /y/.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "52",
+     "titulo": "Usar correctamente a y an",
+     "ancla_html": "#habilidad-52-usar-correctamente-a-y-an",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "It",
+     "type": "pronoun",
+     "id": "t1"
+    },
+    {
+     "text": "is",
+     "type": "verb-aux",
+     "id": "t2"
+    },
+    {
+     "text": "an",
+     "type": "article",
+     "id": "t3"
+    },
+    {
+     "text": "honor",
+     "type": "noun",
+     "id": "t4"
+    },
+    {
+     "text": "to",
+     "type": "particle",
+     "id": "t5"
+    },
+    {
+     "text": "receive",
+     "type": "verb",
+     "id": "t6"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "European",
+     "type": "adjective",
+     "id": "t8"
+    },
+    {
+     "text": "award",
+     "type": "noun",
+     "id": "t9"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t10"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿\"an honor\" es correcto?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "La \"h\" es muda y se oye una vocal.",
+     "explanationIfWrong": "La \"h\" es muda y se oye una vocal.",
+     "rule": "\"A\" va antes de sonido consonántico y \"an\", antes de sonido vocálico. Cuenta el sonido, no la letra."
+    },
+    {
+     "question": "¿Sería un error decir \"an European award\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"European\" empieza con sonido /y/.",
+     "explanationIfWrong": "\"European\" empieza con sonido /y/.",
+     "rule": "\"A\" va antes de sonido consonántico y \"an\", antes de sonido vocálico. Cuenta el sonido, no la letra."
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "text": "She is a best student in the class.",
+   "description": "La oración tiene un error. El superlativo identifica a una sola persona: \"the best\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "53",
+     "titulo": "Usar correctamente the",
+     "ancla_html": "#habilidad-53-usar-correctamente-the",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "She",
+     "type": "pronoun",
+     "id": "t1"
+    },
+    {
+     "text": "is",
+     "type": "verb-aux",
+     "id": "t2"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t3"
+    },
+    {
+     "text": "best",
+     "type": "adjective",
+     "id": "t4"
+    },
+    {
+     "text": "student",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "in",
+     "type": "preposition",
+     "id": "t6"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "class",
+     "type": "noun",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Habría que cambiar {t3} por \"the\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Lleva \"the\".",
+     "explanationIfWrong": "Lleva \"the\".",
+     "rule": "\"The\" se usa cuando hay uno solo o ya se sabe cuál es; \"a\", cuando es uno entre varios."
+    },
+    {
+     "question": "¿{t4} señala a una sola persona?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Solo una puede ser la mejor.",
+     "explanationIfWrong": "Solo una puede ser la mejor.",
+     "rule": "\"The\" se usa cuando hay uno solo o ya se sabe cuál es; \"a\", cuando es uno entre varios."
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "text": "The farmer sold some land but did not buy any animals.",
+   "description": "Oración correcta. \"Some\" en la afirmación y \"any\" en la negación.",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "54",
+     "titulo": "Usar correctamente some y any",
+     "ancla_html": "#parte-17-problemas-con-articulos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "farmer",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "sold",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "some",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "land",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "but",
+     "type": "connector",
+     "id": "t6"
+    },
+    {
+     "text": "did",
+     "type": "verb-aux",
+     "id": "t7"
+    },
+    {
+     "text": "not",
+     "type": "particle",
+     "id": "t8"
+    },
+    {
+     "text": "buy",
+     "type": "verb",
+     "id": "t9"
+    },
+    {
+     "text": "any",
+     "type": "article",
+     "id": "t10"
+    },
+    {
+     "text": "animals",
+     "type": "noun",
+     "id": "t11"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t12"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t10} está en una parte negativa?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Did not buy any animals\".",
+     "explanationIfWrong": "\"Did not buy any animals\".",
+     "rule": "\"Some\" va en afirmaciones; \"any\", en negaciones y preguntas."
+    },
+    {
+     "question": "¿Sería un error decir \"sold any land\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Es una afirmación: \"some land\".",
+     "explanationIfWrong": "Es una afirmación: \"some land\".",
+     "rule": "\"Some\" va en afirmaciones; \"any\", en negaciones y preguntas."
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "text": "The recipe requires a little eggs and a little sugar.",
+   "description": "La oración tiene un error. \"Eggs\" es contable: \"a few eggs\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "55",
+     "titulo": "Usar correctamente a few y a little",
+     "ancla_html": "#parte-17-problemas-con-articulos",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "recipe",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "requires",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "little",
+     "type": "adjective",
+     "id": "t5"
+    },
+    {
+     "text": "eggs",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": "and",
+     "type": "connector",
+     "id": "t7"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t8"
+    },
+    {
+     "text": "little",
+     "type": "adjective",
+     "id": "t9"
+    },
+    {
+     "text": "sugar",
+     "type": "noun",
+     "id": "t10"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t11"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t6} puede ir con \"a little\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Es contable: \"a few eggs\".",
+     "explanationIfWrong": "Es contable: \"a few eggs\".",
+     "rule": "\"A few / few\" van con contables; \"a little / little\", con incontables."
+    },
+    {
+     "question": "¿\"a little sugar\" es correcto?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Sugar\" es incontable.",
+     "explanationIfWrong": "\"Sugar\" es incontable.",
+     "rule": "\"A few / few\" van con contables; \"a little / little\", con incontables."
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "text": "Many island nations rely on tourism.",
+   "description": "Oración correcta. La expresión correcta es \"rely on\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "56",
+     "titulo": "Reconocer preposiciones incorrectas",
+     "ancla_html": "#habilidad-56-reconocer-preposiciones-incorrectas",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Many",
+     "type": "adjective",
+     "id": "t1"
+    },
+    {
+     "text": "island",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "nations",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "rely",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "on",
+     "type": "preposition",
+     "id": "t5"
+    },
+    {
+     "text": "tourism",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t7"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t5} es la preposición que acompaña a {t4}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Rely on\" significa \"depender de\".",
+     "explanationIfWrong": "\"Rely on\" significa \"depender de\".",
+     "rule": "Muchos verbos y adjetivos exigen una preposición fija: rely on, afraid of, interested in, responsible for."
+    },
+    {
+     "question": "¿Sería un error decir \"rely of\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Esa combinación no existe en inglés.",
+     "explanationIfWrong": "Esa combinación no existe en inglés.",
+     "rule": "Muchos verbos y adjetivos exigen una preposición fija: rely on, afraid of, interested in, responsible for."
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "text": "This old violin belongs my grandfather.",
+   "description": "La oración tiene un error. Falta \"to\": \"belongs to my grandfather\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "57",
+     "titulo": "Reconocer cuándo se han omitido preposiciones",
+     "ancla_html": "#habilidad-57-reconocer-cuando-se-han-omitido-preposiciones",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "This",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "old",
+     "type": "adjective",
+     "id": "t2"
+    },
+    {
+     "text": "violin",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": "belongs",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "my",
+     "type": "pronoun",
+     "id": "t5"
+    },
+    {
+     "text": "grandfather",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t7"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t4} puede ir seguido directamente de un objeto?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Siempre lleva \"to\".",
+     "explanationIfWrong": "Siempre lleva \"to\".",
+     "rule": "Algunos verbos no pueden perder su preposición: wait for, look at, belong to, laugh at."
+    },
+    {
+     "question": "¿Falta una palabra entre {t4} y {t5}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Falta la preposición \"to\".",
+     "explanationIfWrong": "Falta la preposición \"to\".",
+     "rule": "Algunos verbos no pueden perder su preposición: wait for, look at, belong to, laugh at."
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "text": "The board will make a decision tomorrow.",
+   "description": "Oración correcta. La expresión es \"make a decision\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "58",
+     "titulo": "Distinguir make y do",
+     "ancla_html": "#habilidad-58-distinguir-make-y-do",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "The",
+     "type": "article",
+     "id": "t1"
+    },
+    {
+     "text": "board",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "will",
+     "type": "verb-aux",
+     "id": "t3"
+    },
+    {
+     "text": "make",
+     "type": "verb",
+     "id": "t4"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t5"
+    },
+    {
+     "text": "decision",
+     "type": "noun",
+     "id": "t6"
+    },
+    {
+     "text": "tomorrow",
+     "type": "noun",
+     "id": "t7"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t8"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t4} es el verbo correcto con {t6}?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Make a decision\" es una expresión fija.",
+     "explanationIfWrong": "\"Make a decision\" es una expresión fija.",
+     "rule": "\"Make\" es crear o construir (make a decision); \"do\" es realizar una tarea (do homework, do a favor)."
+    },
+    {
+     "question": "¿Debería decir \"do a decision\"?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Esa combinación no se usa.",
+     "explanationIfWrong": "Esa combinación no se usa.",
+     "rule": "\"Make\" es crear o construir (make a decision); \"do\" es realizar una tarea (do homework, do a favor)."
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "text": "Alike his father, Peter became a doctor.",
+   "description": "La oración tiene un error. Antes de un sustantivo va \"like\": \"Like his father\".",
+   "is_correct": false,
+   "skills": [
+    {
+     "skill": "59",
+     "titulo": "Distinguir like, alike, unlike y dislike",
+     "ancla_html": "#habilidad-59-distinguir-like-alike-unlike-y-dislike",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Alike",
+     "type": "preposition",
+     "id": "t1"
+    },
+    {
+     "text": "his",
+     "type": "pronoun",
+     "id": "t2"
+    },
+    {
+     "text": "father",
+     "type": "noun",
+     "id": "t3"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t4"
+    },
+    {
+     "text": "Peter",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": "became",
+     "type": "verb",
+     "id": "t6"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t7"
+    },
+    {
+     "text": "doctor",
+     "type": "noun",
+     "id": "t8"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t9"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": false,
+     "verdict": true,
+     "explanationIfCorrect": "La oración tiene un error.",
+     "explanationIfWrong": "La oración tiene un error.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿{t1} puede llevar un objeto?",
+     "correctAnswer": false,
+     "explanationIfCorrect": "Aquí corresponde \"Like\".",
+     "explanationIfWrong": "Aquí corresponde \"Like\".",
+     "rule": "\"Like\" y \"unlike\" van antes de un sustantivo; \"alike\" va después del verbo; \"dislike\" es \"no gustar\"."
+    },
+    {
+     "question": "¿Después de la primera palabra hay un sustantivo?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"His father\" es su objeto.",
+     "explanationIfWrong": "\"His father\" es su objeto.",
+     "rule": "\"Like\" y \"unlike\" van antes de un sustantivo; \"alike\" va después del verbo; \"dislike\" es \"no gustar\"."
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "text": "One twin became a lawyer, and the other became a teacher.",
+   "description": "Oración correcta. De dos, el que falta es \"the other\".",
+   "is_correct": true,
+   "skills": [
+    {
+     "skill": "60",
+     "titulo": "Distinguir other, another y others",
+     "ancla_html": "#habilidad-60-distinguir-other-another-y-others",
+     "area": "Gramática"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "One",
+     "type": "number",
+     "id": "t1"
+    },
+    {
+     "text": "twin",
+     "type": "noun",
+     "id": "t2"
+    },
+    {
+     "text": "became",
+     "type": "verb",
+     "id": "t3"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t4"
+    },
+    {
+     "text": "lawyer",
+     "type": "noun",
+     "id": "t5"
+    },
+    {
+     "text": ",",
+     "type": "comma",
+     "id": "t6"
+    },
+    {
+     "text": "and",
+     "type": "connector",
+     "id": "t7"
+    },
+    {
+     "text": "the",
+     "type": "article",
+     "id": "t8"
+    },
+    {
+     "text": "other",
+     "type": "adjective",
+     "id": "t9"
+    },
+    {
+     "text": "became",
+     "type": "verb",
+     "id": "t10"
+    },
+    {
+     "text": "a",
+     "type": "article",
+     "id": "t11"
+    },
+    {
+     "text": "teacher",
+     "type": "noun",
+     "id": "t12"
+    },
+    {
+     "text": ".",
+     "type": "comma",
+     "id": "t13"
+    }
+   ],
+   "steps": [
+    {
+     "question": "¿La oración es correcta tal como está?",
+     "correctAnswer": true,
+     "verdict": true,
+     "explanationIfCorrect": "La oración es correcta.",
+     "explanationIfWrong": "La oración es correcta.",
+     "rule": "Analízala en los pasos siguientes."
+    },
+    {
+     "question": "¿Quedaba solo un gemelo por mencionar?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "Son dos, así que el que falta es \"the other\".",
+     "explanationIfWrong": "Son dos, así que el que falta es \"the other\".",
+     "rule": "\"Another\" + singular (uno más); \"other\" + sustantivo; \"others\" va solo; \"the other\" es el que falta."
+    },
+    {
+     "question": "¿Sería un error decir \"and another became a teacher\"?",
+     "correctAnswer": true,
+     "explanationIfCorrect": "\"Another\" es uno más entre varios, no el único que queda.",
+     "explanationIfWrong": "\"Another\" es uno más entre varios, no el único que queda.",
+     "rule": "\"Another\" + singular (uno más); \"other\" + sustantivo; \"others\" va solo; \"the other\" es el que falta."
+    }
+   ]
+  }
+ ]
+}

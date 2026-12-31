@@ -1,0 +1,199 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 2,
+   "question": "With its powerful jaws, ___ can crush the bones of large animals.",
+   "options": [
+    "A. and the hyena",
+    "B. it is the hyena",
+    "C. the hyena which",
+    "D. the hyena"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Jaws\" es objeto de \"with\". Falta el sujeto de \"can crush\"."
+  },
+  {
+   "id": 2,
+   "skill": 1,
+   "question": "Thomas Jefferson ___ the main author of the Declaration of Independence.",
+   "options": [
+    "A. was",
+    "B. he was",
+    "C. being",
+    "D. who was"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Hay sujeto; falta el verbo. \"He was\" repetiría el sujeto."
+  },
+  {
+   "id": 3,
+   "skill": 7,
+   "question": "The bark of the birch tree was used for making canoes ___ it is light and waterproof.",
+   "options": [
+    "A. therefore",
+    "B. because of",
+    "C. due to",
+    "D. because"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Sigue una cláusula completa: \"because\"."
+  },
+  {
+   "id": 4,
+   "skill": 5,
+   "question": "The first subway system in the United States, ___ in Boston, opened in 1897.",
+   "options": [
+    "A. it was built",
+    "B. which built",
+    "C. built",
+    "D. was built"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El verbo principal es \"opened\". \"Built\" describe a \"system\"."
+  },
+  {
+   "id": 5,
+   "skill": 6,
+   "question": "Lead is poisonous, ___ it is no longer used in household paint.",
+   "options": [
+    "A. or",
+    "B. so",
+    "C. yet",
+    "D. for"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La segunda cláusula es el resultado de la primera: \"so\"."
+  },
+  {
+   "id": 6,
+   "skill": 3,
+   "question": "The capital of the Inca Empire, ___ more than 11,000 feet above sea level.",
+   "options": [
+    "A. Cuzco, which is located",
+    "B. is located Cuzco",
+    "C. Cuzco is located",
+    "D. Cuzco located"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "La aposición va al inicio; faltan sujeto y verbo: \"Cuzco is located\"."
+  },
+  {
+   "id": 7,
+   "skill": 10,
+   "question": "Economists disagree about ___ caused the crisis to spread so quickly.",
+   "options": [
+    "A. how",
+    "B. that",
+    "C. it",
+    "D. what"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"What\" conecta y a la vez es el sujeto de \"caused\"."
+  },
+  {
+   "id": 8,
+   "skill": 12,
+   "question": "The microscope, ___ in the seventeenth century, made it possible to study bacteria.",
+   "options": [
+    "A. it was perfected",
+    "B. which was perfected",
+    "C. that perfected it",
+    "D. was perfected"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Which\" conecta y es sujeto de \"was perfected\"."
+  },
+  {
+   "id": 9,
+   "skill": 14,
+   "question": "After ___ from the mine, the ore is crushed and washed.",
+   "options": [
+    "A. being removed",
+    "B. it removed",
+    "C. is removed",
+    "D. removes"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Tras \"after\", la forma reducida pasiva es \"being removed\"."
+  },
+  {
+   "id": 10,
+   "skill": 11,
+   "question": "The conditions under ___ diamonds are formed are found only deep within the Earth.",
+   "options": [
+    "A. which",
+    "B. whom",
+    "C. them",
+    "D. that"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Tras una preposición, para cosas se usa \"which\"."
+  },
+  {
+   "id": 11,
+   "skill": 8,
+   "question": "___ a cactus stores water in its stem, a camel stores fat in its hump.",
+   "options": [
+    "A. Unlike",
+    "B. Whereas",
+    "C. However",
+    "D. Despite"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Contraste entre dos cláusulas completas: \"whereas\"."
+  },
+  {
+   "id": 12,
+   "skill": 15,
+   "question": "The museum guide explained when ___ and who had designed it.",
+   "options": [
+    "A. the palace building",
+    "B. was the palace built",
+    "C. did they build the palace",
+    "D. the palace was built"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"When\" es aquí un conector: orden sujeto + verbo."
+  },
+  {
+   "id": 13,
+   "skill": 13,
+   "question": "The rubber ___ automobile tires is a mixture of natural and synthetic materials.",
+   "options": [
+    "A. it is used to make",
+    "B. used to make",
+    "C. is used to make",
+    "D. which used to make"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Reducción de \"which is used to make\"."
+  },
+  {
+   "id": 14,
+   "skill": 17,
+   "question": "On no account ___ without the written permission of the director.",
+   "options": [
+    "A. the documents may be copied",
+    "B. may be the documents copied",
+    "C. be copied the documents may",
+    "D. may the documents be copied"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Expresión negativa al inicio: auxiliar + sujeto + verbo."
+  },
+  {
+   "id": 15,
+   "skill": 18,
+   "question": "___ to stop rotating, one side of the planet would become extremely hot.",
+   "options": [
+    "A. Was the Earth if",
+    "B. If the Earth",
+    "C. Were the Earth",
+    "D. The Earth were"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Were the Earth to stop\" = \"If the Earth were to stop\"."
+  }
+ ]
+}

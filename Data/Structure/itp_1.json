@@ -1,0 +1,199 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 5,
+   "question": "The pottery ___ at the site has been dated to the ninth century.",
+   "options": [
+    "A. discovered",
+    "B. was discovered",
+    "C. it was discovered",
+    "D. has discovered"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "El verbo principal es \"has been dated\". \"Discovered\" es un participio usado como adjetivo."
+  },
+  {
+   "id": 2,
+   "skill": 11,
+   "question": "The theory ___ Darwin proposed changed the study of biology.",
+   "options": [
+    "A. who",
+    "B. what",
+    "C. it",
+    "D. that"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Cláusula adjetiva que describe \"theory\"; Darwin es el sujeto de \"proposed\"."
+  },
+  {
+   "id": 3,
+   "skill": 13,
+   "question": "The chemicals ___ in the river came from a nearby factory.",
+   "options": [
+    "A. which found",
+    "B. were found",
+    "C. they were found",
+    "D. found"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Forma reducida de \"which were found\": se omiten el conector y \"be\"."
+  },
+  {
+   "id": 4,
+   "skill": 7,
+   "question": "___ water freezes, it expands by about nine percent.",
+   "options": [
+    "A. When",
+    "B. The",
+    "C. That",
+    "D. During"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"During\" va con un sustantivo, no con una cláusula. \"When\" une las dos ideas en el tiempo."
+  },
+  {
+   "id": 5,
+   "skill": 19,
+   "question": "The new method produces more steel than ___.",
+   "options": [
+    "A. did the old one",
+    "B. the old one it did",
+    "C. did produce the old one",
+    "D. the old one produced it"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Tras una comparación la inversión es opcional: \"than did the old one\" es correcto."
+  },
+  {
+   "id": 6,
+   "skill": 18,
+   "question": "___ the ship carried more lifeboats, many more passengers would have survived.",
+   "options": [
+    "A. If",
+    "B. Has",
+    "C. Had",
+    "D. Should have"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Had the ship carried\" = \"If the ship had carried\". Con \"If\" faltaría \"had\"."
+  },
+  {
+   "id": 7,
+   "skill": 6,
+   "question": "Aluminum is light and strong, ___ it is widely used in airplanes.",
+   "options": [
+    "A. or",
+    "B. that",
+    "C. so",
+    "D. but"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Hay dos cláusulas y la segunda es el resultado de la primera: \"so\"."
+  },
+  {
+   "id": 8,
+   "skill": 17,
+   "question": "Rarely ___ more than one hour without surfacing for air.",
+   "options": [
+    "A. remain sperm whales",
+    "B. do sperm whales remain",
+    "C. sperm whales remain",
+    "D. sperm whales do remain"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Rarely\" es casi negativo y al inicio exige inversión con auxiliar."
+  },
+  {
+   "id": 9,
+   "skill": 16,
+   "question": "Beneath the city streets ___ a network of ancient tunnels.",
+   "options": [
+    "A. lies",
+    "B. there lying",
+    "C. lying",
+    "D. it lies"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Lugar necesario al inicio: verbo + sujeto (a network)."
+  },
+  {
+   "id": 10,
+   "skill": 8,
+   "question": "___ it is a bird, the penguin cannot fly.",
+   "options": [
+    "A. But",
+    "B. However",
+    "C. Despite",
+    "D. Although"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Although\" introduce una cláusula de contraste. \"Despite\" necesita un sustantivo y \"however\" no une así."
+  },
+  {
+   "id": 11,
+   "skill": 1,
+   "question": "In the desert regions of Peru, ___ almost never falls.",
+   "options": [
+    "A. it is rain",
+    "B. rain",
+    "C. when rain",
+    "D. because rain"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Falta el sujeto del verbo \"falls\". \"Because\" y \"when\" convertirían la oración en una cláusula incompleta."
+  },
+  {
+   "id": 12,
+   "skill": 12,
+   "question": "A botanist is a scientist ___ plants.",
+   "options": [
+    "A. which studies",
+    "B. who is studied",
+    "C. who studies",
+    "D. studies"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Who\" conecta y es el sujeto de \"studies\". Para personas no se usa \"which\"."
+  },
+  {
+   "id": 13,
+   "skill": 2,
+   "question": "With the invention of the cotton gin, ___ became the leading crop of the South.",
+   "options": [
+    "A. of cotton",
+    "B. cotton",
+    "C. and cotton",
+    "D. by cotton"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Invention\" y \"gin\" son objetos de preposiciones, no el sujeto. Falta el sujeto de \"became\"."
+  },
+  {
+   "id": 14,
+   "skill": 3,
+   "question": "Charles Ives, ___, earned his living in the insurance business.",
+   "options": [
+    "A. was an American composer",
+    "B. he was an American composer",
+    "C. an American composer was",
+    "D. an American composer"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Entre comas va una aposición: un sustantivo sin verbo. El verbo principal es \"earned\"."
+  },
+  {
+   "id": 15,
+   "skill": 4,
+   "question": "The engineer ___ the new bridge received an award from the city.",
+   "options": [
+    "A. is designing",
+    "B. designs",
+    "C. she designed",
+    "D. designing"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El verbo principal es \"received\". Se necesita un participio que funcione como adjetivo, sin \"be\"."
+  }
+ ]
+}

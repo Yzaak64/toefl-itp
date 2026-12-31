@@ -1,0 +1,199 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 6,
+   "question": "The expedition ran out of supplies, ___ the explorers refused to turn back.",
+   "options": [
+    "A. because of",
+    "B. yet",
+    "C. so that",
+    "D. or"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La segunda idea contrasta con la primera: \"yet\" (sin embargo). \"Because of\" no une cláusulas."
+  },
+  {
+   "id": 2,
+   "skill": 5,
+   "question": "The documents signed by the delegates ___ in a museum in Philadelphia.",
+   "options": [
+    "A. kept them",
+    "B. are kept",
+    "C. to be kept",
+    "D. keeping"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Signed\" es adjetivo (sin \"be\" ni \"have\"), así que falta el verbo principal en voz pasiva."
+  },
+  {
+   "id": 3,
+   "skill": 4,
+   "question": "Researchers working in Antarctica ___ ice samples more than half a million years old.",
+   "options": [
+    "A. to have found",
+    "B. having found",
+    "C. have found",
+    "D. finding"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Working\" es adjetivo (no lleva \"be\"), así que todavía falta el verbo principal."
+  },
+  {
+   "id": 4,
+   "skill": 15,
+   "question": "The report explains why ___ so quickly.",
+   "options": [
+    "A. did the population grow",
+    "B. the population growing",
+    "C. grew the population",
+    "D. the population grew"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "En una pregunta indirecta el orden es sujeto + verbo."
+  },
+  {
+   "id": 5,
+   "skill": 18,
+   "question": "___ you need further information, please contact the library.",
+   "options": [
+    "A. Had",
+    "B. Would",
+    "C. Do",
+    "D. Should"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Should you need\" = \"If you should need\"."
+  },
+  {
+   "id": 6,
+   "skill": 8,
+   "question": "The seeds will not sprout ___ the temperature of the soil rises.",
+   "options": [
+    "A. except for",
+    "B. without",
+    "C. unless",
+    "D. otherwise"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Unless\" = a menos que, y va seguido de sujeto y verbo."
+  },
+  {
+   "id": 7,
+   "skill": 19,
+   "question": "Residents of large cities use public transportation more often than ___ of small towns.",
+   "options": [
+    "A. are residents",
+    "B. do residents",
+    "C. residents they do",
+    "D. do residents use it"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"More often than do residents\": inversión opcional con el auxiliar \"do\" de \"use\"."
+  },
+  {
+   "id": 8,
+   "skill": 2,
+   "question": "In the center of the painting ___ a small child holding a bird.",
+   "options": [
+    "A. is",
+    "B. being",
+    "C. to be",
+    "D. which is"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Center\" y \"painting\" son objetos de \"in\" y \"of\". Falta el verbo de la oración, cuyo sujeto es \"a small child\"."
+  },
+  {
+   "id": 9,
+   "skill": 8,
+   "question": "Gold does not rust, ___ iron rusts quickly in damp air.",
+   "options": [
+    "A. whereas",
+    "B. instead of",
+    "C. despite",
+    "D. unlike"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Contraste entre dos cláusulas completas: \"whereas\". \"Unlike\" e \"instead of\" van con sustantivos."
+  },
+  {
+   "id": 10,
+   "skill": 14,
+   "question": "Although ___ in Austria, the architect did most of his work in California.",
+   "options": [
+    "A. was born",
+    "B. he born",
+    "C. bearing",
+    "D. born"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Reducción de \"although he was born\": se omiten el sujeto y \"was\"."
+  },
+  {
+   "id": 11,
+   "skill": 12,
+   "question": "The bridge, ___ in 1883, connects Manhattan and Brooklyn.",
+   "options": [
+    "A. that opened it",
+    "B. was opened",
+    "C. which was opened",
+    "D. it was opened"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Entre comas y sobre una cosa: \"which\" + verbo. \"That\" no va tras coma."
+  },
+  {
+   "id": 12,
+   "skill": 17,
+   "question": "The river does not flow in summer, nor ___ in the coldest months.",
+   "options": [
+    "A. does it flow",
+    "B. flows it",
+    "C. it does flow",
+    "D. it flows"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Nor\" va seguido de inversión."
+  },
+  {
+   "id": 13,
+   "skill": 16,
+   "question": "On the summit of the mountain ___, built in 1932.",
+   "options": [
+    "A. an observatory standing",
+    "B. does stand an observatory",
+    "C. stands an observatory",
+    "D. it stands an observatory"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Expresión de lugar + verbo + sujeto, sin \"it\" ni auxiliar."
+  },
+  {
+   "id": 14,
+   "skill": 10,
+   "question": "The guide explained ___ had happened to the original building.",
+   "options": [
+    "A. which it",
+    "B. that",
+    "C. what",
+    "D. it"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"What\" es el conector y el sujeto de \"had happened\"."
+  },
+  {
+   "id": 15,
+   "skill": 3,
+   "question": "The Hudson River's best-known landscape painter, ___ in England in 1801.",
+   "options": [
+    "A. who Thomas Cole was born",
+    "B. was Thomas Cole born",
+    "C. Thomas Cole born",
+    "D. Thomas Cole was born"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Painter\" es la aposición que va antes de la coma; faltan el sujeto (Thomas Cole) y el verbo (was born)."
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "_instrucciones": {
+  "seccion": "structure_error",
+  "titulo": "Structure (Error Identification) — TOEFL ITP",
+  "descripcion": "En cada oración hay CUATRO palabras o frases cortas subrayadas (A, B, C, D). Entre ellas hay texto NO subrayado. El estudiante debe identificar cuál fragmento contiene un ERROR.",
+  "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+  "reglas_de_generacion": [
+   "Cada oración debe tener entre 8 y 20 palabras, con estructura académica natural.",
+   "IMPORTANTE: los 4 fragmentos subrayados NO deben cubrir la oración completa. SIEMPRE debe haber palabras SIN subrayar entre ellos.",
+   "Cada fragmento debe tener entre 1 y 3 palabras. NO subrayar frases largas ni la oración entera.",
+   "Los 4 fragmentos aparecen EN ORDEN dentro de la oración, con texto intermedio sin subrayar.",
+   "Exactamente UNA de las cuatro opciones contiene un error.",
+   "Las otras tres opciones deben ser gramaticalmente correctas en su contexto.",
+   "El error debe pertenecer a UNA de estas categorías típicas: concordancia sujeto-verbo, tiempos verbales, pronombres, preposiciones, artículos, comparativos/superlativos, paralelismo, gerundio vs infinitivo, voz pasiva, doble negación, contables/no contables, orden de adjetivos, palabras confundibles.",
+   "Distribuir la letra correcta entre A, B, C y D de forma equilibrada a lo largo del archivo.",
+   "Las opciones deben ser fragmentos EXACTOS tal como aparecen en la oración.",
+   "PROHIBIDO incluir 'A)', 'B)', 'C)', 'D)' dentro del campo 'question'.",
+   "Todas las preguntas deben tener EXACTAMENTE 4 opciones de respuesta (A, B, C, D)."
+  ],
+  "formato_de_cada_pregunta": {
+   "id": "entero, empezando en 1",
+   "question": "oración completa y limpia",
+   "options": [
+    "fragmento A corto",
+    "fragmento B corto",
+    "fragmento C corto",
+    "fragmento D corto"
+   ],
+   "answer": "'A' | 'B' | 'C' | 'D'"
+  },
+  "ejemplo_bueno": {
+   "id": 0,
+   "question": "The books that I read was interesting.",
+   "options": [
+    "books",
+    "read",
+    "was",
+    "interesting"
+   ],
+   "answer": "C",
+   "nota": "Observa: 'The ', ' that I ', y los espacios entre fragmentos NO están subrayados."
+  },
+  "ejemplo_malo": {
+   "id": 0,
+   "question": "The group of students are planning.",
+   "options": [
+    "The group",
+    "of students",
+    "are planning",
+    "trip"
+   ],
+   "answer": "C",
+   "motivo": "Las opciones cubren casi toda la oración — no hay texto sin subrayar visible."
+  }
+ },
+ "questions": [
+  {
+   "id": 1,
+   "question": "The collection of rare books were moved to a secure archive.",
+   "options": [
+    "collection",
+    "archive",
+    "moved",
+    "were"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 2,
+   "question": "The director requires that every applicant submits the required documents.",
+   "options": [
+    "requires",
+    "every",
+    "submits",
+    "documents"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 3,
+   "question": "The students has completed the survey before the deadline.",
+   "options": [
+    "students",
+    "has",
+    "completed",
+    "deadline"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 4,
+   "question": "The laboratory purchased several new equipment for the project.",
+   "options": [
+    "laboratory",
+    "purchased",
+    "new equipment",
+    "project"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 5,
+   "question": "The researchers are interested in to examine the historical records.",
+   "options": [
+    "researchers",
+    "are interested",
+    "in",
+    "to examine"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 6,
+   "question": "Neither the manager nor the assistants was available yesterday.",
+   "options": [
+    "was",
+    "manager",
+    "assistants",
+    "Neither"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 7,
+   "question": "The report was written careful enough to satisfy the committee.",
+   "options": [
+    "report",
+    "careful",
+    "was written",
+    "committee"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 8,
+   "question": "The scientist explained the procedure to we before the trial.",
+   "options": [
+    "scientist",
+    "explained",
+    "to we",
+    "trial"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 9,
+   "question": "The new bridge is more safer than the previous one.",
+   "options": [
+    "new bridge",
+    "is",
+    "previous one",
+    "more safer"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 10,
+   "question": "The equipment must be store in a dry, temperature-controlled room.",
+   "options": [
+    "equipment",
+    "must",
+    "store",
+    "room"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 11,
+   "question": "The number of participants have increased significantly this year.",
+   "options": [
+    "number",
+    "have increased",
+    "participants",
+    "this year"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 12,
+   "question": "The committee decided postponing the meeting until Friday.",
+   "options": [
+    "committee",
+    "decided",
+    "postponing",
+    "until Friday"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 13,
+   "question": "She suggested to revise the schedule before publication.",
+   "options": [
+    "She suggested",
+    "publication",
+    "schedule",
+    "to revise"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 14,
+   "question": "The professor asked the students where did the lecture begin.",
+   "options": [
+    "where did",
+    "asked",
+    "professor",
+    "begin"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 15,
+   "question": "A series of experiments was conducted to tests the hypothesis.",
+   "options": [
+    "series",
+    "to tests",
+    "was conducted",
+    "hypothesis"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 16,
+   "question": "The data indicates that the treatment was effective.",
+   "options": [
+    "data",
+    "treatment",
+    "indicates",
+    "effective"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 17,
+   "question": "Each of the samples were stored in separate containers.",
+   "options": [
+    "Each",
+    "samples",
+    "containers",
+    "were stored"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 18,
+   "question": "The researchers have been working on the project since three years.",
+   "options": [
+    "since three years",
+    "have been working",
+    "researchers",
+    "project"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 19,
+   "question": "The results were different from those that we expected them.",
+   "options": [
+    "results",
+    "expected them",
+    "were different",
+    "we"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 20,
+   "question": "The city plans building a new facility near the river.",
+   "options": [
+    "city plans",
+    "facility",
+    "building",
+    "river"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 21,
+   "question": "The article discusses both the causes and how the problem can be solved.",
+   "options": [
+    "article",
+    "discusses",
+    "both the causes",
+    "how the problem"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 22,
+   "question": "The experiment was completed more quickly than anticipated it.",
+   "options": [
+    "anticipated it",
+    "was completed",
+    "more quickly",
+    "experiment"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 23,
+   "question": "The researcher is responsible of maintaining the database.",
+   "options": [
+    "researcher",
+    "of maintaining",
+    "is responsible",
+    "database"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 24,
+   "question": "There are much evidence supporting the proposed explanation.",
+   "options": [
+    "There are",
+    "supporting",
+    "much evidence",
+    "explanation"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 25,
+   "question": "The findings suggest that the method may reduces operating costs.",
+   "options": [
+    "findings",
+    "suggest",
+    "operating costs",
+    "may reduces"
+   ],
+   "answer": "D"
+  }
+ ]
+}

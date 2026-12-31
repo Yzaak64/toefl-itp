@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 41,
+   "question": "The giraffe has seven bones in its neck, the same number that mans and most other mammals have.",
+   "options": [
+    "has",
+    "bones",
+    "that",
+    "mans"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El plural de \"man\" es \"men\"."
+  },
+  {
+   "id": 2,
+   "skill": 30,
+   "question": "The Navajo have weaved blankets and rugs of remarkable beauty for hundreds of years.",
+   "options": [
+    "Navajo",
+    "weaved",
+    "for",
+    "hundreds"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Tras \"have\" va participio: \"woven\"."
+  },
+  {
+   "id": 3,
+   "skill": 52,
+   "question": "The scientist was awarded a honorary degree by the university in recognition of her research.",
+   "options": [
+    "was",
+    "awarded",
+    "a",
+    "by"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "La \"h\" de \"honorary\" es muda: \"an\"."
+  },
+  {
+   "id": 4,
+   "skill": 37,
+   "question": "Paper was first manufacture in China nearly two thousand years ago.",
+   "options": [
+    "Paper",
+    "was",
+    "first",
+    "manufacture"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Pasiva: \"was first manufactured\"."
+  },
+  {
+   "id": 5,
+   "skill": 42,
+   "question": "The chemist of the atmosphere has changed considerably since the Industrial Revolution.",
+   "options": [
+    "The",
+    "chemist",
+    "changed",
+    "since"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Se necesita la ciencia, no la persona: \"chemistry\"."
+  },
+  {
+   "id": 6,
+   "skill": 27,
+   "question": "The Amazon carries most water than any other river in the world, although it is not the longest.",
+   "options": [
+    "most",
+    "any other",
+    "although",
+    "longest"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Con \"than\" va comparativo: \"more\"."
+  },
+  {
+   "id": 7,
+   "skill": 20,
+   "question": "A collection of letters written by the young composer were sold at auction for a record price.",
+   "options": [
+    "letters",
+    "written",
+    "composer",
+    "were"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El sujeto es \"collection\" (singular): \"was\"."
+  },
+  {
+   "id": 8,
+   "skill": 46,
+   "question": "Although the tortoise walks very slow, it can travel great distances in search of food.",
+   "options": [
+    "walks",
+    "slow",
+    "travel",
+    "great"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Describe al verbo \"walks\": \"slowly\"."
+  },
+  {
+   "id": 9,
+   "skill": 40,
+   "question": "Because of the drought, farmers harvested fewer wheat than they had the year before.",
+   "options": [
+    "Because of",
+    "harvested",
+    "fewer",
+    "had"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Wheat\" es incontable: \"less\"."
+  },
+  {
+   "id": 10,
+   "skill": 24,
+   "question": "The purpose of the program is to reduce pollution, conserve energy, and the protection of wildlife.",
+   "options": [
+    "purpose",
+    "program",
+    "is",
+    "the protection of"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Paralelismo: \"to reduce, conserve, and protect\"."
+  },
+  {
+   "id": 11,
+   "skill": 38,
+   "question": "The new method of producing steel, which developed in the 1850s, greatly lowered its cost.",
+   "options": [
+    "new",
+    "which",
+    "developed",
+    "lowered"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El método recibe la acción: \"was developed\"."
+  },
+  {
+   "id": 12,
+   "skill": 60,
+   "question": "Some species of bamboo flower every year, while other flower only once in a century.",
+   "options": [
+    "other",
+    "flower",
+    "once",
+    "century"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Pronombre plural sin sustantivo: \"others\"."
+  },
+  {
+   "id": 13,
+   "skill": 23,
+   "question": "Everything in the exhibits, including the furniture and the tools, belong to the family that built the house.",
+   "options": [
+    "Everything",
+    "belong",
+    "family",
+    "built"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Everything\" es singular: \"belongs\"."
+  },
+  {
+   "id": 14,
+   "skill": 35,
+   "question": "Archaeologists have uncovered a large Roman villa near the coast of England in 1960.",
+   "options": [
+    "have uncovered",
+    "large",
+    "near",
+    "in"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"In 1960\" es un momento terminado: \"uncovered\"."
+  },
+  {
+   "id": 15,
+   "skill": 54,
+   "question": "The desert tortoise can live for months without drinking some water because it obtains moisture from plants.",
+   "options": [
+    "desert",
+    "live",
+    "months",
+    "some"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Con \"without\" (sentido negativo) va \"any\"."
+  },
+  {
+   "id": 16,
+   "skill": 44,
+   "question": "It was the Wright brothers, and not them competitors in Europe, who made the first controlled, powered flight.",
+   "options": [
+    "It",
+    "them",
+    "competitors",
+    "first"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Antes de un sustantivo va el posesivo: \"their\"."
+  },
+  {
+   "id": 17,
+   "skill": 55,
+   "question": "Only a little of the paintings attributed to the artist are now believed to be genuine.",
+   "options": [
+    "a little",
+    "attributed",
+    "are",
+    "now"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Paintings\" es contable: \"a few\"."
+  },
+  {
+   "id": 18,
+   "skill": 51,
+   "question": "The exhausting explorers finally reached the camp after walking for three days without rest.",
+   "options": [
+    "exhausting",
+    "finally",
+    "after",
+    "for"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Los exploradores sienten el cansancio: \"exhausted\"."
+  },
+  {
+   "id": 19,
+   "skill": 57,
+   "question": "The results of the second experiment differed those of the first in several important ways.",
+   "options": [
+    "results",
+    "second",
+    "differed",
+    "important"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Falta la preposición: \"differed from\"."
+  },
+  {
+   "id": 20,
+   "skill": 34,
+   "question": "Before the bridge was completed, travelers have been crossing the river by ferry for decades.",
+   "options": [
+    "bridge",
+    "was",
+    "travelers",
+    "have"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Acción anterior a otra pasada: \"had\"."
+  },
+  {
+   "id": 21,
+   "skill": 22,
+   "question": "Among the most valuable objects in the museum is two small statues carved from ivory.",
+   "options": [
+    "Among",
+    "is",
+    "small",
+    "carved"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El sujeto invertido es \"two small statues\": \"are\"."
+  },
+  {
+   "id": 22,
+   "skill": 59,
+   "question": "Although the two metals look like, they react very differently when they are heated.",
+   "options": [
+    "look",
+    "like",
+    "react",
+    "differently"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Sin objeto después: \"alike\"."
+  },
+  {
+   "id": 23,
+   "skill": 26,
+   "question": "Studies have shown that learning a language in childhood is easier than to learn one as an adult.",
+   "options": [
+    "learning",
+    "easier",
+    "than",
+    "to learn"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Paralelismo: \"learning... than learning\"."
+  },
+  {
+   "id": 24,
+   "skill": 56,
+   "question": "The novelist's later works were strongly influenced for his travels in Asia.",
+   "options": [
+    "later",
+    "strongly",
+    "for",
+    "travels"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Pasiva: \"influenced by\"."
+  },
+  {
+   "id": 25,
+   "skill": 45,
+   "question": "A snake sheds their skin several times a year, usually in a single piece.",
+   "options": [
+    "their",
+    "several",
+    "usually",
+    "a single"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"A snake\" es singular: \"its\"."
+  }
+ ]
+}

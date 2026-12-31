@@ -1,0 +1,684 @@
+{
+ "passages": [
+  {
+   "id": 1,
+   "text": "    Every autumn, billions of birds leave their breeding grounds and\ntravel to warmer regions, some of them covering distances that seem\nscarcely believable. The arctic tern, which weighs little more than a\nhundred grams, flies from the Arctic to the Antarctic and back each\nyear. Equally impressive is the accuracy of such journeys. A small\nsongbird may return to the very same bush in which it nested the\nprevious spring. How birds find their way has puzzled observers since\nancient times, and only in the last century have experiments begun to\nsupply an answer.\n    In the 1950s the German scientist Gustav Kramer observed that caged\nstarlings became restless at the season of migration and fluttered\npersistently in the direction in which they would normally have flown.\nWhen he used mirrors to change the apparent position of the sun, the\nbirds altered their direction accordingly. Kramer concluded that they\nwere using the sun as a compass and, since the sun moves across the sky,\nthat they must also possess an internal clock that allows them to\ncompensate for its motion.\n    Many species, however, travel by night. To learn how they manage,\nresearchers placed indigo buntings in a planetarium, a building in which\nthe night sky can be projected onto a ceiling. The birds oriented\nthemselves by the stars, paying particular attention to those that lie\nnear the North Star and appear to move least during the night. Still\nother experiments have shown that birds are sensitive to the magnetic\nfield of the Earth. Pigeons released on cloudy days, when the sun was\nhidden, usually flew home without difficulty, but those that had small\nmagnets attached to their heads became confused. It now appears that\nbirds do not rely on any single method. Rather, they draw on several\nsources of information, using one to check another, much as a careful\nnavigator consults more than one instrument.",
+   "questions": [
+    {
+     "id": 1,
+     "skill": 1,
+     "question": "What question does the passage mainly attempt to answer?",
+     "options": [
+      "A. How far can small birds fly without stopping?",
+      "B. Which birds migrate at night?",
+      "C. How do birds find their way when they migrate?",
+      "D. Why do birds leave their breeding grounds?"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Al final del primer párrafo se plantea \"How birds find their way\" y los otros dos lo responden."
+    },
+    {
+     "id": 2,
+     "skill": 3,
+     "question": "What does the passage say about the arctic tern?",
+     "options": [
+      "A. It is one of the heaviest migrating birds.",
+      "B. It always nests in the same bush.",
+      "C. It was studied in a planetarium.",
+      "D. It travels between the polar regions every year."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Flies from the Arctic to the Antarctic and back each year\". Lo del arbusto se dice de un \"songbird\"."
+    },
+    {
+     "id": 3,
+     "skill": 10,
+     "question": "The word \"restless\" in line 11 is closest in meaning to",
+     "options": [
+      "A. unable to be still",
+      "B. unwilling to eat",
+      "C. extremely tired",
+      "D. easily frightened"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El contexto dice \"fluttered persistently\": no paraban de moverse. \"Tired\" se parece por \"rest\", pero es lo contrario."
+    },
+    {
+     "id": 4,
+     "skill": 3,
+     "question": "Why did Kramer use mirrors in his experiment?",
+     "options": [
+      "A. To provide light during the night",
+      "B. To let the birds see their own images",
+      "C. To make the sun seem to be in a different place",
+      "D. To observe the birds without disturbing them"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"To change the apparent position of the sun\"."
+    },
+    {
+     "id": 5,
+     "skill": 5,
+     "question": "The word \"its\" in line 17 refers to",
+     "options": [
+      "A. a compass",
+      "B. the sun",
+      "C. the sky",
+      "D. an internal clock"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Since the sun moves across the sky..., compensate for its motion\": el movimiento del sol."
+    },
+    {
+     "id": 6,
+     "skill": 8,
+     "question": "According to the passage, a planetarium is",
+     "options": [
+      "A. a place where images of the night sky are shown",
+      "B. an instrument for finding the position of the North Star",
+      "C. a laboratory for studying magnets",
+      "D. a large cage for keeping birds"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "La definición aparece tras la coma: \"a building in which the night sky can be projected onto a ceiling\"."
+    },
+    {
+     "id": 7,
+     "skill": 6,
+     "question": "It can be inferred that the pigeons with magnets became confused because",
+     "options": [
+      "A. they could not see the stars",
+      "B. the magnets were too heavy for the pigeons to carry over long distances",
+      "C. they had never been released on cloudy days, when the sun is hidden",
+      "D. the magnets interfered with their sense of the Earth's magnetic field"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El experimento se da como prueba de que son sensibles al campo magnético; el imán lo altera."
+    },
+    {
+     "id": 8,
+     "skill": 11,
+     "question": "The phrase \"draw on\" in line 27 is closest in meaning to",
+     "options": [
+      "A. make use of",
+      "B. make pictures of",
+      "C. write about",
+      "D. pull toward"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Draw on sources\" = recurrir a fuentes. \"Make pictures\" es el sentido cotidiano de draw."
+    },
+    {
+     "id": 9,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as something birds use for navigation?",
+     "options": [
+      "A. The stars",
+      "B. Familiar sounds",
+      "C. The Earth's magnetic field",
+      "D. The sun"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Los sonidos no se mencionan. Los otros tres tienen cada uno su experimento."
+    },
+    {
+     "id": 10,
+     "skill": 6,
+     "question": "Why does the author mention \"a careful navigator\" in line 28?",
+     "options": [
+      "A. To explain how a compass was invented",
+      "B. To criticize the methods of early sailors",
+      "C. To make a comparison with the behavior of birds",
+      "D. To suggest that birds sometimes guide ships"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Much as\" introduce una comparación: igual que un navegante consulta varios instrumentos."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "    The Shakers, a religious community that came to America from England\nin 1774, are remembered today less for their beliefs than for their\nfurniture. At the height of the movement, around 1840, some four to six\nthousand members lived in villages scattered from Maine to Kentucky.\nThey owned their property in common, considered men and women to be\nequal, and divided the day strictly between work and worship. Because\nthey regarded labor as a form of prayer, they attempted to make even the\nhumblest object as nearly perfect as possible.\n    Shaker craftsmen began by copying the simple country furniture they\nhad known before joining the community, but they gradually stripped it\nof everything they considered unnecessary. Carved ornament, inlaid\npatterns, and expensive imported woods were rejected as signs of pride.\nWhat remained was a style of striking lightness and grace. A typical\nShaker chair has slender posts, a woven seat, and a back made of three\nor four thin horizontal slats. It weighs so little that it can be hung\nupside down on a row of wooden pegs along the wall, which allowed the\nShakers to sweep the floor beneath, for cleanliness was another of their\nprinciples. Cupboards were frequently built into the walls for the same\nreason: they left no surface on which dust could gather.\n    The Shakers were by no means hostile to modern ways. They welcomed\nlabor-saving machinery, and various devices, among them a circular saw\nand an improved washing machine, have been credited to them. They also\nsold their goods to outsiders, whom they called \"the world's people,\"\nand by the 1870s they were manufacturing chairs in considerable numbers\nand advertising them in a printed catalog. The communities themselves\ndwindled as factory goods grew cheaper and fewer converts arrived, but\nthe principles behind their work have endured. Twentieth-century\ndesigners, who believed that the form of an object should follow from\nits function, recognized the Shakers as their forerunners.",
+   "questions": [
+    {
+     "id": 11,
+     "skill": 1,
+     "question": "What does the passage mainly discuss?",
+     "options": [
+      "A. The furniture and values of a religious community",
+      "B. The invention of machinery that saved labor",
+      "C. The daily life of farmers in Kentucky",
+      "D. The history of furniture making in England and America"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Relaciona las creencias de los Shakers con el estilo de sus muebles."
+    },
+    {
+     "id": 12,
+     "skill": 3,
+     "question": "According to the passage, why did the Shakers try to make objects as perfect as possible?",
+     "options": [
+      "A. They had been trained by English craftsmen.",
+      "B. They believed that work was a kind of prayer.",
+      "C. They wanted to compete with factory goods.",
+      "D. They hoped to attract new members."
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Because they regarded labor as a form of prayer\"."
+    },
+    {
+     "id": 13,
+     "skill": 11,
+     "question": "The word \"stripped\" in line 10 is closest in meaning to",
+     "options": [
+      "A. undressed",
+      "B. robbed",
+      "C. deprived",
+      "D. painted"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Strip X of Y\" = quitarle Y a X. \"Undressed\" es el sentido cotidiano."
+    },
+    {
+     "id": 14,
+     "skill": 4,
+     "question": "Which of the following did the Shakers NOT reject?",
+     "options": [
+      "A. Carved ornament",
+      "B. Imported woods",
+      "C. Inlaid patterns",
+      "D. Woven seats"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Los tres últimos \"were rejected as signs of pride\"; el asiento tejido es propio de su silla."
+    },
+    {
+     "id": 15,
+     "skill": 3,
+     "question": "Why did the Shakers hang chairs on the wall?",
+     "options": [
+      "A. So that the floor could be cleaned easily",
+      "B. So that visitors to the village could admire them",
+      "C. To keep the woven seats from wearing out",
+      "D. To show how strong the pegs were"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Which allowed the Shakers to sweep the floor beneath\"."
+    },
+    {
+     "id": 16,
+     "skill": 5,
+     "question": "The word \"they\" in line 19 refers to",
+     "options": [
+      "A. the Shakers",
+      "B. chairs",
+      "C. principles",
+      "D. cupboards"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El sujeto anterior es \"Cupboards\", empotrados para no dejar superficies con polvo."
+    },
+    {
+     "id": 17,
+     "skill": 10,
+     "question": "The word \"dwindled\" in line 26 is closest in meaning to",
+     "options": [
+      "A. moved away",
+      "B. worked harder",
+      "C. became famous",
+      "D. became smaller"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Fewer converts arrived\" y el contraste \"but... have endured\" indican disminución."
+    },
+    {
+     "id": 18,
+     "skill": 6,
+     "question": "It can be inferred from the passage that the Shakers in the 1870s",
+     "options": [
+      "A. stopped making chairs by hand",
+      "B. had more members than in 1840",
+      "C. did business with people outside their communities",
+      "D. refused to use modern machines in their own workshops"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Vendían a \"outsiders\" y anunciaban con catálogo. Hacia 1840 fue su apogeo, así que después había menos."
+    },
+    {
+     "id": 19,
+     "skill": 9,
+     "question": "The word \"forerunners\" in line 29 most probably means",
+     "options": [
+      "A. people who came before",
+      "B. people who disagree",
+      "C. people who work together",
+      "D. people who run quickly"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Fore-\" significa antes (como en foretell): precursores."
+    },
+    {
+     "id": 20,
+     "skill": 13,
+     "question": "In which course would this passage most likely be assigned reading?",
+     "options": [
+      "A. Business administration",
+      "B. American art history",
+      "C. Modern engineering",
+      "D. European geography"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Trata de un estilo de muebles estadounidense y su influencia en el diseño."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "    For most of history, comets were regarded with dread. Unlike the\nplanets, which follow regular paths, they appeared without warning, hung\nin the sky for weeks trailing a ghostly tail, and then vanished. It was\nnatural to suppose that they foretold wars or the deaths of kings. A\nlong step toward removing this fear was taken by the English astronomer\nEdmond Halley, who noticed that the comets recorded in 1531, 1607, and\n1682 had followed nearly identical paths. He concluded that they were\none and the same object and predicted that it would be seen again about\nthe end of 1758. Halley did not live to see his forecast confirmed, but\nthe comet returned on schedule and has borne his name ever since.\n    Astronomers now know that a comet is a comparatively small body,\nusually a few miles across, composed of ice mixed with dust and rock.\nThe American astronomer Fred Whipple aptly described it as a \"dirty\nsnowball.\" During most of its orbit, which may carry it far beyond the\noutermost planets, it is frozen and dark. Only when it approaches the\nSun does it undergo a transformation. The ice at its surface turns\ndirectly to gas, releasing dust and forming a glowing cloud, called the\ncoma, that may be larger than the planet Jupiter. Sunlight and a stream\nof particles from the Sun then drive this material outward into one or\nmore tails. For this reason a tail always points away from the Sun, so\nthat a comet departing from the Sun travels, curiously enough, tail\nfirst.\n    Each visit costs a comet some of its substance. After several\nhundred passages nothing may be left but a dark lump of rock or a trail\nof dust spread along the orbit. When the Earth crosses such a trail, the\nparticles burn up in the atmosphere and produce a shower of meteors.\nThus the harmless streaks of light that delight observers every August\nare the remains of an object that might once have terrified their\nancestors.",
+   "questions": [
+    {
+     "id": 21,
+     "skill": 1,
+     "question": "What is the main subject of the passage?",
+     "options": [
+      "A. The life of Edmond Halley",
+      "B. The orbits of the outer planets",
+      "C. The nature and behavior of comets",
+      "D. Superstitions about the sky"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El primer párrafo es histórico, pero los otros dos explican qué es un cometa y cómo cambia."
+    },
+    {
+     "id": 22,
+     "skill": 10,
+     "question": "The word \"dread\" in line 1 is closest in meaning to",
+     "options": [
+      "A. idle curiosity",
+      "B. great fear",
+      "C. deep respect",
+      "D. disbelief"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Después habla de guerras, muertes de reyes y \"removing this fear\"."
+    },
+    {
+     "id": 23,
+     "skill": 3,
+     "question": "What did Halley conclude about the comets of 1531, 1607, and 1682?",
+     "options": [
+      "A. They would never be seen again.",
+      "B. They were larger than other comets.",
+      "C. They were a single comet that returned.",
+      "D. They had been wrongly recorded."
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"They were one and the same object\" = un único cometa que volvía."
+    },
+    {
+     "id": 24,
+     "skill": 6,
+     "question": "It can be inferred from the passage that Halley died",
+     "options": [
+      "A. before the end of 1758",
+      "B. while observing a comet",
+      "C. in 1682",
+      "D. soon after the comet returned"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Predijo el regreso para fines de 1758 y \"did not live to see his forecast confirmed\"."
+    },
+    {
+     "id": 25,
+     "skill": 11,
+     "question": "The word \"borne\" in line 10 is closest in meaning to",
+     "options": [
+      "A. given birth to",
+      "B. forgotten",
+      "C. carried",
+      "D. tolerated"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Bear a name\" = llevar un nombre. \"Given birth to\" y \"tolerated\" son otros sentidos de bear."
+    },
+    {
+     "id": 26,
+     "skill": 8,
+     "question": "What is the \"coma\" mentioned in line 17?",
+     "options": [
+      "A. A cloud of gas and dust around a comet",
+      "B. A stream of particles from the Sun",
+      "C. A comet's path around the Sun",
+      "D. The solid center of a comet"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Se define justo antes: \"forming a glowing cloud, called the coma\"."
+    },
+    {
+     "id": 27,
+     "skill": 3,
+     "question": "According to the passage, the tail of a comet always",
+     "options": [
+      "A. disappears near the Sun",
+      "B. follows behind the comet",
+      "C. points toward the Earth",
+      "D. points away from the Sun"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"A tail always points away from the Sun\"; por eso a veces va por delante y no detrás."
+    },
+    {
+     "id": 28,
+     "skill": 5,
+     "question": "The word \"it\" in line 16 refers to",
+     "options": [
+      "A. ice",
+      "B. a comet",
+      "C. an orbit",
+      "D. the Sun"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El tema del párrafo es \"a comet\", el mismo \"it\" de las oraciones anteriores."
+    },
+    {
+     "id": 29,
+     "skill": 4,
+     "question": "The passage mentions all of the following as materials found in comets EXCEPT",
+     "options": [
+      "A. rock",
+      "B. iron",
+      "C. dust",
+      "D. ice"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Composed of ice mixed with dust and rock\". El hierro no se menciona."
+    },
+    {
+     "id": 30,
+     "skill": 12,
+     "question": "Where in the passage does the author explain the origin of meteor showers?",
+     "options": [
+      "A. Lines 3-4",
+      "B. Lines 18-20",
+      "C. Lines 14-15",
+      "D. Lines 25-26"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"The particles burn up in the atmosphere and produce a shower of meteors\"."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "    During the 1930s, a large area of the southern Great Plains,\nincluding parts of Kansas, Oklahoma, Texas, New Mexico, and Colorado,\nbecame known as the Dust Bowl. The name was all too accurate. Winds\npicked up the dry soil and carried it in enormous black clouds that\nturned day into night, buried fences, and piled up against houses like\ndrifts of snow. In May 1934 a single storm deposited dust on ships three\nhundred miles out in the Atlantic Ocean.\n    The immediate cause of the disaster was drought, but drought was\nnothing new on the plains. In earlier dry periods the land had been\nprotected by a thick covering of native grass, whose tangled roots held\nthe soil in place even when there was no rain. In the 1920s, encouraged\nby high wheat prices and by the arrival of the gasoline tractor, farmers\nhad plowed up millions of acres of this grassland. When the price of\nwheat collapsed at the end of the decade, many responded by plowing\nstill more in an effort to maintain their income; others simply\nabandoned their fields and left them bare. Consequently, when the rains\nfailed in 1931, there was nothing to keep the soil from blowing away.\n    The damage was human as well as agricultural. Unable to pay their\ndebts, hundreds of thousands of people left the region, many of them\nheading for California in search of work. The federal government,\nmeanwhile, established the Soil Conservation Service in 1935 under Hugh\nBennett, a scientist who had been warning of the danger for years. Its\nagents taught farmers to plow along the contours of the land rather than\nup and down slopes, to alternate strips of wheat with strips of grass,\nand to plant rows of trees as shelter from the wind. These measures\nreduced the loss of soil markedly even before normal rainfall resumed in\n1939. When severe drought struck again in the 1950s, the plains\nsuffered, but there was no second Dust Bowl.",
+   "questions": [
+    {
+     "id": 31,
+     "skill": 1,
+     "question": "What is the passage mainly about?",
+     "options": [
+      "A. The causes and consequences of an environmental disaster",
+      "B. The history of wheat prices and farming in the 1920s",
+      "C. The climate and geography of the southern Great Plains",
+      "D. The life of farmers who moved to California"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Causas (segundo párrafo) y consecuencias y respuesta (tercero) del Dust Bowl."
+    },
+    {
+     "id": 32,
+     "skill": 6,
+     "question": "The author mentions ships in the Atlantic Ocean in order to",
+     "options": [
+      "A. describe how people left the region",
+      "B. show how far the dust was carried",
+      "C. suggest that the storm began at sea",
+      "D. explain how wheat was exported"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Que el polvo llegara a barcos a trescientas millas de la costa ilustra la magnitud."
+    },
+    {
+     "id": 33,
+     "skill": 3,
+     "question": "According to the passage, what had protected the soil in earlier dry periods?",
+     "options": [
+      "A. Rows of trees",
+      "B. Heavy snow",
+      "C. The roots of native grass",
+      "D. Fences around the fields"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"A thick covering of native grass, whose tangled roots held the soil\". Los árboles llegaron después de 1935."
+    },
+    {
+     "id": 34,
+     "skill": 10,
+     "question": "The word \"tangled\" in line 10 is closest in meaning to",
+     "options": [
+      "A. very short",
+      "B. recently planted",
+      "C. twisted together",
+      "D. partly dried out"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Raíces que sujetaban el suelo: entrelazadas."
+    },
+    {
+     "id": 35,
+     "skill": 3,
+     "question": "Why did many farmers plow more land when wheat prices fell?",
+     "options": [
+      "A. They expected heavy rain.",
+      "B. They had been ordered to do so by the government.",
+      "C. They planned to plant grass.",
+      "D. They wanted to keep their income from falling."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"In an effort to maintain their income\"."
+    },
+    {
+     "id": 36,
+     "skill": 5,
+     "question": "The word \"others\" in line 15 refers to other",
+     "options": [
+      "A. prices",
+      "B. farmers",
+      "C. tractors",
+      "D. acres"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Many responded by...; others simply abandoned their fields\": otros agricultores."
+    },
+    {
+     "id": 37,
+     "skill": 11,
+     "question": "The word \"failed\" in line 17 is used to mean",
+     "options": [
+      "A. did not come",
+      "B. became too heavy",
+      "C. lost money",
+      "D. were unsuccessful in school"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"The rains failed\" = no llovió. \"Unsuccessful in school\" es el sentido cotidiano."
+    },
+    {
+     "id": 38,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as a method taught by the Soil Conservation Service?",
+     "options": [
+      "A. Planting trees",
+      "B. Plowing along the contours of the land",
+      "C. Alternating wheat and grass",
+      "D. Bringing water from distant rivers"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Arar siguiendo el contorno, alternar franjas y plantar árboles sí se citan. El riego no."
+    },
+    {
+     "id": 39,
+     "skill": 6,
+     "question": "What can be inferred from the last sentence of the passage?",
+     "options": [
+      "A. The government had ended its programs.",
+      "B. Most farmers had left the plains by 1950.",
+      "C. The new farming methods had been effective.",
+      "D. The drought of the 1950s was very mild."
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Hubo sequía \"severe\" otra vez, pero no otro Dust Bowl: los métodos funcionaron."
+    },
+    {
+     "id": 40,
+     "skill": 2,
+     "question": "How does the second paragraph relate to the first?",
+     "options": [
+      "A. It explains why the events in the first paragraph happened.",
+      "B. It gives another example of the same kind of storm.",
+      "C. It contradicts the information in the first paragraph.",
+      "D. It describes events that took place afterward."
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El primero describe el fenómeno y el segundo empieza con \"The immediate cause of the disaster\"."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "    When Emily Dickinson died in 1886 at the age of fifty-five, her\nsister discovered in her bedroom nearly eighteen hundred poems, many of\nthem copied neatly onto sheets of paper that had been folded and sewn\ninto small booklets. The family was astonished. They had known that\nEmily wrote verses, for she often enclosed them in letters to friends or\nsent them to neighbors along with flowers, but no one had suspected how\nmany there were. Only about ten had been published during her lifetime,\nall of them anonymously and most of them altered by editors.\n    Dickinson had spent almost her entire life in Amherst,\nMassachusetts, and in her later years she seldom left her father's\nhouse. Legends grew up about the solitary woman who always dressed in\nwhite and spoke to visitors from behind a half-open door. Yet she was\nfar from ignorant of the world. She read widely, followed the events of\nthe Civil War in the newspapers, and carried on a lively correspondence\nwith dozens of people. Her withdrawal seems to have been a deliberate\nchoice, one that gave her the time and freedom that a woman of her day\ncould rarely claim.\n    Her poems resemble those of no one else writing at the time. Most\nare very short and borrow the simple rhythms of the hymns she had heard\nin church as a child. Into this modest form, however, she packed\nstartling comparisons and abrupt changes of thought. She used dashes in\nplace of ordinary punctuation, capitalized words as she pleased, and\npreferred rhymes that were only approximate. The first editors of her\nwork, who brought out a volume in 1890, considered such features to be\nerrors and quietly corrected them. The book was a popular success, but\nreaders had to wait until 1955 for an edition that presented the poems\njust as she had written them. By then, the very qualities that had\ntroubled her early editors were being admired as signs of her\noriginality.",
+   "questions": [
+    {
+     "id": 41,
+     "skill": 1,
+     "question": "What is the main purpose of the passage?",
+     "options": [
+      "A. To explain how poems are edited for publication",
+      "B. To criticize the customs of a small town",
+      "C. To compare two editions of a famous book",
+      "D. To describe the life and work of an unusual poet"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Combina la vida de Dickinson con las características y la publicación de su obra."
+    },
+    {
+     "id": 42,
+     "skill": 3,
+     "question": "What did Dickinson's sister find after the poet's death?",
+     "options": [
+      "A. A published volume of verse",
+      "B. A large number of handmade booklets of poems",
+      "C. A diary written during the Civil War",
+      "D. A collection of letters from famous editors"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Folded and sewn into small booklets\" = cuadernillos hechos a mano."
+    },
+    {
+     "id": 43,
+     "skill": 5,
+     "question": "The word \"them\" in line 5 refers to",
+     "options": [
+      "A. flowers",
+      "B. letters",
+      "C. friends",
+      "D. verses"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Emily wrote verses, for she often enclosed them in letters\": metía los versos en las cartas."
+    },
+    {
+     "id": 44,
+     "skill": 3,
+     "question": "According to the passage, most of the poems published during Dickinson's lifetime were",
+     "options": [
+      "A. admired by critics",
+      "B. signed with her full name",
+      "C. changed by editors",
+      "D. written for newspapers"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"All of them anonymously and most of them altered by editors\": altered = changed."
+    },
+    {
+     "id": 45,
+     "skill": 10,
+     "question": "The word \"deliberate\" in line 15 is closest in meaning to",
+     "options": [
+      "A. temporary",
+      "B. intentional",
+      "C. unhappy",
+      "D. sudden"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"A deliberate choice, one that gave her the time and freedom\": fue a propósito."
+    },
+    {
+     "id": 46,
+     "skill": 6,
+     "question": "The author suggests that Dickinson's withdrawal from society",
+     "options": [
+      "A. helped her to write",
+      "B. was demanded by her father",
+      "C. made her ignorant of current events",
+      "D. was caused by illness"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Le dio \"time and freedom\". El texto niega que ignorara el mundo."
+    },
+    {
+     "id": 47,
+     "skill": 11,
+     "question": "The word \"borrow\" in line 19 is closest in meaning to",
+     "options": [
+      "A. adopt",
+      "B. lend",
+      "C. return",
+      "D. purchase"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Tomar los ritmos de los himnos = adoptarlos, no pedir prestado un objeto."
+    },
+    {
+     "id": 48,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as a characteristic of Dickinson's poetry?",
+     "options": [
+      "A. The use of dashes",
+      "B. Great length",
+      "C. Approximate rhymes",
+      "D. Unusual capitalization"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Al contrario: \"Most are very short\". Los otros tres rasgos se citan."
+    },
+    {
+     "id": 49,
+     "skill": 9,
+     "question": "The word \"originality\" in line 29 is closest in meaning to",
+     "options": [
+      "A. early stage of a writer's development",
+      "B. place of birth",
+      "C. lack of skill",
+      "D. quality of being new and different"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Origin\" + \"-ality\": cualidad de ser original, y \"resemble those of no one else\" lo confirma."
+    },
+    {
+     "id": 50,
+     "skill": 7,
+     "question": "The paragraph following the passage most likely discusses",
+     "options": [
+      "A. the end of the Civil War",
+      "B. modern opinions of Dickinson's poetry",
+      "C. the childhood of Dickinson's sister",
+      "D. hymns sung in New England churches"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El final habla de cómo empezó a admirarse su originalidad en 1955: seguiría la valoración moderna."
+    }
+   ]
+  }
+ ]
+}

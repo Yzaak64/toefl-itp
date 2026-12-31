@@ -1,0 +1,1399 @@
+{
+  "_instrucciones": {
+    "seccion": "grammar_rules",
+    "titulo": "Práctica Completa de Reglas Gramaticales TOEFL — Habilidades 20 a 60",
+    "descripcion": "Este archivo contiene 20 oraciones que cubren TODAS las habilidades del 20 al 60 de la gramática TOEFL. Cada oración tiene tokens marcados y pasos de análisis con preguntas específicas. ALGUNAS oraciones son CORRECTAS y otras contienen ERRORES gramaticales. El estudiante debe identificar si cada elemento está bien o mal usado.",
+    "objetivo_pedagogico": "Entrenar al estudiante para analizar oraciones tanto correctas como incorrectas, desarrollando la capacidad de detectar errores gramaticales en contexto real, tal como aparece en el TOEFL ITP.",
+    "estructura_del_archivo": {
+      "_instrucciones": "Este bloque. Explica cómo construir y extender el archivo.",
+      "sentences": "Array de oraciones. Cada objeto representa una oración completa con sus tokens y pasos de análisis."
+    },
+    "estructura_de_cada_oracion": {
+      "id": "entero único, empezando en 1",
+      "focus": "texto corto (5-10 palabras) que resume el tema gramatical principal de la oración",
+      "description": "texto corto que describe la trampa específica o el concepto que se está evaluando",
+      "is_correct": "booleano (true/false). Indica si la oración completa es gramaticalmente CORRECTA (true) o contiene ERRORES (false).",
+      "text": "la oración completa en inglés, escrita de forma natural. Si is_correct es false, la oración DEBE contener al menos un error gramatical real.",
+      "errors": "array de objetos que describen los errores presentes en la oración. Solo si is_correct es false. Cada objeto tiene: {token_id, tipo_error, correccion, explicacion}",
+      "tokens": "array de objetos token (ver formato abajo)",
+      "steps": "array de pasos de análisis (ver formato abajo)"
+    },
+    "formato_de_cada_token": {
+      "text": "la palabra o signo de puntuación",
+      "type": "tipo gramatical. Valores permitidos: 'subject' | 'verb' | 'verb-aux' | 'adjective' | 'adverb' | 'noun' | 'preposition' | 'connector' | 'article' | 'pronoun' | 'comma'",
+      "id": "identificador único dentro de la oración. Formato: 't1', 't2', 't3', etc. DEBE ser único dentro de la oración actual.",
+      "number": "(opcional) 'singular' | 'plural'. Útil para preguntas de concordancia.",
+      "role": "(opcional) descripción breve del rol específico. Ej: 'sujeto real', 'negativo al inicio', 'adjetivo posesivo plural'",
+      "note": "(opcional) nota adicional para tokens con características especiales",
+      "has_error": "(opcional) booleano. Si es true, este token contiene un error gramatical."
+    },
+    "formato_de_cada_error": {
+      "token_id": "ID del token que contiene el error (ej: 't5')",
+      "tipo_error": "categoría del error (ej: 'concordancia', 'preposición incorrecta', 'tiempo verbal', 'forma verbal')",
+      "correccion": "cómo debería escribirse correctamente",
+      "explicacion": "explicación breve del error"
+    },
+    "formato_de_cada_paso": {
+      "question": "la pregunta. DEBE usar placeholders {tX} para referirse a tokens específicos. Puede contener HTML básico (<strong>, <em>). Ejemplo: '¿La palabra {t4} funciona como el <strong>sujeto</strong> de la oración?'",
+      "correctAnswer": "booleano (true/false). Indica la respuesta correcta. IMPORTANTE: alternar entre true y false para que el estudiante no pueda adivinar siempre 'Sí'.",
+      "explanationIfCorrect": "explicación que aparece cuando el estudiante ACIERTA. Debe reforzar por qué la respuesta es correcta, mencionando la regla gramatical aplicada.",
+      "explanationIfWrong": "explicación que aparece cuando el estudiante FALLA. Debe explicar por qué su respuesta es incorrecta y cuál es la respuesta correcta, con tono pedagógico.",
+      "rule": "regla gramatical concisa del TOEFL. Debe empezar con '📌 REGLA:' y ser memorizable."
+    },
+    "reglas_de_generacion": [
+      "Cada oración debe tener entre 8 y 20 tokens (palabras).",
+      "Cada token DEBE tener un 'id' único dentro de su oración (t1, t2, t3...).",
+      "Las preguntas DEBEN referirse a tokens específicos mediante {tX}, NO mencionar la palabra directamente.",
+      "Alternar respuestas correctas: aproximadamente 50% true, 50% false en cada oración.",
+      "Las preguntas trampa deben evaluar conceptos que los estudiantes confunden frecuentemente.",
+      "Las explicaciones deben ser autocontenidas: el estudiante debe entender la regla sin necesidad de consultar otra fuente.",
+      "Las reglas TOEFL deben ser concisas y memorizables.",
+      "Cada oración debe evaluar entre 5 y 10 conceptos gramaticales diferentes.",
+      "Los tipos de tokens deben ser precisos: no usar 'noun' cuando debería ser 'subject'.",
+      "Las comas deben marcarse como type: 'comma' para mantener el formato visual.",
+      "IMPORTANTE: Aproximadamente la MITAD de las oraciones deben ser CORRECTAS y la otra MITAD deben contener ERRORES gramaticales reales.",
+      "Cuando una oración tenga errores, el campo 'is_correct' debe ser false, y el campo 'errors' debe listar todos los errores.",
+      "Los tokens con errores deben tener el campo 'has_error: true'.",
+      "Las preguntas deben ayudar al estudiante a IDENTIFICAR los errores, no solo a confirmar lo correcto.",
+      "Distribuir las oraciones incorrectas de forma variada a lo largo del archivo, no agruparlas todas al final."
+    ],
+    "conceptos_que_deben_cubrirse": [
+      "Habilidad 20: Concordancia después de frases preposicionales",
+      "Habilidad 21: Concordancia con expresiones de cantidad",
+      "Habilidad 22: Verbos invertidos concordancia",
+      "Habilidad 23: Concordancia con ciertas palabras (everybody, each)",
+      "Habilidad 24: Paralelismo con coordinantes",
+      "Habilidad 25: Paralelismo con conjunciones pareadas",
+      "Habilidad 27: Formar comparativos y superlativos",
+      "Habilidad 28: Usar comparativos y superlativos",
+      "Habilidad 29: Estructura irregular -er, -er",
+      "Habilidad 30: Después de have, participio pasado",
+      "Habilidad 31: Después de be, participio presente/pasado",
+      "Habilidad 32: Después de modales, forma base",
+      "Habilidad 33: Pasado con presente",
+      "Habilidad 34: Have y had correctamente",
+      "Habilidad 35: Tiempo con expresiones de tiempo",
+      "Habilidad 36: Tiempo con will y would",
+      "Habilidad 37: Forma correcta del pasivo",
+      "Habilidad 38: Significados activos y pasivos",
+      "Habilidad 39: Singular o plural correcto",
+      "Habilidad 40: Contables e incontables",
+      "Habilidad 41: Plurales irregulares",
+      "Habilidad 42: Persona de la cosa",
+      "Habilidad 43: Pronombres sujeto y objeto",
+      "Habilidad 44: Adjetivos vs pronombres posesivos",
+      "Habilidad 45: Concordancia del pronombre",
+      "Habilidad 46: Adjetivos y adverbios básicos",
+      "Habilidad 47: Adjetivos después de verbos de enlace",
+      "Habilidad 48: Posición de adjetivos y adverbios",
+      "Habilidad 49: Adjetivos terminados en -ly",
+      "Habilidad 50: Adjetivos predicativos",
+      "Habilidad 51: Adjetivos -ed e -ing",
+      "Habilidad 52: Usar a y an",
+      "Habilidad 53: Usar the",
+      "Habilidad 56: Preposiciones incorrectas",
+      "Habilidad 57: Preposiciones omitidas",
+      "Habilidad 58: Make y do",
+      "Habilidad 59: Like, alike, unlike, dislike",
+      "Habilidad 60: Other, another, others"
+    ],
+    "ejemplo_oracion_correcta": {
+      "id": 99,
+      "focus": "Sujeto vs Objeto de Preposición",
+      "description": "Oración correcta que evalúa la identificación del sujeto",
+      "is_correct": true,
+      "errors": [],
+      "text": "After the exam, Tom left quickly.",
+      "tokens": [
+        {"text": "After", "type": "preposition", "id": "t1"},
+        {"text": "the", "type": "article", "id": "t2"},
+        {"text": "exam", "type": "noun", "id": "t3", "number": "singular"},
+        {"text": ",", "type": "comma", "id": "t4"},
+        {"text": "Tom", "type": "subject", "id": "t5", "number": "singular"},
+        {"text": "left", "type": "verb", "id": "t6"},
+        {"text": "quickly", "type": "adverb", "id": "t7"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t3} funciona como el <strong>sujeto</strong>?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Exam' está dentro de una frase preposicional.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Exam' NO es el sujeto.",
+          "rule": "📌 REGLA: Lo que sigue a una preposición NUNCA es el sujeto."
+        }
+      ]
+    },
+    "ejemplo_oracion_incorrecta": {
+      "id": 100,
+      "focus": "Error de concordancia",
+      "description": "Oración INCORRECTA con error de concordancia sujeto-verbo",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t5",
+          "tipo_error": "concordancia",
+          "correccion": "was",
+          "explicacion": "El sujeto 'The group' es singular, pero el verbo 'were' es plural. Debe ser 'was'."
+        }
+      ],
+      "text": "The group of students were waiting outside.",
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "group", "type": "subject", "id": "t2", "number": "singular"},
+        {"text": "of", "type": "preposition", "id": "t3"},
+        {"text": "students", "type": "noun", "id": "t4", "number": "plural"},
+        {"text": "were", "type": "verb", "id": "t5", "number": "plural", "has_error": true},
+        {"text": "waiting", "type": "verb", "id": "t6"},
+        {"text": "outside", "type": "adverb", "id": "t7"}
+      ],
+      "steps": [
+        {
+          "question": "¿El verbo {t5} ('were') concuerda correctamente con el sujeto {t2} ('group')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Group' es singular, por lo tanto el verbo debería ser 'was', no 'were'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Group' es SINGULAR, pero 'were' es PLURAL. Hay error de concordancia.",
+          "rule": "📌 REGLA: El verbo concuerda con el SUJETO (group), no con el objeto de preposición (students)."
+        }
+      ]
+    },
+    "checklist_al_crear_una_nueva_oracion": [
+      "✓ La oración tiene entre 8 y 20 palabras.",
+      "✓ Cada token tiene un 'id' único (t1, t2, t3...).",
+      "✓ Los tipos de token son correctos (subject, verb, adjective, etc.).",
+      "✓ Las preguntas usan placeholders {tX}, no mencionan la palabra directamente.",
+      "✓ Las respuestas correctas están alternadas (aproximadamente 50/50 true/false).",
+      "✓ Cada pregunta tiene explicación para acierto Y para fallo.",
+      "✓ Cada pregunta tiene una regla TOEFL clara.",
+      "✓ La oración evalúa al menos 5 conceptos gramaticales diferentes.",
+      "✓ Las comas están marcadas como type: 'comma'.",
+      "✓ El campo 'is_correct' indica correctamente si la oración tiene errores o no.",
+      "✓ Si 'is_correct' es false, el campo 'errors' lista TODOS los errores.",
+      "✓ Los tokens con errores tienen 'has_error: true'."
+    ]
+  },
+  "sentences": [
+    {
+      "id": 1,
+      "focus": "Habilidad 20: Concordancia después de frases preposicionales",
+      "description": "Oración CORRECTA. El verbo concuerda con el sujeto, no con el objeto de la preposición",
+      "is_correct": true,
+      "errors": [],
+      "text": "After the long exams, the best student in the class has studied diligently.",
+      "skills": [
+        {"titulo": "Habilidad 20: Concordancia después de frases preposicionales", "ancla_html": "#habilidad-20-hacer-que-los-verbos-concuerden-despues-de-frases-preposicionales"},
+        {"titulo": "Habilidad 46: Adjetivos y adverbios básicos", "ancla_html": "#habilidad-46-usar-correctamente-adjetivos-y-adverbios-basicos"}
+      ],
+      "tokens": [
+        {"text": "After", "type": "preposition", "id": "t1"},
+        {"text": "the", "type": "article", "id": "t2"},
+        {"text": "long", "type": "adjective", "id": "t3"},
+        {"text": "exams", "type": "noun", "id": "t4", "number": "plural"},
+        {"text": ",", "type": "comma", "id": "t5"},
+        {"text": "the", "type": "article", "id": "t6"},
+        {"text": "best", "type": "adjective", "id": "t7"},
+        {"text": "student", "type": "subject", "id": "t8", "number": "singular"},
+        {"text": "in", "type": "preposition", "id": "t9"},
+        {"text": "the", "type": "article", "id": "t10"},
+        {"text": "class", "type": "noun", "id": "t11"},
+        {"text": "has", "type": "verb-aux", "id": "t12", "number": "singular"},
+        {"text": "studied", "type": "verb", "id": "t13"},
+        {"text": "diligently", "type": "adverb", "id": "t14"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t4} ('exams') funciona como el <strong>sujeto</strong> de la oración?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Exams' está DENTRO de la frase preposicional 'After the long exams'. Los objetos de preposición NUNCA son el sujeto.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Exams' NO es el sujeto. Está atrapado dentro de una frase preposicional iniciada por 'After'.",
+          "rule": "📌 REGLA: Lo que sigue a una preposición NUNCA es el sujeto."
+        },
+        {
+          "question": "¿El verbo auxiliar {t12} ('has') concuerda con {t4} ('exams')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Has' NO concuerda con 'exams'. Concuerda con 'student' (sujeto real).",
+          "explanationIfWrong": "❌ ¡Cuidado! El verbo SIEMPRE concuerda con el SUJETO, no con el objeto de preposición cercano.",
+          "rule": "📌 REGLA: El verbo concuerda con el SUJETO, no con lo que esté cerca."
+        },
+        {
+          "question": "¿La palabra {t14} ('diligently') funciona como un <strong>adjetivo</strong>?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Diligently' es un ADVERBIO (termina en -ly) que modifica al verbo 'studied'.",
+          "explanationIfWrong": "❌ ¡Cuidado! Termina en -ly, es un ADVERBIO, no un adjetivo.",
+          "rule": "📌 REGLA: Palabras terminadas en -ly son generalmente ADVERBIOS."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "focus": "Habilidades 30 y 35: HAVE + participio pasado y expresiones de tiempo",
+      "description": "Oración CORRECTA. Después de have va participio pasado; 'in the past decade' requiere presente perfecto",
+      "is_correct": true,
+      "errors": [],
+      "text": "Never have the scientists discovered such a remarkable phenomenon in the past decade.",
+      "skills": [
+        {"titulo": "Habilidad 30: Después de have, usa el participio pasado", "ancla_html": "#habilidad-30-despues-de-have-usa-el-participio-pasado"},
+        {"titulo": "Habilidad 35: Tiempo correcto con expresiones de tiempo", "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo"},
+        {"titulo": "Habilidad 41: Plurales irregulares", "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos"}
+      ],
+      "tokens": [
+        {"text": "Never", "type": "adverb", "id": "t1"},
+        {"text": "have", "type": "verb-aux", "id": "t2", "number": "plural"},
+        {"text": "the", "type": "article", "id": "t3"},
+        {"text": "scientists", "type": "subject", "id": "t4", "number": "plural"},
+        {"text": "discovered", "type": "verb", "id": "t5"},
+        {"text": "such", "type": "adjective", "id": "t6"},
+        {"text": "a", "type": "article", "id": "t7"},
+        {"text": "remarkable", "type": "adjective", "id": "t8"},
+        {"text": "phenomenon", "type": "noun", "id": "t9", "number": "singular"}
+      ],
+      "steps": [
+        {
+          "question": "¿La forma verbal {t5} ('discovered') después de {t2} ('have') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! Después de 'have' SIEMPRE va el participio pasado. 'Discovered' es correcto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! HAVE + participio pasado es la regla. 'Discovered' es participio pasado.",
+          "rule": "📌 REGLA: HAVE / HAS / HAD + Participio Pasado (siempre)."
+        },
+        {
+          "question": "¿La palabra {t9} ('phenomenon') está en plural?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Phenomenon' es SINGULAR. Su plural es 'phenomena'. El artículo 'a' lo confirma.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Phenomenon' es SINGULAR. El plural es 'phenomena'.",
+          "rule": "📌 REGLA: Phenomenon (singular) → Phenomena (plural)."
+        },
+        {
+          "question": "¿La palabra {t8} ('remarkable') es un adverbio?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Remarkable' es un ADJETIVO que modifica al sustantivo 'phenomenon'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Remarkable' es un ADJETIVO (no termina en -ly).",
+          "rule": "📌 REGLA: Adjetivo + Sustantivo = 'remarkable phenomenon'."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "focus": "Habilidades 25 y 51: Paralelismo y adjetivos -ed/-ing",
+      "description": "Oración CORRECTA. Paralelismo con 'not only...but also' y participio como adjetivo",
+      "is_correct": true,
+      "errors": [],
+      "text": "Although the project was challenging, the team not only completed the research but also published the findings.",
+      "skills": [
+        {"titulo": "Habilidad 25: Paralelismo con conjunciones pareadas", "ancla_html": "#habilidad-25-usa-estructura-paralela-con-conjunciones-pareadas"},
+        {"titulo": "Habilidad 51: Adjetivos terminados en -ed e -ing", "ancla_html": "#habilidad-51-usar-correctamente-los-adjetivos-terminados-en-ed-e-ing"},
+        {"titulo": "Habilidad 8: Conectores adverbiales", "ancla_html": "#habilidad-8-usa-correctamente-otros-conectores-adverbiales"}
+      ],
+      "tokens": [
+        {"text": "Although", "type": "connector", "id": "t1"},
+        {"text": "the", "type": "article", "id": "t2"},
+        {"text": "project", "type": "subject", "id": "t3", "number": "singular"},
+        {"text": "was", "type": "verb", "id": "t4"},
+        {"text": "challenging", "type": "adjective", "id": "t5"},
+        {"text": ",", "type": "comma", "id": "t6"},
+        {"text": "the", "type": "article", "id": "t7"},
+        {"text": "team", "type": "subject", "id": "t8", "number": "singular"},
+        {"text": "not", "type": "adverb", "id": "t9"},
+        {"text": "only", "type": "adverb", "id": "t10"},
+        {"text": "completed", "type": "verb", "id": "t11"},
+        {"text": "the", "type": "article", "id": "t12"},
+        {"text": "research", "type": "noun", "id": "t13"},
+        {"text": "but", "type": "connector", "id": "t14"},
+        {"text": "also", "type": "adverb", "id": "t15"},
+        {"text": "published", "type": "verb", "id": "t16"},
+        {"text": "the", "type": "article", "id": "t17"},
+        {"text": "findings", "type": "noun", "id": "t18"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t5} ('challenging') es un verbo en forma continua?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Challenging' aquí es un ADJETIVO después del verbo de enlace 'was'.",
+          "explanationIfWrong": "❌ ¡Cuidado! Después de 'was' va un ADJETIVO que describe al sujeto.",
+          "rule": "📌 REGLA: Después de verbos de enlace va un ADJETIVO."
+        },
+        {
+          "question": "¿Los verbos {t11} ('completed') y {t16} ('published') tienen la MISMA forma gramatical?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! Ambos son verbos en pasado simple. Paralelismo perfecto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! Ambos son pasado simple. El paralelismo es correcto.",
+          "rule": "📌 REGLA: Lo que está a un lado de una conjunción debe ser IGUAL al otro lado."
+        },
+        {
+          "question": "¿Si cambiáramos {t16} por 'publishing', seguiría habiendo paralelismo?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! Pasado + gerundio ROMPE el paralelismo.",
+          "explanationIfWrong": "❌ ¡Cuidado! Las formas deben ser iguales para mantener el paralelismo.",
+          "rule": "📌 REGLA: Paralelismo = misma forma gramatical a ambos lados."
+        },
+        {
+          "question": "¿El sujeto {t8} ('team') es plural?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Team' es SINGULAR (sustantivo colectivo en inglés americano).",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Team' es SINGULAR en inglés americano.",
+          "rule": "📌 REGLA: Sustantivos colectivos son SINGULARES."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "focus": "Habilidades 27, 29, 32 y 37: Comparativos, modales y voz pasiva",
+      "description": "Oración CORRECTA. Estructura 'the more... the more', modal + forma base, y voz pasiva",
+      "is_correct": true,
+      "errors": [],
+      "text": "The more complex the theory is, the more carefully it must be explained by the professor.",
+      "skills": [
+        {"titulo": "Habilidad 29: Estructura irregular -er, -er", "ancla_html": "#habilidad-29-usar-correctamente-la-estructura-irregular-er-er"},
+        {"titulo": "Habilidad 27: Formar comparativos y superlativos", "ancla_html": "#habilidad-27-formar-correctamente-comparativos-y-superlativos"},
+        {"titulo": "Habilidad 32: Después de modales, forma base", "ancla_html": "#habilidad-32-despues-de-will-would-u-otros-modales-usa-la-forma-base-del-verbo"},
+        {"titulo": "Habilidad 37: Forma correcta del pasivo", "ancla_html": "#habilidad-37-usar-la-forma-correcta-del-pasivo"},
+        {"titulo": "Habilidad 45: Concordancia del pronombre", "ancla_html": "#habilidad-45-verificar-la-referencia-del-pronombre-para-concordancia"}
+      ],
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "more", "type": "adverb", "id": "t2"},
+        {"text": "complex", "type": "adjective", "id": "t3"},
+        {"text": "the", "type": "article", "id": "t4"},
+        {"text": "theory", "type": "subject", "id": "t5", "number": "singular"},
+        {"text": "is", "type": "verb", "id": "t6"},
+        {"text": ",", "type": "comma", "id": "t7"},
+        {"text": "the", "type": "article", "id": "t8"},
+        {"text": "more", "type": "adverb", "id": "t9"},
+        {"text": "carefully", "type": "adverb", "id": "t10"},
+        {"text": "it", "type": "pronoun", "id": "t11"},
+        {"text": "must", "type": "verb-aux", "id": "t12"},
+        {"text": "be", "type": "verb", "id": "t13"},
+        {"text": "explained", "type": "verb", "id": "t14"},
+        {"text": "by", "type": "preposition", "id": "t15"},
+        {"text": "the", "type": "article", "id": "t16"},
+        {"text": "professor", "type": "noun", "id": "t17"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t3} ('complex') debería llevar '-er' para ser comparativo?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Complex' es adjetivo largo → 'MORE complex', no 'complecter'.",
+          "explanationIfWrong": "❌ ¡Cuidado! Adjetivos largos usan MORE, no -er.",
+          "rule": "📌 REGLA: Adjetivos largos → more + adj."
+        },
+        {
+          "question": "¿Después del modal {t12} ('must'), la forma {t13} ('be') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! MODAL + forma base. 'Be' es forma base.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Must be' es correcto porque después de modales va forma base.",
+          "rule": "📌 REGLA: MODAL + FORMA BASE del verbo."
+        },
+        {
+          "question": "¿La estructura {t13} {t14} ('be explained') es voz ACTIVA?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Be explained' es voz PASIVA (be + participio pasado).",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Be + participio' es VOZ PASIVA.",
+          "rule": "📌 REGLA: Voz pasiva = BE + Participio Pasado."
+        },
+        {
+          "question": "¿El pronombre {t11} ('it') concuerda con {t5} ('theory')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'It' reemplaza a 'the theory' (singular, cosa).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'It' SÍ concuerda con 'theory'.",
+          "rule": "📌 REGLA: El pronombre debe concordar con su antecedente."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "focus": "Habilidades 21, 41 y 44: Error de posesivo",
+      "description": "Oración INCORRECTA. 'their' debería ser 'theirs' porque no hay sustantivo después",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t12",
+          "tipo_error": "adjetivo vs pronombre posesivo",
+          "correccion": "theirs",
+          "explicacion": "'Their' es adjetivo posesivo y requiere un sustantivo después. Como no hay sustantivo, debe usarse el pronombre posesivo 'theirs'."
+        }
+      ],
+      "text": "Both of the analyses were thorough, and the researchers presented theirs clearly.",
+      "skills": [
+        {"titulo": "Habilidad 21: Concordancia con expresiones de cantidad", "ancla_html": "#habilidad-21-hacer-que-los-verbos-concuerden-despues-de-expresiones-de-cantidad"},
+        {"titulo": "Habilidad 41: Plurales irregulares", "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos"},
+        {"titulo": "Habilidad 44: Adjetivos posesivos vs pronombres posesivos", "ancla_html": "#habilidad-44-distinguir-adjetivos-posesivos-y-pronombres-posesivos"}
+      ],
+      "tokens": [
+        {"text": "Both", "type": "pronoun", "id": "t1", "number": "plural"},
+        {"text": "of", "type": "preposition", "id": "t2"},
+        {"text": "the", "type": "article", "id": "t3"},
+        {"text": "analyses", "type": "subject", "id": "t4", "number": "plural"},
+        {"text": "were", "type": "verb", "id": "t5", "number": "plural"},
+        {"text": "thorough", "type": "adjective", "id": "t6"},
+        {"text": ",", "type": "comma", "id": "t7"},
+        {"text": "and", "type": "connector", "id": "t8"},
+        {"text": "the", "type": "article", "id": "t9"},
+        {"text": "researchers", "type": "subject", "id": "t10", "number": "plural"},
+        {"text": "presented", "type": "verb", "id": "t11"},
+        {"text": "theirs", "type": "pronoun", "id": "t12"},
+        {"text": "clearly", "type": "adverb", "id": "t13"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t4} ('analyses') es un sustantivo SINGULAR?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Analyses' es PLURAL (de 'analysis'). Cambio -is → -es.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Analyses' es PLURAL.",
+          "rule": "📌 REGLA: -is → -es: analysis/analyses."
+        },
+        {
+          "question": "¿La expresión {t1} {t2} {t4} requiere verbo singular porque 'Both' parece singular?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Both' es PLURAL (ambos). Siempre requiere verbo plural.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Both' es PLURAL.",
+          "rule": "📌 REGLA: Both of the + sustantivo → verbo PLURAL."
+        },
+        {
+          "question": "¿La palabra {t12} ('theirs') está correctamente usada como pronombre posesivo sin sustantivo después?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Theirs' es pronombre posesivo y reemplaza al sustantivo. Si hubiera sustantivo después, debería ser 'their'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Theirs' (pronombre) va SIN sustantivo. 'Their' (adjetivo) va CON sustantivo.",
+          "rule": "📌 REGLA: Adjetivo posesivo (their) + SUSTANTIVO. Pronombre posesivo (theirs) SIN sustantivo."
+        },
+        {
+          "question": "¿La palabra {t13} ('clearly') es un adjetivo que modifica a {t12} ('theirs')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Clearly' es un ADVERBIO que modifica al verbo 'presented'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Clearly' es un ADVERBIO.",
+          "rule": "📌 REGLA: Adverbios terminados en -ly modifican VERBOS."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "focus": "Habilidades 23 y 45: Error de concordancia con Each",
+      "description": "Oración INCORRECTA. 'Each' requiere verbo singular, pero tiene 'have' (plural)",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t5",
+          "tipo_error": "concordancia",
+          "correccion": "has",
+          "explicacion": "'Each' es gramaticalmente singular, por lo tanto el verbo debe ser 'has', no 'have'."
+        }
+      ],
+      "text": "Each of the students have submitted their assignments before the deadline.",
+      "skills": [
+        {"titulo": "Habilidad 23: Concordancia con ciertas palabras", "ancla_html": "#habilidad-23-hacer-que-los-verbos-concuerden-despues-de-ciertas-palabras"},
+        {"titulo": "Habilidad 45: Concordancia del pronombre", "ancla_html": "#habilidad-45-verificar-la-referencia-del-pronombre-para-concordancia"},
+        {"titulo": "Habilidad 35: Tiempo correcto con expresiones de tiempo", "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo"}
+      ],
+      "tokens": [
+        {"text": "Each", "type": "pronoun", "id": "t1", "number": "singular"},
+        {"text": "of", "type": "preposition", "id": "t2"},
+        {"text": "the", "type": "article", "id": "t3"},
+        {"text": "students", "type": "noun", "id": "t4", "number": "plural"},
+        {"text": "have", "type": "verb-aux", "id": "t5", "number": "plural", "has_error": true},
+        {"text": "submitted", "type": "verb", "id": "t6"},
+        {"text": "their", "type": "adjective", "id": "t7"},
+        {"text": "assignments", "type": "noun", "id": "t8", "number": "plural"},
+        {"text": "before", "type": "preposition", "id": "t9"},
+        {"text": "the", "type": "article", "id": "t10"},
+        {"text": "deadline", "type": "noun", "id": "t11"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t1} ('Each') requiere verbo en plural porque 'students' es plural?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Each' es SIEMPRE singular, sin importar lo que le siga.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Each' es gramaticalmente SINGULAR.",
+          "rule": "📌 REGLA: Each, every, everybody, everyone → verbo SINGULAR."
+        },
+        {
+          "question": "¿El verbo auxiliar {t5} ('have') concuerda correctamente con {t1} ('Each')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Each' es singular, pero 'have' es plural. Debería ser 'has'. Hay ERROR de concordancia.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Each' (singular) requiere 'has' (singular), no 'have' (plural).",
+          "rule": "📌 REGLA: Each + verbo singular (has, is, was)."
+        },
+        {
+          "question": "¿El posesivo {t7} ('their') concuerda con {t1} ('Each')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Each' es singular, por lo tanto debería usarse 'his or her' (singular), no 'their' (plural).",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Each' es singular y requiere posesivo singular.",
+          "rule": "📌 REGLA: Cada pronombre debe concordar con su antecedente en número."
+        },
+        {
+          "question": "¿La forma verbal {t6} ('submitted') después de {t5} es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! Después de 'have/has' va participio pasado. 'Submitted' es correcto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! HAVE/HAS + participio pasado. 'Submitted' es participio.",
+          "rule": "📌 REGLA: HAVE/HAS + Participio Pasado."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "focus": "Habilidades 46 y 47: Error con verbo de enlace",
+      "description": "Oración INCORRECTA. Después de 'looks' (verbo de enlace) debería ir adjetivo, no adverbio",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t3",
+          "tipo_error": "adjetivo vs adverbio",
+          "correccion": "beautiful",
+          "explicacion": "'Looks' es verbo de enlace. Después de verbos de enlace va un ADJETIVO (beautiful), no un adverbio (beautifully)."
+        }
+      ],
+      "text": "She looks beautifully and feels happy about the wonderful news today.",
+      "skills": [
+        {"titulo": "Habilidad 46: Adjetivos y adverbios básicos", "ancla_html": "#habilidad-46-usar-correctamente-adjetivos-y-adverbios-basicos"},
+        {"titulo": "Habilidad 47: Adjetivos después de verbos de enlace", "ancla_html": "#habilidad-47-usar-adjetivos-despues-de-verbos-de-enlace"}
+      ],
+      "tokens": [
+        {"text": "She", "type": "subject", "id": "t1"},
+        {"text": "looks", "type": "verb", "id": "t2"},
+        {"text": "beautifully", "type": "adverb", "id": "t3", "has_error": true},
+        {"text": "and", "type": "connector", "id": "t4"},
+        {"text": "feels", "type": "verb", "id": "t5"},
+        {"text": "happy", "type": "adjective", "id": "t6"},
+        {"text": "about", "type": "preposition", "id": "t7"},
+        {"text": "the", "type": "article", "id": "t8"},
+        {"text": "wonderful", "type": "adjective", "id": "t9"},
+        {"text": "news", "type": "noun", "id": "t10"},
+        {"text": "today", "type": "adverb", "id": "t11"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t3} ('beautifully') está correctamente usada después de {t2} ('looks')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Looks' es verbo de enlace. Después de verbos de enlace va ADJETIVO ('beautiful'), no adverbio ('beautifully').",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Looks' es verbo de enlace. Requiere ADJETIVO, no adverbio. Debería ser 'beautiful'.",
+          "rule": "📌 REGLA: Después de verbos de enlace (be, look, feel, seem) va ADJETIVO."
+        },
+        {
+          "question": "¿La palabra {t6} ('happy') está correctamente usada después de {t5} ('feels')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Feels' es verbo de enlace y 'happy' es adjetivo. Es correcto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Feels' + 'happy' es correcto porque 'feels' es verbo de enlace.",
+          "rule": "📌 REGLA: Verbo de enlace + ADJETIVO."
+        },
+        {
+          "question": "¿La palabra {t9} ('wonderful') es un adjetivo que modifica a {t10} ('news')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Wonderful' es adjetivo antes del sustantivo 'news'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Wonderful' SÍ es adjetivo que modifica a 'news'.",
+          "rule": "📌 REGLA: Adjetivo + Sustantivo."
+        },
+        {
+          "question": "¿La palabra {t11} ('today') es un adverbio que modifica al verbo?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Today' es un adverbio de tiempo.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Today' SÍ es adverbio.",
+          "rule": "📌 REGLA: Adverbios describen cuándo, cómo o dónde."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "focus": "Habilidades 38 y 48: Voz pasiva y posición de adjetivos/adverbios",
+      "description": "Oración CORRECTA. Voz pasiva correcta y posición del adjetivo antes del sustantivo",
+      "is_correct": true,
+      "errors": [],
+      "text": "The important information was placed on the desk recently by the teacher.",
+      "skills": [
+        {"titulo": "Habilidad 38: Significados activos y pasivos", "ancla_html": "#habilidad-38-reconocer-significados-activos-y-pasivos"},
+        {"titulo": "Habilidad 48: Posicionar adjetivos y adverbios", "ancla_html": "#habilidad-48-posicionar-correctamente-adjetivos-y-adverbios"}
+      ],
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "important", "type": "adjective", "id": "t2"},
+        {"text": "information", "type": "subject", "id": "t3", "number": "singular"},
+        {"text": "was", "type": "verb-aux", "id": "t4"},
+        {"text": "placed", "type": "verb", "id": "t5"},
+        {"text": "on", "type": "preposition", "id": "t6"},
+        {"text": "the", "type": "article", "id": "t7"},
+        {"text": "desk", "type": "noun", "id": "t8"},
+        {"text": "recently", "type": "adverb", "id": "t9"},
+        {"text": "by", "type": "preposition", "id": "t10"},
+        {"text": "the", "type": "article", "id": "t11"},
+        {"text": "teacher", "type": "noun", "id": "t12"}
+      ],
+      "steps": [
+        {
+          "question": "¿La estructura {t4} {t5} ('was placed') es voz ACTIVA?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Was placed' es voz PASIVA. La información RECIBE la acción.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Be + participio' es VOZ PASIVA.",
+          "rule": "📌 REGLA: Voz pasiva = BE + Participio Pasado."
+        },
+        {
+          "question": "¿La preposición {t10} ('by') introduce correctamente al agente en la voz pasiva?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'By' introduce al agente en voz pasiva.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'By' SÍ es la preposición correcta.",
+          "rule": "📌 REGLA: Pasiva: Sujeto + be + participio + BY + agente."
+        },
+        {
+          "question": "¿El adjetivo {t2} ('important') está correctamente posicionado ANTES de {t3} ('information')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! Los adjetivos de una palabra van ANTES del sustantivo.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Important information' es el orden correcto.",
+          "rule": "📌 REGLA: Adjetivo + Sustantivo (en ese orden)."
+        },
+        {
+          "question": "¿El adverbio {t9} ('recently') está correctamente posicionado?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Recently' está después del objeto, posición válida.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Recently' puede ir en varias posiciones, pero NO entre verbo y objeto.",
+          "rule": "📌 REGLA: Adverbios NO van entre verbo y objeto."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "focus": "Habilidades 49 y 52: Adjetivos terminados en -ly y uso de a/an",
+      "description": "Oración CORRECTA. Palabras como weekly, friendly son adjetivos; 'a' vs 'an' según sonido",
+      "is_correct": true,
+      "errors": [],
+      "text": "The friendly manager gave a lovely weekly report to an honest employee.",
+      "skills": [
+        {"titulo": "Habilidad 49: Adjetivos terminados en -ly", "ancla_html": "#habilidad-49-reconocer-adjetivos-terminados-en-ly"},
+        {"titulo": "Habilidad 52: Usar correctamente a y an", "ancla_html": "#habilidad-52-usar-correctamente-a-y-an"}
+      ],
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "friendly", "type": "adjective", "id": "t2"},
+        {"text": "manager", "type": "subject", "id": "t3", "number": "singular"},
+        {"text": "gave", "type": "verb", "id": "t4"},
+        {"text": "a", "type": "article", "id": "t5"},
+        {"text": "lovely", "type": "adjective", "id": "t6"},
+        {"text": "weekly", "type": "adjective", "id": "t7"},
+        {"text": "report", "type": "noun", "id": "t8", "number": "singular"},
+        {"text": "to", "type": "preposition", "id": "t9"},
+        {"text": "an", "type": "article", "id": "t10"},
+        {"text": "honest", "type": "adjective", "id": "t11"},
+        {"text": "employee", "type": "noun", "id": "t12"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t7} ('weekly') es un adverbio porque termina en -ly?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Weekly' es un ADJETIVO, no adverbio. Modifica a 'report'.",
+          "explanationIfWrong": "❌ ¡Cuidado! No todas las palabras con -ly son adverbios.",
+          "rule": "📌 REGLA: weekly, daily, friendly, lovely son ADJETIVOS."
+        },
+        {
+          "question": "¿La palabra {t2} ('friendly') es un adjetivo que modifica a {t3} ('manager')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Friendly' es adjetivo (termina en -ly pero es adjetivo).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Friendly' SÍ es adjetivo.",
+          "rule": "📌 REGLA: Friendly, lonely, costly son ADJETIVOS."
+        },
+        {
+          "question": "¿El artículo {t10} ('an') es correcto antes de {t11} ('honest')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Honest' empieza con sonido vocal (h muda), por eso 'an'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'An' es correcto porque 'honest' suena con vocal.",
+          "rule": "📌 REGLA: 'An' antes de sonido vocal, 'a' antes de sonido consonante."
+        },
+        {
+          "question": "¿El artículo {t5} ('a') es correcto antes de {t6} ('lovely')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Lovely' empieza con sonido consonante /l/, por eso 'a'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'A' es correcto antes de sonido consonante.",
+          "rule": "📌 REGLA: 'A' antes de sonido consonante."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "focus": "Habilidad 50: Error con adjetivos predicativos",
+      "description": "Oración INCORRECTA. 'Alive' no puede ir antes del sustantivo",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t2",
+          "tipo_error": "adjetivo predicativo",
+          "correccion": "The snake on the rock was alive",
+          "explicacion": "'Alive' es un adjetivo predicativo y SOLO puede ir después del verbo. No puede usarse antes del sustantivo como 'the alive snake'."
+        }
+      ],
+      "text": "The alive snake was lying on the rock and the children were asleep in the house alone.",
+      "skills": [
+        {"titulo": "Habilidad 50: Adjetivos predicativos", "ancla_html": "#habilidad-50-usar-correctamente-los-adjetivos-predicativos"}
+      ],
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "alive", "type": "adjective", "id": "t2", "has_error": true},
+        {"text": "snake", "type": "subject", "id": "t3", "number": "singular"},
+        {"text": "was", "type": "verb", "id": "t4"},
+        {"text": "lying", "type": "verb", "id": "t5"},
+        {"text": "on", "type": "preposition", "id": "t6"},
+        {"text": "the", "type": "article", "id": "t7"},
+        {"text": "rock", "type": "noun", "id": "t8"},
+        {"text": "and", "type": "connector", "id": "t9"},
+        {"text": "the", "type": "article", "id": "t10"},
+        {"text": "children", "type": "subject", "id": "t11", "number": "plural"},
+        {"text": "were", "type": "verb", "id": "t12"},
+        {"text": "asleep", "type": "adjective", "id": "t13"},
+        {"text": "in", "type": "preposition", "id": "t14"},
+        {"text": "the", "type": "article", "id": "t15"},
+        {"text": "house", "type": "noun", "id": "t16"},
+        {"text": "alone", "type": "adjective", "id": "t17"}
+      ],
+      "steps": [
+        {
+          "question": "¿El adjetivo {t2} ('alive') está correctamente posicionado ANTES de {t3} ('snake')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Alive' es predicativo y NO puede ir antes del sustantivo. Debería ser 'The snake was alive'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Alive' es un adjetivo predicativo. Solo va DESPUÉS del verbo, no antes del sustantivo.",
+          "rule": "📌 REGLA: alive, alike, alone, afraid, asleep son PREDICATIVOS (solo después del verbo)."
+        },
+        {
+          "question": "¿El adjetivo {t13} ('asleep') está correctamente posicionado después de {t12} ('were')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Asleep' es predicativo y va después del verbo.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Asleep' SÍ está bien posicionado.",
+          "rule": "📌 REGLA: Adjetivos predicativos van DESPUÉS del verbo."
+        },
+        {
+          "question": "¿El adjetivo {t17} ('alone') está correctamente usado?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Alone' es predicativo, va después del verbo implícito.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Alone' SÍ está bien usado.",
+          "rule": "📌 REGLA: alone, alive, asleep → solo después del verbo."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "focus": "Habilidades 31, 34 y 35: Error con BE + participio",
+      "description": "Oración INCORRECTA. Después de 'been' debería ir participio presente (-ing), no forma base",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t4",
+          "tipo_error": "forma verbal después de be",
+          "correccion": "working",
+          "explicacion": "Después de 'be' (en este caso 'been') debe ir participio presente (-ing) o participio pasado. 'Work' es forma base, debería ser 'working'."
+        }
+      ],
+      "text": "She has been work here since 2015 and had finished the project before yesterday.",
+      "skills": [
+        {"titulo": "Habilidad 31: Después de be, participio presente o pasado", "ancla_html": "#habilidad-31-despues-de-be-usa-el-participio-presente-o-el-participio-pasado"},
+        {"titulo": "Habilidad 34: Usar have y had correctamente", "ancla_html": "#habilidad-34-usar-have-y-had-correctamente"},
+        {"titulo": "Habilidad 35: Tiempo correcto con expresiones de tiempo", "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo"}
+      ],
+      "tokens": [
+        {"text": "She", "type": "subject", "id": "t1"},
+        {"text": "has", "type": "verb-aux", "id": "t2"},
+        {"text": "been", "type": "verb", "id": "t3"},
+        {"text": "work", "type": "verb", "id": "t4", "has_error": true},
+        {"text": "here", "type": "adverb", "id": "t5"},
+        {"text": "since", "type": "preposition", "id": "t6"},
+        {"text": "2015", "type": "noun", "id": "t7"},
+        {"text": "and", "type": "connector", "id": "t8"},
+        {"text": "had", "type": "verb-aux", "id": "t9"},
+        {"text": "finished", "type": "verb", "id": "t10"},
+        {"text": "the", "type": "article", "id": "t11"},
+        {"text": "project", "type": "noun", "id": "t12"},
+        {"text": "before", "type": "preposition", "id": "t13"},
+        {"text": "yesterday", "type": "adverb", "id": "t14"}
+      ],
+      "steps": [
+        {
+          "question": "¿La forma {t4} ('work') después de {t3} ('been') es correcta?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! Después de 'be' (been) debe ir participio presente (-ing) o participio pasado. 'Work' es forma base, debería ser 'working'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Been' requiere participio presente (-ing). Debería ser 'been working'.",
+          "rule": "📌 REGLA: BE + participio presente (-ing) o participio pasado."
+        },
+        {
+          "question": "¿La forma {t10} ('finished') después de {t9} ('had') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! Después de 'had' va participio pasado. 'Finished' es correcto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Had finished' es correcto (HAD + participio pasado).",
+          "rule": "📌 REGLA: HAD + Participio Pasado."
+        },
+        {
+          "question": "¿El uso de {t2} ('has') con {t6} ('since') es correcto?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Since 2015' requiere presente perfecto. La estructura 'has been working' es correcta.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Since' + fecha requiere presente perfecto.",
+          "rule": "📌 REGLA: since + fecha → presente perfecto."
+        },
+        {
+          "question": "¿El uso de {t9} ('had') con {t13} ('before yesterday') es correcto?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Before yesterday' (pasado) requiere pasado perfecto (had finished).",
+          "explanationIfWrong": "❌ ¡Incorrecto! Acción pasada antes de otra pasada → pasado perfecto.",
+          "rule": "📌 REGLA: Pasado perfecto = had + participio (antes de otra acción pasada)."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "focus": "Habilidades 33 y 36: Error con will/would",
+      "description": "Oración INCORRECTA. Después de 'promised' (pasado) debería ir 'would', no 'will'",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t12",
+          "tipo_error": "tiempo verbal con will/would",
+          "correccion": "would",
+          "explicacion": "Después de un verbo en pasado ('promised'), debe usarse 'would', no 'will'. La combinación pasado + will es incorrecta."
+        }
+      ],
+      "text": "I know that she will arrive soon because she promised she will call.",
+      "skills": [
+        {"titulo": "Habilidad 33: Pasado con presente", "ancla_html": "#habilidad-33-saber-cuando-usar-el-pasado-con-el-presente"},
+        {"titulo": "Habilidad 36: Tiempo correcto con will y would", "ancla_html": "#habilidad-36-usar-el-tiempo-correcto-con-will-y-would"}
+      ],
+      "tokens": [
+        {"text": "I", "type": "subject", "id": "t1"},
+        {"text": "know", "type": "verb", "id": "t2"},
+        {"text": "that", "type": "connector", "id": "t3"},
+        {"text": "she", "type": "subject", "id": "t4"},
+        {"text": "will", "type": "verb-aux", "id": "t5"},
+        {"text": "arrive", "type": "verb", "id": "t6"},
+        {"text": "soon", "type": "adverb", "id": "t7"},
+        {"text": "because", "type": "connector", "id": "t8"},
+        {"text": "she", "type": "subject", "id": "t9"},
+        {"text": "promised", "type": "verb", "id": "t10"},
+        {"text": "she", "type": "subject", "id": "t11"},
+        {"text": "will", "type": "verb-aux", "id": "t12", "has_error": true},
+        {"text": "call", "type": "verb", "id": "t13"}
+      ],
+      "steps": [
+        {
+          "question": "¿La combinación {t2} ('know' - presente) con {t5} ('will') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! Presente + will es combinación válida.",
+          "explanationIfWrong": "❌ ¡Cuidado! Presente + will SÍ es correcto.",
+          "rule": "📌 REGLA: Presente + will = combinación correcta."
+        },
+        {
+          "question": "¿La combinación {t10} ('promised' - pasado) con {t12} ('will') es correcta?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! Después de 'promised' (pasado) debería ir 'would', no 'will'. La combinación pasado + will es INCORRECTA.",
+          "explanationIfWrong": "❌ ¡Cuidado! Pasado + will es INCORRECTO. Debería ser 'would'.",
+          "rule": "📌 REGLA: Pasado + would. NO pasado + will."
+        },
+        {
+          "question": "¿Sería correcto cambiar {t12} ('will') por 'would' en esta oración?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Would' es la forma correcta después de 'promised' (pasado).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Would' SÍ es correcto después de un verbo en pasado.",
+          "rule": "📌 REGLA: Pasado + would = combinación correcta."
+        },
+        {
+          "question": "¿La forma {t6} ('arrive') después de {t5} ('will') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! Después de modal va forma base. 'Arrive' es correcto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! WILL + forma base. 'Arrive' es forma base.",
+          "rule": "📌 REGLA: MODAL + forma base."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "focus": "Habilidades 22 y 40: Verbos invertidos concordancia y contables/incontables",
+      "description": "Oración CORRECTA. Concordancia en inversión y diferencia entre much/many",
+      "is_correct": true,
+      "errors": [],
+      "text": "In the closet were many old books that had been collected over the years.",
+      "skills": [
+        {"titulo": "Habilidad 22: Verbos invertidos concordancia", "ancla_html": "#habilidad-22-hacer-que-los-verbos-invertidos-concuerden"},
+        {"titulo": "Habilidad 40: Contables e incontables", "ancla_html": "#habilidad-40-distinguir-sustantivos-contables-e-incontables"}
+      ],
+      "tokens": [
+        {"text": "In", "type": "preposition", "id": "t1"},
+        {"text": "the", "type": "article", "id": "t2"},
+        {"text": "closet", "type": "noun", "id": "t3"},
+        {"text": "were", "type": "verb", "id": "t4", "number": "plural"},
+        {"text": "many", "type": "adjective", "id": "t5"},
+        {"text": "old", "type": "adjective", "id": "t6"},
+        {"text": "books", "type": "subject", "id": "t7", "number": "plural"},
+        {"text": "that", "type": "connector", "id": "t8"},
+        {"text": "had", "type": "verb-aux", "id": "t9"},
+        {"text": "been", "type": "verb", "id": "t10"},
+        {"text": "collected", "type": "verb", "id": "t11"},
+        {"text": "over", "type": "preposition", "id": "t12"},
+        {"text": "the", "type": "article", "id": "t13"},
+        {"text": "years", "type": "noun", "id": "t14"}
+      ],
+      "steps": [
+        {
+          "question": "¿El verbo {t4} ('were') concuerda con {t3} ('closet')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Were' NO concuerda con 'closet'. Concuerda con 'books' (sujeto real).",
+          "explanationIfWrong": "❌ ¡Cuidado! En inversión, el sujeto va DESPUÉS del verbo.",
+          "rule": "📌 REGLA: En inversión, el verbo concuerda con el SUJETO real."
+        },
+        {
+          "question": "¿El verbo {t4} ('were') concuerda con {t7} ('books')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Books' es plural, 'were' es plural. Concordancia correcta.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Books' (plural) + 'were' (plural) es correcto.",
+          "rule": "📌 REGLA: Sujeto plural → verbo plural."
+        },
+        {
+          "question": "¿La palabra {t5} ('many') es correcta con {t7} ('books')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Books' es contable plural, por eso 'many'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Many' SÍ es correcto con contables.",
+          "rule": "📌 REGLA: Many + contables. Much + incontables."
+        },
+        {
+          "question": "¿Si cambiáramos {t5} ('many') por 'much', sería correcto?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Much' es para incontables. 'Books' es contable.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Much' NO va con contables.",
+          "rule": "📌 REGLA: Much + incontable. Many + contable."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "focus": "Habilidades 24 y 58: Paralelismo con coordinantes y make/do",
+      "description": "Oración CORRECTA. Paralelismo con and/but/or y diferencia entre make (crear) y do (realizar)",
+      "is_correct": true,
+      "errors": [],
+      "text": "She likes to make her own clothes and to do the dishes every morning.",
+      "skills": [
+        {"titulo": "Habilidad 24: Paralelismo con conjunciones coordinantes", "ancla_html": "#habilidad-24-usa-estructura-paralela-con-conjunciones-coordinantes"},
+        {"titulo": "Habilidad 58: Distinguir make y do", "ancla_html": "#habilidad-58-distinguir-make-y-do"}
+      ],
+      "tokens": [
+        {"text": "She", "type": "subject", "id": "t1"},
+        {"text": "likes", "type": "verb", "id": "t2"},
+        {"text": "to", "type": "preposition", "id": "t3"},
+        {"text": "make", "type": "verb", "id": "t4"},
+        {"text": "her", "type": "adjective", "id": "t5"},
+        {"text": "own", "type": "adjective", "id": "t6"},
+        {"text": "clothes", "type": "noun", "id": "t7"},
+        {"text": "and", "type": "connector", "id": "t8"},
+        {"text": "to", "type": "preposition", "id": "t9"},
+        {"text": "do", "type": "verb", "id": "t10"},
+        {"text": "the", "type": "article", "id": "t11"},
+        {"text": "dishes", "type": "noun", "id": "t12"},
+        {"text": "every", "type": "adjective", "id": "t13"},
+        {"text": "morning", "type": "noun", "id": "t14"}
+      ],
+      "steps": [
+        {
+          "question": "¿El uso de {t4} ('make') con {t7} ('clothes') es correcto?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Make' = crear/construir. Hacer ropa = crearla.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Make' SÍ es correcto para crear cosas.",
+          "rule": "📌 REGLA: MAKE = crear, construir, producir."
+        },
+        {
+          "question": "¿El uso de {t10} ('do') con {t12} ('dishes') es correcto?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Do' = completar/realizar. Lavar platos = realizar tarea.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Do' SÍ es correcto para tareas.",
+          "rule": "📌 REGLA: DO = completar, realizar, ejecutar."
+        },
+        {
+          "question": "¿Hay paralelismo entre {t3} {t4} ('to make') y {t9} {t10} ('to do')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! Ambos son infinitivos. Paralelismo perfecto con 'and'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! Ambos son infinitivos, hay paralelismo.",
+          "rule": "📌 REGLA: and/but/or requieren PARALELISMO."
+        },
+        {
+          "question": "¿Si cambiáramos {t10} ('to do') por 'doing', seguiría habiendo paralelismo?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! Infinitivo + gerundio ROMPE el paralelismo.",
+          "explanationIfWrong": "❌ ¡Cuidado! Las formas deben ser iguales.",
+          "rule": "📌 REGLA: Paralelismo = misma forma a ambos lados."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "focus": "Habilidades 42 y 59: Persona vs cosa y like/alike/unlike/dislike",
+      "description": "Oración CORRECTA. Diferencia entre persona y cosa, y uso correcto de like/alike/unlike",
+      "is_correct": true,
+      "errors": [],
+      "text": "John is an authority in biology, and he is like his mentor, unlike his brother who dislikes science.",
+      "skills": [
+        {"titulo": "Habilidad 42: Distinguir persona de cosa", "ancla_html": "#habilidad-42-distinguir-la-persona-de-la-cosa"},
+        {"titulo": "Habilidad 59: Like, alike, unlike, dislike", "ancla_html": "#habilidad-59-distinguir-like-alike-unlike-y-dislike"}
+      ],
+      "tokens": [
+        {"text": "John", "type": "subject", "id": "t1"},
+        {"text": "is", "type": "verb", "id": "t2"},
+        {"text": "an", "type": "article", "id": "t3"},
+        {"text": "authority", "type": "noun", "id": "t4"},
+        {"text": "in", "type": "preposition", "id": "t5"},
+        {"text": "biology", "type": "noun", "id": "t6"},
+        {"text": ",", "type": "comma", "id": "t7"},
+        {"text": "and", "type": "connector", "id": "t8"},
+        {"text": "he", "type": "pronoun", "id": "t9"},
+        {"text": "is", "type": "verb", "id": "t10"},
+        {"text": "like", "type": "preposition", "id": "t11"},
+        {"text": "his", "type": "adjective", "id": "t12"},
+        {"text": "mentor", "type": "noun", "id": "t13"},
+        {"text": ",", "type": "comma", "id": "t14"},
+        {"text": "unlike", "type": "preposition", "id": "t15"},
+        {"text": "his", "type": "adjective", "id": "t16"},
+        {"text": "brother", "type": "noun", "id": "t17"},
+        {"text": "who", "type": "connector", "id": "t18"},
+        {"text": "dislikes", "type": "verb", "id": "t19"},
+        {"text": "science", "type": "noun", "id": "t20"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t4} ('authority') se refiere a una PERSONA?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Authority' = persona experta. 'Authorization' sería el proceso.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Authority' SÍ se refiere a persona.",
+          "rule": "📌 REGLA: Authority = persona. Authorization = proceso."
+        },
+        {
+          "question": "¿La palabra {t11} ('like') funciona como preposición aquí?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Like' + objeto = preposición (similar a).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Like' SÍ es preposición aquí.",
+          "rule": "📌 REGLA: Like + objeto = preposición."
+        },
+        {
+          "question": "¿La palabra {t15} ('unlike') funciona como preposición?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Unlike' + objeto = preposición (diferente a).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Unlike' SÍ es preposición.",
+          "rule": "📌 REGLA: Unlike + objeto = preposición."
+        },
+        {
+          "question": "¿La palabra {t19} ('dislikes') funciona como verbo?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Dislikes' es verbo (no gustar).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Dislikes' SÍ es verbo.",
+          "rule": "📌 REGLA: Dislike = verbo (no gustar)."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "focus": "Habilidades 40, 43 y 60: Error con another/other",
+      "description": "Oración INCORRECTA. 'Another' requiere singular, pero 'books' es plural",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t3",
+          "tipo_error": "another vs other",
+          "correccion": "other",
+          "explicacion": "'Another' solo se usa con sustantivos singulares. Como 'books' es plural, debe usarse 'other'."
+        }
+      ],
+      "text": "I have another books and much information, and the others gave theirs to him.",
+      "skills": [
+        {"titulo": "Habilidad 40: Contables e incontables", "ancla_html": "#habilidad-40-distinguir-sustantivos-contables-e-incontables"},
+        {"titulo": "Habilidad 43: Pronombres sujeto y objeto", "ancla_html": "#habilidad-43-distinguir-pronombres-sujeto-y-objeto"},
+        {"titulo": "Habilidad 60: Other, another, others", "ancla_html": "#habilidad-60-distinguir-other-another-y-others"}
+      ],
+      "tokens": [
+        {"text": "I", "type": "subject", "id": "t1"},
+        {"text": "have", "type": "verb", "id": "t2"},
+        {"text": "another", "type": "adjective", "id": "t3", "has_error": true},
+        {"text": "books", "type": "noun", "id": "t4", "number": "plural"},
+        {"text": "and", "type": "connector", "id": "t5"},
+        {"text": "much", "type": "adjective", "id": "t6"},
+        {"text": "information", "type": "noun", "id": "t7"},
+        {"text": ",", "type": "comma", "id": "t8"},
+        {"text": "and", "type": "connector", "id": "t9"},
+        {"text": "the", "type": "article", "id": "t10"},
+        {"text": "others", "type": "pronoun", "id": "t11"},
+        {"text": "gave", "type": "verb", "id": "t12"},
+        {"text": "theirs", "type": "pronoun", "id": "t13"},
+        {"text": "to", "type": "preposition", "id": "t14"},
+        {"text": "him", "type": "pronoun", "id": "t15"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t3} ('another') es correcta con {t4} ('books' - plural)?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Another' SOLO va con singular. Con plural debe usarse 'other'. Hay ERROR.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Another' + plural es INCORRECTO. Debería ser 'other books'.",
+          "rule": "📌 REGLA: Another + singular. Other + plural."
+        },
+        {
+          "question": "¿La palabra {t6} ('much') es correcta con {t7} ('information')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Information' es incontable, por eso 'much'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Much' SÍ va con incontables.",
+          "rule": "📌 REGLA: Much + incontable. Many + contable."
+        },
+        {
+          "question": "¿La palabra {t11} ('others') funciona como pronombre (sin sustantivo)?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Others' es pronombre plural. Reemplaza al sustantivo.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Others' SÍ es pronombre.",
+          "rule": "📌 REGLA: Others = pronombre plural (sin sustantivo)."
+        },
+        {
+          "question": "¿El pronombre {t15} ('him') es correcto después de {t14} ('to')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! Después de preposición va pronombre objeto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Him' SÍ es pronombre objeto.",
+          "rule": "📌 REGLA: Después de preposición → pronombre OBJETO."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "focus": "Habilidades 56 y 57: Error con preposición idiomática",
+      "description": "Oración INCORRECTA. 'Called on' debería ser 'called off' (cancelar)",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t5",
+          "tipo_error": "preposición incorrecta",
+          "correccion": "off",
+          "explicacion": "'Call on' significa 'visitar' o 'pedir a alguien que hable'. Para 'cancelar' se usa 'call off'."
+        }
+      ],
+      "text": "The game was called on because of rain, and I can count on you to wait for me.",
+      "skills": [
+        {"titulo": "Habilidad 56: Preposiciones incorrectas", "ancla_html": "#habilidad-56-reconocer-preposiciones-incorrectas"},
+        {"titulo": "Habilidad 57: Preposiciones omitidas", "ancla_html": "#habilidad-57-reconocer-cuando-se-han-omitido-preposiciones"}
+      ],
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "game", "type": "subject", "id": "t2"},
+        {"text": "was", "type": "verb-aux", "id": "t3"},
+        {"text": "called", "type": "verb", "id": "t4"},
+        {"text": "on", "type": "preposition", "id": "t5", "has_error": true},
+        {"text": "because", "type": "connector", "id": "t6"},
+        {"text": "of", "type": "preposition", "id": "t7"},
+        {"text": "rain", "type": "noun", "id": "t8"},
+        {"text": ",", "type": "comma", "id": "t9"},
+        {"text": "and", "type": "connector", "id": "t10"},
+        {"text": "I", "type": "subject", "id": "t11"},
+        {"text": "can", "type": "verb-aux", "id": "t12"},
+        {"text": "count", "type": "verb", "id": "t13"},
+        {"text": "on", "type": "preposition", "id": "t14"},
+        {"text": "you", "type": "pronoun", "id": "t15"},
+        {"text": "to", "type": "preposition", "id": "t16"},
+        {"text": "wait", "type": "verb", "id": "t17"},
+        {"text": "for", "type": "preposition", "id": "t18"},
+        {"text": "me", "type": "pronoun", "id": "t19"}
+      ],
+      "steps": [
+        {
+          "question": "¿La preposición {t5} ('on') en 'called on' es correcta para expresar 'cancelar'?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Call on' significa 'visitar'. Para 'cancelar' debe usarse 'call off'. Hay ERROR.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Call on' ≠ 'call off'. 'Call off' = cancelar.",
+          "rule": "📌 REGLA: Call off = cancelar. Call on = visitar."
+        },
+        {
+          "question": "¿La preposición {t14} ('on') en 'count on' es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Count on' = confiar en. Es la preposición correcta.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Count on' SÍ es correcto.",
+          "rule": "📌 REGLA: Count on = confiar en."
+        },
+        {
+          "question": "¿La preposición {t18} ('for') en 'wait for' es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Wait for' = esperar a alguien. 'For' es obligatoria.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Wait for' SÍ requiere 'for'.",
+          "rule": "📌 REGLA: Wait for + persona (NO wait + persona)."
+        },
+        {
+          "question": "¿Si cambiáramos {t5} ('on') por 'off', sería correcto?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Call off' = cancelar. Sería la corrección correcta.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Call off' SÍ es la forma correcta para 'cancelar'.",
+          "rule": "📌 REGLA: Call off = cancelar (expresión idiomática)."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "focus": "Habilidades 52 y 53: Uso de a/an y the",
+      "description": "Oración CORRECTA. A/an para general, the para específico o único",
+      "is_correct": true,
+      "errors": [],
+      "text": "An honest man sailed on the Pacific Ocean in a small boat.",
+      "skills": [
+        {"titulo": "Habilidad 52: Usar correctamente a y an", "ancla_html": "#habilidad-52-usar-correctamente-a-y-an"},
+        {"titulo": "Habilidad 53: Usar correctamente the", "ancla_html": "#habilidad-53-usar-correctamente-the"}
+      ],
+      "tokens": [
+        {"text": "An", "type": "article", "id": "t1"},
+        {"text": "honest", "type": "adjective", "id": "t2"},
+        {"text": "man", "type": "subject", "id": "t3", "number": "singular"},
+        {"text": "sailed", "type": "verb", "id": "t4"},
+        {"text": "on", "type": "preposition", "id": "t5"},
+        {"text": "the", "type": "article", "id": "t6"},
+        {"text": "Pacific", "type": "adjective", "id": "t7"},
+        {"text": "Ocean", "type": "noun", "id": "t8"},
+        {"text": "in", "type": "preposition", "id": "t9"},
+        {"text": "a", "type": "article", "id": "t10"},
+        {"text": "small", "type": "adjective", "id": "t11"},
+        {"text": "boat", "type": "noun", "id": "t12"}
+      ],
+      "steps": [
+        {
+          "question": "¿El artículo {t1} ('An') es correcto antes de {t2} ('honest')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Honest' empieza con sonido vocal (h muda), por eso 'an'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'An' SÍ es correcto antes de sonido vocal.",
+          "rule": "📌 REGLA: 'An' antes de sonido vocal, 'a' antes de sonido consonante."
+        },
+        {
+          "question": "¿El artículo {t6} ('the') es correcto antes de {t7} {t8} ('Pacific Ocean')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! Los océanos son únicos, requieren 'the'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'The' SÍ es correcto con nombres únicos.",
+          "rule": "📌 REGLA: THE + sustantivos únicos (océanos, planetas)."
+        },
+        {
+          "question": "¿El artículo {t10} ('a') es correcto antes de {t12} ('boat')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'A boat' = un barco cualquiera (indefinido).",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'A' SÍ es correcto para algo no específico.",
+          "rule": "📌 REGLA: A/AN = idea general. THE = específico/único."
+        },
+        {
+          "question": "¿Si cambiáramos {t1} ('An') por 'A', sería correcto?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Honest' empieza con sonido vocal. Requiere 'an'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'A honest' es INCORRECTO por el sonido vocal.",
+          "rule": "📌 REGLA: Se usa el sonido, no la letra. H muda = vocal."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "focus": "Habilidades 17 y 22: Inversión con negativos y verbos invertidos concordancia",
+      "description": "Oración CORRECTA. Negativos al inicio requieren inversión y concordancia correcta",
+      "is_correct": true,
+      "errors": [],
+      "text": "Behind the houses were the bicycles I wanted, and never have I seen such beauty.",
+      "skills": [
+        {"titulo": "Habilidad 17: Invertir sujeto y verbo con negativos", "ancla_html": "#habilidad-17-invertir-sujeto-y-verbo-con-negativos"},
+        {"titulo": "Habilidad 22: Verbos invertidos concordancia", "ancla_html": "#habilidad-22-hacer-que-los-verbos-invertidos-concuerden"}
+      ],
+      "tokens": [
+        {"text": "Behind", "type": "preposition", "id": "t1"},
+        {"text": "the", "type": "article", "id": "t2"},
+        {"text": "houses", "type": "noun", "id": "t3", "number": "plural"},
+        {"text": "were", "type": "verb", "id": "t4", "number": "plural"},
+        {"text": "the", "type": "article", "id": "t5"},
+        {"text": "bicycles", "type": "subject", "id": "t6", "number": "plural"},
+        {"text": "I", "type": "subject", "id": "t7"},
+        {"text": "wanted", "type": "verb", "id": "t8"},
+        {"text": ",", "type": "comma", "id": "t9"},
+        {"text": "and", "type": "connector", "id": "t10"},
+        {"text": "never", "type": "adverb", "id": "t11"},
+        {"text": "have", "type": "verb-aux", "id": "t12"},
+        {"text": "I", "type": "subject", "id": "t13"},
+        {"text": "seen", "type": "verb", "id": "t14"},
+        {"text": "such", "type": "adjective", "id": "t15"},
+        {"text": "beauty", "type": "noun", "id": "t16"}
+      ],
+      "steps": [
+        {
+          "question": "¿El verbo {t4} ('were') concuerda con {t3} ('houses')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Were' NO concuerda con 'houses'. Concuerda con 'bicycles' (sujeto).",
+          "explanationIfWrong": "❌ ¡Cuidado! En inversión, el sujeto va DESPUÉS del verbo.",
+          "rule": "📌 REGLA: En inversión, el verbo concuerda con el SUJETO real."
+        },
+        {
+          "question": "¿El verbo {t4} ('were') concuerda con {t6} ('bicycles')?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Bicycles' (plural) + 'were' (plural). Concordancia correcta.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Bicycles' (plural) + 'were' (plural) es correcto.",
+          "rule": "📌 REGLA: Sujeto plural → verbo plural."
+        },
+        {
+          "question": "¿La inversión {t11} {t12} {t13} ('never have I') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Never' al inicio requiere inversión: never + have + I.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Never have I' SÍ es la inversión correcta.",
+          "rule": "📌 REGLA: Negativo al inicio → Inversión V + S."
+        },
+        {
+          "question": "¿La forma {t14} ('seen') después de {t12} ('have') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! Después de 'have' va participio pasado. 'Seen' es correcto.",
+          "explanationIfWrong": "❌ ¡Incorrecto! HAVE + participio pasado. 'Seen' es participio.",
+          "rule": "📌 REGLA: HAVE + Participio Pasado."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "focus": "Habilidades 28, 39 y 41: Error con plurales irregulares",
+      "description": "Oración INCORRECTA. 'Phenomena' es plural pero el verbo 'was' es singular",
+      "is_correct": false,
+      "errors": [
+        {
+          "token_id": "t3",
+          "tipo_error": "concordancia con plural irregular",
+          "correccion": "were",
+          "explicacion": "'Phenomena' es el plural de 'phenomenon'. Como es plural, el verbo debe ser 'were', no 'was'."
+        }
+      ],
+      "text": "The phenomena was more remarkable than the criteria, and the bacterium is dangerous.",
+      "skills": [
+        {"titulo": "Habilidad 28: Usar comparativos y superlativos", "ancla_html": "#habilidad-28-usar-correctamente-comparativos-y-superlativos"},
+        {"titulo": "Habilidad 39: Singular o plural correcto", "ancla_html": "#habilidad-39-usar-el-sustantivo-singular-o-plural-correcto"},
+        {"titulo": "Habilidad 41: Plurales irregulares", "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos"}
+      ],
+      "tokens": [
+        {"text": "The", "type": "article", "id": "t1"},
+        {"text": "phenomena", "type": "subject", "id": "t2", "number": "plural"},
+        {"text": "was", "type": "verb", "id": "t3", "number": "singular", "has_error": true},
+        {"text": "more", "type": "adverb", "id": "t4"},
+        {"text": "remarkable", "type": "adjective", "id": "t5"},
+        {"text": "than", "type": "connector", "id": "t6"},
+        {"text": "the", "type": "article", "id": "t7"},
+        {"text": "criteria", "type": "noun", "id": "t8", "number": "plural"},
+        {"text": ",", "type": "comma", "id": "t9"},
+        {"text": "and", "type": "connector", "id": "t10"},
+        {"text": "the", "type": "article", "id": "t11"},
+        {"text": "bacterium", "type": "subject", "id": "t12", "number": "singular"},
+        {"text": "is", "type": "verb", "id": "t13"},
+        {"text": "dangerous", "type": "adjective", "id": "t14"}
+      ],
+      "steps": [
+        {
+          "question": "¿La palabra {t2} ('phenomena') es plural?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Phenomena' es el plural de 'phenomenon'. Es plural.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Phenomena' SÍ es plural. Singular: 'phenomenon'.",
+          "rule": "📌 REGLA: Phenomenon (singular) → Phenomena (plural)."
+        },
+        {
+          "question": "¿El verbo {t3} ('was') concuerda correctamente con {t2} ('phenomena')?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Phenomena' es plural, pero 'was' es singular. Debería ser 'were'. Hay ERROR de concordancia.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Phenomena' (plural) requiere 'were' (plural), no 'was' (singular).",
+          "rule": "📌 REGLA: Sujeto plural → verbo plural."
+        },
+        {
+          "question": "¿La palabra {t8} ('criteria') es singular?",
+          "correctAnswer": false,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Criteria' es PLURAL. Singular: 'criterion'.",
+          "explanationIfWrong": "❌ ¡Cuidado! 'Criteria' es PLURAL.",
+          "rule": "📌 REGLA: Criterion (singular) → Criteria (plural)."
+        },
+        {
+          "question": "¿La palabra {t12} ('bacterium') es singular?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Perfecto! 'Bacterium' es singular. Plural: 'bacteria'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'Bacterium' SÍ es singular.",
+          "rule": "📌 REGLA: Bacterium (singular) → Bacteria (plural)."
+        },
+        {
+          "question": "¿La forma comparativa {t4} {t5} ('more remarkable') es correcta?",
+          "correctAnswer": true,
+          "explanationIfCorrect": "✅ ¡Correcto! 'Remarkable' es adjetivo largo → 'more remarkable'.",
+          "explanationIfWrong": "❌ ¡Incorrecto! 'More remarkable' SÍ es correcto.",
+          "rule": "📌 REGLA: Adjetivos largos → more + adj."
+        }
+      ]
+    }
+  ]
+}

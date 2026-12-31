@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 39,
+   "question": "One of the oldest university in the United States is Harvard, which was founded in 1636.",
+   "options": [
+    "oldest",
+    "university",
+    "States",
+    "was founded"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"One of the\" + plural: \"universities\"."
+  },
+  {
+   "id": 2,
+   "skill": 31,
+   "question": "Because it is locate near the equator, the island has a warm climate throughout the year.",
+   "options": [
+    "locate",
+    "has",
+    "throughout",
+    "year"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Tras \"is\" va el participio: \"located\"."
+  },
+  {
+   "id": 3,
+   "skill": 27,
+   "question": "Diamond is more harder than any other mineral and can be used to cut glass.",
+   "options": [
+    "Diamond",
+    "is",
+    "more harder",
+    "glass"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Doble comparativo: \"harder\"."
+  },
+  {
+   "id": 4,
+   "skill": 43,
+   "question": "The letters that Vincent van Gogh wrote to his brother reveal much about he.",
+   "options": [
+    "that",
+    "wrote",
+    "reveal",
+    "he"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Tras la preposición va pronombre objeto: \"him\"."
+  },
+  {
+   "id": 5,
+   "skill": 24,
+   "question": "The early settlers of the valley grew corn, raised cattle, and trading furs.",
+   "options": [
+    "grew",
+    "raised",
+    "trading",
+    "furs"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Paralelismo de verbos en pasado: \"traded\"."
+  },
+  {
+   "id": 6,
+   "skill": 32,
+   "question": "Without a thick layer of fat, whales could not surviving in the icy waters of the Arctic.",
+   "options": [
+    "thick",
+    "surviving",
+    "waters",
+    "Arctic"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Tras un modal va la forma base: \"survive\"."
+  },
+  {
+   "id": 7,
+   "skill": 20,
+   "question": "The design of modern skyscrapers depend on the strength of steel and on the use of elevators.",
+   "options": [
+    "design",
+    "depend",
+    "strength",
+    "use"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El sujeto es \"design\" (singular): \"depends\"."
+  },
+  {
+   "id": 8,
+   "skill": 44,
+   "question": "During the winter, bears live on the fat stored in them bodies and rarely leave their dens.",
+   "options": [
+    "winter",
+    "live",
+    "stored",
+    "them"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Antes de un sustantivo va el posesivo: \"their\"."
+  },
+  {
+   "id": 9,
+   "skill": 40,
+   "question": "Growing rice requires many more water than growing most other grains.",
+   "options": [
+    "many",
+    "growing",
+    "other",
+    "grains"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Water\" es incontable: \"much more water\"."
+  },
+  {
+   "id": 10,
+   "skill": 60,
+   "question": "One of Mars's two moons is called Phobos, and the another, which is much smaller, is called Deimos.",
+   "options": [
+    "is",
+    "called",
+    "another",
+    "smaller"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "De dos, el que falta es \"the other\"."
+  },
+  {
+   "id": 11,
+   "skill": 38,
+   "question": "The earliest known maps engraved on clay tablets by the Babylonians more than four thousand years ago.",
+   "options": [
+    "earliest",
+    "known",
+    "maps",
+    "engraved"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Los mapas reciben la acción: \"were engraved\"."
+  },
+  {
+   "id": 12,
+   "skill": 46,
+   "question": "Glass is an extreme useful material because it is transparent and resists most chemicals.",
+   "options": [
+    "extreme",
+    "because",
+    "transparent",
+    "resists"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Modifica al adjetivo \"useful\": \"extremely\"."
+  },
+  {
+   "id": 13,
+   "skill": 50,
+   "question": "Few of the passengers on the ship were still live when the rescue boats arrived.",
+   "options": [
+    "Few",
+    "passengers",
+    "live",
+    "arrived"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras \"were\" va \"alive\"."
+  },
+  {
+   "id": 14,
+   "skill": 21,
+   "question": "Nearly all of the information stored in the archives were destroyed by the fire of 1921.",
+   "options": [
+    "stored",
+    "were",
+    "by",
+    "fire"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"All of the information\" es incontable: \"was\"."
+  },
+  {
+   "id": 15,
+   "skill": 58,
+   "question": "Before an architect begins a project, engineers usually do a decision about the type of foundation required.",
+   "options": [
+    "begins",
+    "project",
+    "usually",
+    "do"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "La expresión es \"make a decision\"."
+  },
+  {
+   "id": 16,
+   "skill": 36,
+   "question": "In 1865 Jules Verne wrote a novel in which he imagined that people will one day travel to the Moon.",
+   "options": [
+    "imagined",
+    "will",
+    "one day",
+    "to"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Con verbos en pasado va \"would\"."
+  },
+  {
+   "id": 17,
+   "skill": 53,
+   "question": "Lake Superior, a largest of the five Great Lakes, contains enough water to fill all the others.",
+   "options": [
+    "a",
+    "contains",
+    "enough",
+    "others"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "El superlativo lleva \"the\": \"the largest\"."
+  },
+  {
+   "id": 18,
+   "skill": 57,
+   "question": "Many tropical plants depend insects and birds to carry their pollen from one flower to another.",
+   "options": [
+    "Many",
+    "plants",
+    "depend",
+    "to carry"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Falta la preposición: \"depend on\"."
+  },
+  {
+   "id": 19,
+   "skill": 29,
+   "question": "The high one climbs, the thinner the air becomes and the harder it is to breathe.",
+   "options": [
+    "high",
+    "thinner",
+    "becomes",
+    "is"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"The -er..., the -er\": \"The higher\"."
+  },
+  {
+   "id": 20,
+   "skill": 34,
+   "question": "By the time the Vikings reached Greenland, people have already been living there for centuries.",
+   "options": [
+    "time",
+    "Vikings",
+    "people",
+    "have"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Acción anterior a otra pasada: \"had\"."
+  },
+  {
+   "id": 21,
+   "skill": 49,
+   "question": "A cost mistake in the design forced the engineers to rebuild the entire north wall.",
+   "options": [
+    "cost",
+    "forced",
+    "to rebuild",
+    "entire"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Falta el adjetivo: \"costly\"."
+  },
+  {
+   "id": 22,
+   "skill": 47,
+   "question": "After several weeks at sea, fresh water often tasted badly, and sailors were forced to ration it.",
+   "options": [
+    "often",
+    "badly",
+    "were",
+    "to ration"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Taste\" es verbo de enlace: \"bad\"."
+  },
+  {
+   "id": 23,
+   "skill": 22,
+   "question": "Not only was the pyramids built without iron tools, but they were also constructed without wheels.",
+   "options": [
+    "was",
+    "without",
+    "but",
+    "constructed"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "El sujeto invertido es \"the pyramids\" (plural): \"were\"."
+  },
+  {
+   "id": 24,
+   "skill": 25,
+   "question": "The new vaccine is both safe as well as effective in children under five.",
+   "options": [
+    "vaccine",
+    "both",
+    "as well as",
+    "effective"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "La pareja de \"both\" es \"and\"."
+  },
+  {
+   "id": 25,
+   "skill": 45,
+   "question": "The settlers built their houses of stone because it would last longer than houses made of wood.",
+   "options": [
+    "settlers",
+    "because",
+    "it",
+    "longer"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Se refiere a \"houses\" (plural): \"they\"."
+  }
+ ]
+}

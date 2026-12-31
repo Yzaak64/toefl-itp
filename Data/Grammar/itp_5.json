@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 38,
+   "question": "The first successful airplane flight was taken place in 1903 near a small town on the coast of North Carolina.",
+   "options": [
+    "first",
+    "was taken",
+    "near",
+    "on"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Take place\" va en activa y en pasado: \"took place\"."
+  },
+  {
+   "id": 2,
+   "skill": 37,
+   "question": "Maple syrup is making from the sap of several species of maple trees that grow in cold climates.",
+   "options": [
+    "making",
+    "several",
+    "trees",
+    "in"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Pasiva: be + participio, \"is made\"."
+  },
+  {
+   "id": 3,
+   "skill": 20,
+   "question": "The leaves of the tobacco plant is dried slowly before they are shipped to factories.",
+   "options": [
+    "tobacco",
+    "plant",
+    "is",
+    "they"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El sujeto es \"leaves\" (plural): \"are\"."
+  },
+  {
+   "id": 4,
+   "skill": 27,
+   "question": "Mercury, the most small planet in the solar system, travels around the Sun in only eighty-eight days.",
+   "options": [
+    "most small",
+    "travels",
+    "in",
+    "eighty-eight"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Small\" es corto: \"smallest\"."
+  },
+  {
+   "id": 5,
+   "skill": 24,
+   "question": "Benjamin Franklin was a printer, a scientist, an inventor, and diplomacy as well as a leader who represented his country in France.",
+   "options": [
+    "Franklin",
+    "was",
+    "an",
+    "diplomacy"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Se enumeran personas: \"a diplomat\"."
+  },
+  {
+   "id": 6,
+   "skill": 40,
+   "question": "Much immigrants who arrived in New York in the 1890s spoke little or no English.",
+   "options": [
+    "Much",
+    "arrived",
+    "spoke",
+    "no"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Immigrants\" es contable: \"Many\"."
+  },
+  {
+   "id": 7,
+   "skill": 32,
+   "question": "A camel can to survive for many days without water because its body loses very little moisture.",
+   "options": [
+    "can",
+    "to survive",
+    "many",
+    "very little"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Tras \"can\" va la forma base sin \"to\": \"survive\"."
+  },
+  {
+   "id": 8,
+   "skill": 46,
+   "question": "The invention of the elevator made it possible to build cities that grew rapid upward.",
+   "options": [
+    "invention",
+    "to build",
+    "rapid",
+    "upward"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Describe al verbo \"grew\": \"rapidly\"."
+  },
+  {
+   "id": 9,
+   "skill": 45,
+   "question": "The heart is a muscle that pumps blood through the body, and they beats about seventy times a minute.",
+   "options": [
+    "is",
+    "muscle",
+    "through",
+    "they"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Se refiere a \"the heart\" (singular): \"it\"."
+  },
+  {
+   "id": 10,
+   "skill": 30,
+   "question": "The original manuscript of the poem has been keep in a fireproof vault since 1950.",
+   "options": [
+    "manuscript",
+    "has",
+    "keep",
+    "fireproof"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Pasiva en presente perfecto: \"has been kept\"."
+  },
+  {
+   "id": 11,
+   "skill": 53,
+   "question": "An eclipse of the Sun occurs when the Moon passes directly between the Earth and a Sun.",
+   "options": [
+    "occurs",
+    "when",
+    "between",
+    "a"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Solo hay un Sol: \"the Sun\"."
+  },
+  {
+   "id": 12,
+   "skill": 22,
+   "question": "Off the eastern coast of Australia lie the Great Barrier Reef, the largest structure ever built by living organisms.",
+   "options": [
+    "coast",
+    "lie",
+    "ever",
+    "living"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El sujeto invertido es \"the Great Barrier Reef\" (singular): \"lies\"."
+  },
+  {
+   "id": 13,
+   "skill": 42,
+   "question": "Frank Lloyd Wright was an architecture who believed that a building should blend with its surroundings.",
+   "options": [
+    "architecture",
+    "believed",
+    "should",
+    "its"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Se necesita la persona: \"architect\"."
+  },
+  {
+   "id": 14,
+   "skill": 25,
+   "question": "The honeybee is valuable not only for its honey and also for its role in pollinating crops.",
+   "options": [
+    "not only",
+    "its",
+    "and also",
+    "pollinating"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "La pareja de \"not only\" es \"but also\"."
+  },
+  {
+   "id": 15,
+   "skill": 56,
+   "question": "The economy of the region has traditionally been based of fishing, forestry, and the export of timber.",
+   "options": [
+    "has",
+    "of",
+    "fishing",
+    "forestry"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La expresión es \"based on\"."
+  },
+  {
+   "id": 16,
+   "skill": 33,
+   "question": "In 1848 gold was discovered in California, and within a year thousands of people rush there in search of wealth.",
+   "options": [
+    "gold",
+    "thousands",
+    "people",
+    "rush"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El relato está en pasado: \"rushed\"."
+  },
+  {
+   "id": 17,
+   "skill": 51,
+   "question": "The discovery of the tomb was an excited event for archaeologists around the world.",
+   "options": [
+    "discovery",
+    "excited",
+    "for",
+    "around"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El evento causa la emoción: \"exciting\"."
+  },
+  {
+   "id": 18,
+   "skill": 28,
+   "question": "Of the two chambers of the United States Congress, the Senate is the smallest and, in some respects, the more powerful.",
+   "options": [
+    "smallest",
+    "some",
+    "respects",
+    "powerful"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Entre dos se usa el comparativo: \"the smaller\"."
+  },
+  {
+   "id": 19,
+   "skill": 31,
+   "question": "Coral reefs are form over thousands of years from the skeletons of tiny marine animals.",
+   "options": [
+    "Coral",
+    "are",
+    "form",
+    "thousands"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras \"are\" va participio pasado: \"formed\"."
+  },
+  {
+   "id": 20,
+   "skill": 23,
+   "question": "Each of the fifty states have a constitution that is separate from that of the federal government.",
+   "options": [
+    "fifty",
+    "have",
+    "constitution",
+    "that"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Each\" es singular: \"has\"."
+  },
+  {
+   "id": 21,
+   "skill": 59,
+   "question": "Alike most other birds, the ostrich has feathers, but it is unable to fly.",
+   "options": [
+    "Alike",
+    "has",
+    "is unable",
+    "fly"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Antes de un sustantivo va \"Like\"."
+  },
+  {
+   "id": 22,
+   "skill": 48,
+   "question": "The court ruled that the company had violated repeatedly the regulations designed to protect its workers.",
+   "options": [
+    "court",
+    "that",
+    "had",
+    "violated repeatedly"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El adverbio no va entre el verbo y su objeto: \"repeatedly violated\"."
+  },
+  {
+   "id": 23,
+   "skill": 35,
+   "question": "Since the beginning of the twentieth century, the average height of adults in Japan increases by several inches.",
+   "options": [
+    "century",
+    "adults",
+    "increases",
+    "by"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Since\" pide presente perfecto: \"has increased\"."
+  },
+  {
+   "id": 24,
+   "skill": 41,
+   "question": "A phenomena known as El Niño influences weather patterns throughout the Pacific.",
+   "options": [
+    "phenomena",
+    "known as",
+    "influences",
+    "throughout"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"A\" pide singular: \"phenomenon\"."
+  },
+  {
+   "id": 25,
+   "skill": 26,
+   "question": "The cost of heating a house with electricity is generally higher than heating it with natural gas.",
+   "options": [
+    "house",
+    "electricity",
+    "generally",
+    "heating it"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Se comparan costos: \"that of heating it\"."
+  }
+ ]
+}

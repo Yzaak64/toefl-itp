@@ -1,0 +1,1158 @@
+{
+ "section": "Grammar",
+ "skills": [
+  {
+   "skill": 20,
+   "titulo": "Hacer que los verbos concuerden después de frases preposicionales",
+   "ancla_html": "#habilidad-20-hacer-que-los-verbos-concuerden-despues-de-frases-preposicionales",
+   "explicacion": "Cuando una frase preposicional va entre sujeto y verbo, el verbo concuerda con el sujeto, no con el objeto de la preposición.",
+   "preguntas": [
+    {
+     "question": "The leaves of the tobacco plant is dried slowly before they are shipped to factories.",
+     "options": [
+      "tobacco",
+      "plant",
+      "is",
+      "they"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El sujeto es \"leaves\" (plural): \"are\"."
+    },
+    {
+     "question": "The design of modern skyscrapers depend on the strength of steel and on the use of elevators.",
+     "options": [
+      "design",
+      "depend",
+      "strength",
+      "use"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El sujeto es \"design\" (singular): \"depends\"."
+    },
+    {
+     "question": "A collection of letters written by the young composer were sold at auction for a record price.",
+     "options": [
+      "letters",
+      "written",
+      "composer",
+      "were"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El sujeto es \"collection\" (singular): \"was\"."
+    }
+   ]
+  },
+  {
+   "skill": 21,
+   "titulo": "Hacer que los verbos concuerden después de expresiones de cantidad",
+   "ancla_html": "#habilidad-21-hacer-que-los-verbos-concuerden-despues-de-expresiones-de-cantidad",
+   "explicacion": "Con 'all/most/some of the...', el verbo concuerda con el objeto de 'of'.",
+   "preguntas": [
+    {
+     "question": "Nearly all of the information stored in the archives were destroyed by the fire of 1921.",
+     "options": [
+      "stored",
+      "were",
+      "by",
+      "fire"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"All of the information\" es incontable: \"was\"."
+    }
+   ]
+  },
+  {
+   "skill": 22,
+   "titulo": "Hacer que los verbos invertidos concuerden",
+   "ancla_html": "#habilidad-22-hacer-que-los-verbos-invertidos-concuerden",
+   "explicacion": "Cuando el sujeto y el verbo están invertidos, es fácil equivocarse en la concordancia.",
+   "preguntas": [
+    {
+     "question": "Off the eastern coast of Australia lie the Great Barrier Reef, the largest structure ever built by living organisms.",
+     "options": [
+      "coast",
+      "lie",
+      "ever",
+      "living"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El sujeto invertido es \"the Great Barrier Reef\" (singular): \"lies\"."
+    },
+    {
+     "question": "Not only was the pyramids built without iron tools, but they were also constructed without wheels.",
+     "options": [
+      "was",
+      "without",
+      "but",
+      "constructed"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El sujeto invertido es \"the pyramids\" (plural): \"were\"."
+    },
+    {
+     "question": "Among the most valuable objects in the museum is two small statues carved from ivory.",
+     "options": [
+      "Among",
+      "is",
+      "small",
+      "carved"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El sujeto invertido es \"two small statues\": \"are\"."
+    }
+   ]
+  },
+  {
+   "skill": 23,
+   "titulo": "Hacer que los verbos concuerden después de ciertas palabras",
+   "ancla_html": "#habilidad-23-hacer-que-los-verbos-concuerden-despues-de-ciertas-palabras",
+   "explicacion": "Palabras como everybody, anyone, each, every son gramaticalmente singulares.",
+   "preguntas": [
+    {
+     "question": "Each of the fifty states have a constitution that is separate from that of the federal government.",
+     "options": [
+      "fifty",
+      "have",
+      "constitution",
+      "that"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Each\" es singular: \"has\"."
+    },
+    {
+     "question": "Everything in the exhibits, including the furniture and the tools, belong to the family that built the house.",
+     "options": [
+      "Everything",
+      "belong",
+      "family",
+      "built"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Everything\" es singular: \"belongs\"."
+    }
+   ]
+  },
+  {
+   "skill": 24,
+   "titulo": "Usa estructura paralela con conjunciones coordinantes",
+   "ancla_html": "#habilidad-24-usa-estructura-paralela-con-conjunciones-coordinantes",
+   "explicacion": "Lo que está a un lado de and/but/or debe ser paralelo al otro lado.",
+   "preguntas": [
+    {
+     "question": "Benjamin Franklin was a printer, a scientist, an inventor, and diplomacy as well as a leader who represented his country in France.",
+     "options": [
+      "Franklin",
+      "was",
+      "an",
+      "diplomacy"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Se enumeran personas: \"a diplomat\"."
+    },
+    {
+     "question": "The early settlers of the valley grew corn, raised cattle, and trading furs.",
+     "options": [
+      "grew",
+      "raised",
+      "trading",
+      "furs"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Paralelismo de verbos en pasado: \"traded\"."
+    },
+    {
+     "question": "The purpose of the program is to reduce pollution, conserve energy, and the protection of wildlife.",
+     "options": [
+      "purpose",
+      "program",
+      "is",
+      "the protection of"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Paralelismo: \"to reduce, conserve, and protect\"."
+    }
+   ]
+  },
+  {
+   "skill": 25,
+   "titulo": "Usa estructura paralela con conjunciones pareadas",
+   "ancla_html": "#habilidad-25-usa-estructura-paralela-con-conjunciones-pareadas",
+   "explicacion": "Both...and, either...or, neither...nor, not only...but also requieren paralelismo.",
+   "preguntas": [
+    {
+     "question": "The honeybee is valuable not only for its honey and also for its role in pollinating crops.",
+     "options": [
+      "not only",
+      "its",
+      "and also",
+      "pollinating"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "La pareja de \"not only\" es \"but also\"."
+    },
+    {
+     "question": "The new vaccine is both safe as well as effective in children under five.",
+     "options": [
+      "vaccine",
+      "both",
+      "as well as",
+      "effective"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "La pareja de \"both\" es \"and\"."
+    }
+   ]
+  },
+  {
+   "skill": 26,
+   "titulo": "Usa estructura paralela con comparaciones",
+   "ancla_html": "#parte-8-problemas-de-estructura-paralela",
+   "explicacion": "Las dos cosas que se comparan deben tener la misma forma gramatical.",
+   "preguntas": [
+    {
+     "question": "The cost of heating a house with electricity is generally higher than heating it with natural gas.",
+     "options": [
+      "house",
+      "electricity",
+      "generally",
+      "heating it"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Se comparan costos: \"that of heating it\"."
+    },
+    {
+     "question": "Studies have shown that learning a language in childhood is easier than to learn one as an adult.",
+     "options": [
+      "learning",
+      "easier",
+      "than",
+      "to learn"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Paralelismo: \"learning... than learning\"."
+    }
+   ]
+  },
+  {
+   "skill": 27,
+   "titulo": "Formar correctamente comparativos y superlativos",
+   "ancla_html": "#habilidad-27-formar-correctamente-comparativos-y-superlativos",
+   "explicacion": "Comparativo: -er/more + than. Superlativo: the -est/the most + in/of.",
+   "preguntas": [
+    {
+     "question": "Mercury, the most small planet in the solar system, travels around the Sun in only eighty-eight days.",
+     "options": [
+      "most small",
+      "travels",
+      "in",
+      "eighty-eight"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Small\" es corto: \"smallest\"."
+    },
+    {
+     "question": "Diamond is more harder than any other mineral and can be used to cut glass.",
+     "options": [
+      "Diamond",
+      "is",
+      "more harder",
+      "glass"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Doble comparativo: \"harder\"."
+    },
+    {
+     "question": "The Amazon carries most water than any other river in the world, although it is not the longest.",
+     "options": [
+      "most",
+      "any other",
+      "although",
+      "longest"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Con \"than\" va comparativo: \"more\"."
+    }
+   ]
+  },
+  {
+   "skill": 28,
+   "titulo": "Usar correctamente comparativos y superlativos",
+   "ancla_html": "#habilidad-28-usar-correctamente-comparativos-y-superlativos",
+   "explicacion": "Comparativo para dos cosas. Superlativo para tres o más.",
+   "preguntas": [
+    {
+     "question": "Of the two chambers of the United States Congress, the Senate is the smallest and, in some respects, the more powerful.",
+     "options": [
+      "smallest",
+      "some",
+      "respects",
+      "powerful"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Entre dos se usa el comparativo: \"the smaller\"."
+    }
+   ]
+  },
+  {
+   "skill": 29,
+   "titulo": "Usar correctamente la estructura irregular -er, -er",
+   "ancla_html": "#habilidad-29-usar-correctamente-la-estructura-irregular-er-er",
+   "explicacion": "La estructura 'the -er..., the -er...' expresa relaciones proporcionales.",
+   "preguntas": [
+    {
+     "question": "The high one climbs, the thinner the air becomes and the harder it is to breathe.",
+     "options": [
+      "high",
+      "thinner",
+      "becomes",
+      "is"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"The -er..., the -er\": \"The higher\"."
+    }
+   ]
+  },
+  {
+   "skill": 30,
+   "titulo": "Después de have, usa el participio pasado",
+   "ancla_html": "#habilidad-30-despues-de-have-usa-el-participio-pasado",
+   "explicacion": "Después de have/has/had/having siempre va el participio pasado.",
+   "preguntas": [
+    {
+     "question": "The original manuscript of the poem has been keep in a fireproof vault since 1950.",
+     "options": [
+      "manuscript",
+      "has",
+      "keep",
+      "fireproof"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Pasiva en presente perfecto: \"has been kept\"."
+    },
+    {
+     "question": "The Navajo have weaved blankets and rugs of remarkable beauty for hundreds of years.",
+     "options": [
+      "Navajo",
+      "weaved",
+      "for",
+      "hundreds"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Tras \"have\" va participio: \"woven\"."
+    }
+   ]
+  },
+  {
+   "skill": 31,
+   "titulo": "Después de be, usa el participio presente o el participio pasado",
+   "ancla_html": "#habilidad-31-despues-de-be-usa-el-participio-presente-o-el-participio-pasado",
+   "explicacion": "Después de be (am, is, are, was, were) va participio presente (-ing) o pasado.",
+   "preguntas": [
+    {
+     "question": "Coral reefs are form over thousands of years from the skeletons of tiny marine animals.",
+     "options": [
+      "Coral",
+      "are",
+      "form",
+      "thousands"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Tras \"are\" va participio pasado: \"formed\"."
+    },
+    {
+     "question": "Because it is locate near the equator, the island has a warm climate throughout the year.",
+     "options": [
+      "locate",
+      "has",
+      "throughout",
+      "year"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Tras \"is\" va el participio: \"located\"."
+    }
+   ]
+  },
+  {
+   "skill": 32,
+   "titulo": "Después de will, would u otros modales, usa la forma base del verbo",
+   "ancla_html": "#habilidad-32-despues-de-will-would-u-otros-modales-usa-la-forma-base-del-verbo",
+   "explicacion": "Después de modales (will, would, can, could, may, might, must, shall, should) va la forma base.",
+   "preguntas": [
+    {
+     "question": "A camel can to survive for many days without water because its body loses very little moisture.",
+     "options": [
+      "can",
+      "to survive",
+      "many",
+      "very little"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Tras \"can\" va la forma base sin \"to\": \"survive\"."
+    },
+    {
+     "question": "Without a thick layer of fat, whales could not surviving in the icy waters of the Arctic.",
+     "options": [
+      "thick",
+      "surviving",
+      "waters",
+      "Arctic"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Tras un modal va la forma base: \"survive\"."
+    }
+   ]
+  },
+  {
+   "skill": 33,
+   "titulo": "Saber cuándo usar el pasado con el presente",
+   "ancla_html": "#habilidad-33-saber-cuando-usar-el-pasado-con-el-presente",
+   "explicacion": "No mezcles pasado y presente sin razón.",
+   "preguntas": [
+    {
+     "question": "In 1848 gold was discovered in California, and within a year thousands of people rush there in search of wealth.",
+     "options": [
+      "gold",
+      "thousands",
+      "people",
+      "rush"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El relato está en pasado: \"rushed\"."
+    }
+   ]
+  },
+  {
+   "skill": 34,
+   "titulo": "Usar have y had correctamente",
+   "ancla_html": "#habilidad-34-usar-have-y-had-correctamente",
+   "explicacion": "Presente perfecto (have + pp). Pasado perfecto (had + pp).",
+   "preguntas": [
+    {
+     "question": "By the time the Vikings reached Greenland, people have already been living there for centuries.",
+     "options": [
+      "time",
+      "Vikings",
+      "people",
+      "have"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Acción anterior a otra pasada: \"had\"."
+    },
+    {
+     "question": "Before the bridge was completed, travelers have been crossing the river by ferry for decades.",
+     "options": [
+      "bridge",
+      "was",
+      "travelers",
+      "have"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Acción anterior a otra pasada: \"had\"."
+    }
+   ]
+  },
+  {
+   "skill": 35,
+   "titulo": "Usar el tiempo correcto con expresiones de tiempo",
+   "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo",
+   "explicacion": "Expresiones como by 1920, two years ago, since 1980 indican qué tiempo usar.",
+   "preguntas": [
+    {
+     "question": "Since the beginning of the twentieth century, the average height of adults in Japan increases by several inches.",
+     "options": [
+      "century",
+      "adults",
+      "increases",
+      "by"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Since\" pide presente perfecto: \"has increased\"."
+    },
+    {
+     "question": "Archaeologists have uncovered a large Roman villa near the coast of England in 1960.",
+     "options": [
+      "have uncovered",
+      "large",
+      "near",
+      "in"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"In 1960\" es un momento terminado: \"uncovered\"."
+    }
+   ]
+  },
+  {
+   "skill": 36,
+   "titulo": "Usar el tiempo correcto con will y would",
+   "ancla_html": "#habilidad-36-usar-el-tiempo-correcto-con-will-y-would",
+   "explicacion": "Presente + will. Pasado + would. No mezclar.",
+   "preguntas": [
+    {
+     "question": "In 1865 Jules Verne wrote a novel in which he imagined that people will one day travel to the Moon.",
+     "options": [
+      "imagined",
+      "will",
+      "one day",
+      "to"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Con verbos en pasado va \"would\"."
+    }
+   ]
+  },
+  {
+   "skill": 37,
+   "titulo": "Usar la forma correcta del pasivo",
+   "ancla_html": "#habilidad-37-usar-la-forma-correcta-del-pasivo",
+   "explicacion": "El pasivo se forma con be + participio pasado.",
+   "preguntas": [
+    {
+     "question": "Maple syrup is making from the sap of several species of maple trees that grow in cold climates.",
+     "options": [
+      "making",
+      "several",
+      "trees",
+      "in"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Pasiva: be + participio, \"is made\"."
+    },
+    {
+     "question": "Paper was first manufacture in China nearly two thousand years ago.",
+     "options": [
+      "Paper",
+      "was",
+      "first",
+      "manufacture"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Pasiva: \"was first manufactured\"."
+    }
+   ]
+  },
+  {
+   "skill": 38,
+   "titulo": "Reconocer significados activos y pasivos",
+   "ancla_html": "#habilidad-38-reconocer-significados-activos-y-pasivos",
+   "explicacion": "Si el sujeto hace la acción → activo. Si la recibe → pasivo.",
+   "preguntas": [
+    {
+     "question": "The first successful airplane flight was taken place in 1903 near a small town on the coast of North Carolina.",
+     "options": [
+      "first",
+      "was taken",
+      "near",
+      "on"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Take place\" va en activa y en pasado: \"took place\"."
+    },
+    {
+     "question": "The earliest known maps engraved on clay tablets by the Babylonians more than four thousand years ago.",
+     "options": [
+      "earliest",
+      "known",
+      "maps",
+      "engraved"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Los mapas reciben la acción: \"were engraved\"."
+    },
+    {
+     "question": "The new method of producing steel, which developed in the 1850s, greatly lowered its cost.",
+     "options": [
+      "new",
+      "which",
+      "developed",
+      "lowered"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El método recibe la acción: \"was developed\"."
+    }
+   ]
+  },
+  {
+   "skill": 39,
+   "titulo": "Usar el sustantivo singular o plural correcto",
+   "ancla_html": "#habilidad-39-usar-el-sustantivo-singular-o-plural-correcto",
+   "explicacion": "Palabras como each, every, one van con singular.",
+   "preguntas": [
+    {
+     "question": "One of the oldest university in the United States is Harvard, which was founded in 1636.",
+     "options": [
+      "oldest",
+      "university",
+      "States",
+      "was founded"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"One of the\" + plural: \"universities\"."
+    }
+   ]
+  },
+  {
+   "skill": 40,
+   "titulo": "Distinguir sustantivos contables e incontables",
+   "ancla_html": "#habilidad-40-distinguir-sustantivos-contables-e-incontables",
+   "explicacion": "Much/little para incontables. Many/few para contables.",
+   "preguntas": [
+    {
+     "question": "Much immigrants who arrived in New York in the 1890s spoke little or no English.",
+     "options": [
+      "Much",
+      "arrived",
+      "spoke",
+      "no"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Immigrants\" es contable: \"Many\"."
+    },
+    {
+     "question": "Growing rice requires many more water than growing most other grains.",
+     "options": [
+      "many",
+      "growing",
+      "other",
+      "grains"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Water\" es incontable: \"much more water\"."
+    },
+    {
+     "question": "Because of the drought, farmers harvested fewer wheat than they had the year before.",
+     "options": [
+      "Because of",
+      "harvested",
+      "fewer",
+      "had"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Wheat\" es incontable: \"less\"."
+    }
+   ]
+  },
+  {
+   "skill": 41,
+   "titulo": "Reconocer plurales irregulares de sustantivos",
+   "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos",
+   "explicacion": "Palabras como criteria, phenomena, data son plurales irregulares.",
+   "preguntas": [
+    {
+     "question": "A phenomena known as El Niño influences weather patterns throughout the Pacific.",
+     "options": [
+      "phenomena",
+      "known as",
+      "influences",
+      "throughout"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"A\" pide singular: \"phenomenon\"."
+    },
+    {
+     "question": "The giraffe has seven bones in its neck, the same number that mans and most other mammals have.",
+     "options": [
+      "has",
+      "bones",
+      "that",
+      "mans"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El plural de \"man\" es \"men\"."
+    }
+   ]
+  },
+  {
+   "skill": 42,
+   "titulo": "Distinguir la persona de la cosa",
+   "ancla_html": "#habilidad-42-distinguir-la-persona-de-la-cosa",
+   "explicacion": "Autoridad (persona) vs autorización (cosa).",
+   "preguntas": [
+    {
+     "question": "Frank Lloyd Wright was an architecture who believed that a building should blend with its surroundings.",
+     "options": [
+      "architecture",
+      "believed",
+      "should",
+      "its"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Se necesita la persona: \"architect\"."
+    },
+    {
+     "question": "The chemist of the atmosphere has changed considerably since the Industrial Revolution.",
+     "options": [
+      "The",
+      "chemist",
+      "changed",
+      "since"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Se necesita la ciencia, no la persona: \"chemistry\"."
+    }
+   ]
+  },
+  {
+   "skill": 43,
+   "titulo": "Distinguir pronombres sujeto y objeto",
+   "ancla_html": "#habilidad-43-distinguir-pronombres-sujeto-y-objeto",
+   "explicacion": "I/he/she/we/they como sujeto. Me/him/her/us/them como objeto.",
+   "preguntas": [
+    {
+     "question": "The letters that Vincent van Gogh wrote to his brother reveal much about he.",
+     "options": [
+      "that",
+      "wrote",
+      "reveal",
+      "he"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Tras la preposición va pronombre objeto: \"him\"."
+    }
+   ]
+  },
+  {
+   "skill": 44,
+   "titulo": "Distinguir adjetivos posesivos y pronombres posesivos",
+   "ancla_html": "#habilidad-44-distinguir-adjetivos-posesivos-y-pronombres-posesivos",
+   "explicacion": "Adjetivos posesivos van con sustantivo. Pronombres posesivos van solos.",
+   "preguntas": [
+    {
+     "question": "During the winter, bears live on the fat stored in them bodies and rarely leave their dens.",
+     "options": [
+      "winter",
+      "live",
+      "stored",
+      "them"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Antes de un sustantivo va el posesivo: \"their\"."
+    },
+    {
+     "question": "It was the Wright brothers, and not them competitors in Europe, who made the first controlled, powered flight.",
+     "options": [
+      "It",
+      "them",
+      "competitors",
+      "first"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Antes de un sustantivo va el posesivo: \"their\"."
+    }
+   ]
+  },
+  {
+   "skill": 45,
+   "titulo": "Verificar la referencia del pronombre para concordancia",
+   "ancla_html": "#habilidad-45-verificar-la-referencia-del-pronombre-para-concordancia",
+   "explicacion": "El pronombre debe concordar en número y género con el sustantivo.",
+   "preguntas": [
+    {
+     "question": "The heart is a muscle that pumps blood through the body, and they beats about seventy times a minute.",
+     "options": [
+      "is",
+      "muscle",
+      "through",
+      "they"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Se refiere a \"the heart\" (singular): \"it\"."
+    },
+    {
+     "question": "The settlers built their houses of stone because it would last longer than houses made of wood.",
+     "options": [
+      "settlers",
+      "because",
+      "it",
+      "longer"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Se refiere a \"houses\" (plural): \"they\"."
+    },
+    {
+     "question": "A snake sheds their skin several times a year, usually in a single piece.",
+     "options": [
+      "their",
+      "several",
+      "usually",
+      "a single"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"A snake\" es singular: \"its\"."
+    }
+   ]
+  },
+  {
+   "skill": 46,
+   "titulo": "Usar correctamente adjetivos y adverbios básicos",
+   "ancla_html": "#habilidad-46-usar-correctamente-adjetivos-y-adverbios-basicos",
+   "explicacion": "Adjetivos describen sustantivos. Adverbios describen verbos.",
+   "preguntas": [
+    {
+     "question": "The invention of the elevator made it possible to build cities that grew rapid upward.",
+     "options": [
+      "invention",
+      "to build",
+      "rapid",
+      "upward"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Describe al verbo \"grew\": \"rapidly\"."
+    },
+    {
+     "question": "Glass is an extreme useful material because it is transparent and resists most chemicals.",
+     "options": [
+      "extreme",
+      "because",
+      "transparent",
+      "resists"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Modifica al adjetivo \"useful\": \"extremely\"."
+    },
+    {
+     "question": "Although the tortoise walks very slow, it can travel great distances in search of food.",
+     "options": [
+      "walks",
+      "slow",
+      "travel",
+      "great"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Describe al verbo \"walks\": \"slowly\"."
+    }
+   ]
+  },
+  {
+   "skill": 47,
+   "titulo": "Usar adjetivos después de verbos de enlace",
+   "ancla_html": "#habilidad-47-usar-adjetivos-despues-de-verbos-de-enlace",
+   "explicacion": "Después de be, look, seem, feel, taste, smell, become va un adjetivo.",
+   "preguntas": [
+    {
+     "question": "After several weeks at sea, fresh water often tasted badly, and sailors were forced to ration it.",
+     "options": [
+      "often",
+      "badly",
+      "were",
+      "to ration"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Taste\" es verbo de enlace: \"bad\"."
+    }
+   ]
+  },
+  {
+   "skill": 48,
+   "titulo": "Posicionar correctamente adjetivos y adverbios",
+   "ancla_html": "#habilidad-48-posicionar-correctamente-adjetivos-y-adverbios",
+   "explicacion": "El adjetivo va antes del sustantivo.",
+   "preguntas": [
+    {
+     "question": "The court ruled that the company had violated repeatedly the regulations designed to protect its workers.",
+     "options": [
+      "court",
+      "that",
+      "had",
+      "violated repeatedly"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El adverbio no va entre el verbo y su objeto: \"repeatedly violated\"."
+    }
+   ]
+  },
+  {
+   "skill": 49,
+   "titulo": "Reconocer adjetivos terminados en -ly",
+   "ancla_html": "#habilidad-49-reconocer-adjetivos-terminados-en-ly",
+   "explicacion": "Palabras como friendly, lovely, weekly son adjetivos, no adverbios.",
+   "preguntas": [
+    {
+     "question": "A cost mistake in the design forced the engineers to rebuild the entire north wall.",
+     "options": [
+      "cost",
+      "forced",
+      "to rebuild",
+      "entire"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Falta el adjetivo: \"costly\"."
+    }
+   ]
+  },
+  {
+   "skill": 50,
+   "titulo": "Usar correctamente los adjetivos predicativos",
+   "ancla_html": "#habilidad-50-usar-correctamente-los-adjetivos-predicativos",
+   "explicacion": "Adjetivos como alike, alive, alone, afraid solo van después del verbo.",
+   "preguntas": [
+    {
+     "question": "Few of the passengers on the ship were still live when the rescue boats arrived.",
+     "options": [
+      "Few",
+      "passengers",
+      "live",
+      "arrived"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Tras \"were\" va \"alive\"."
+    }
+   ]
+  },
+  {
+   "skill": 51,
+   "titulo": "Usar correctamente los adjetivos terminados en -ed e -ing",
+   "ancla_html": "#habilidad-51-usar-correctamente-los-adjetivos-terminados-en-ed-e-ing",
+   "explicacion": "-ing significa activo. -ed significa pasivo.",
+   "preguntas": [
+    {
+     "question": "The discovery of the tomb was an excited event for archaeologists around the world.",
+     "options": [
+      "discovery",
+      "excited",
+      "for",
+      "around"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El evento causa la emoción: \"exciting\"."
+    },
+    {
+     "question": "The exhausting explorers finally reached the camp after walking for three days without rest.",
+     "options": [
+      "exhausting",
+      "finally",
+      "after",
+      "for"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Los exploradores sienten el cansancio: \"exhausted\"."
+    }
+   ]
+  },
+  {
+   "skill": 52,
+   "titulo": "Usar correctamente a y an",
+   "ancla_html": "#habilidad-52-usar-correctamente-a-y-an",
+   "explicacion": "'a' antes de sonido consonante, 'an' antes de sonido vocal.",
+   "preguntas": [
+    {
+     "question": "The scientist was awarded a honorary degree by the university in recognition of her research.",
+     "options": [
+      "was",
+      "awarded",
+      "a",
+      "by"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "La \"h\" de \"honorary\" es muda: \"an\"."
+    }
+   ]
+  },
+  {
+   "skill": 53,
+   "titulo": "Usar correctamente the",
+   "ancla_html": "#habilidad-53-usar-correctamente-the",
+   "explicacion": "'The' se usa cuando el sustantivo es único o específico.",
+   "preguntas": [
+    {
+     "question": "An eclipse of the Sun occurs when the Moon passes directly between the Earth and a Sun.",
+     "options": [
+      "occurs",
+      "when",
+      "between",
+      "a"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Solo hay un Sol: \"the Sun\"."
+    },
+    {
+     "question": "Lake Superior, a largest of the five Great Lakes, contains enough water to fill all the others.",
+     "options": [
+      "a",
+      "contains",
+      "enough",
+      "others"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El superlativo lleva \"the\": \"the largest\"."
+    }
+   ]
+  },
+  {
+   "skill": 54,
+   "titulo": "Usar correctamente some y any",
+   "ancla_html": "#parte-17-problemas-con-articulos",
+   "explicacion": "\"Some\" va en oraciones afirmativas; \"any\", en negativas y preguntas.",
+   "preguntas": [
+    {
+     "question": "The desert tortoise can live for months without drinking some water because it obtains moisture from plants.",
+     "options": [
+      "desert",
+      "live",
+      "months",
+      "some"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Con \"without\" (sentido negativo) va \"any\"."
+    }
+   ]
+  },
+  {
+   "skill": 55,
+   "titulo": "Usar correctamente a few y a little",
+   "ancla_html": "#parte-17-problemas-con-articulos",
+   "explicacion": "\"Few\" y \"a few\" van con contables; \"little\" y \"a little\", con incontables.",
+   "preguntas": [
+    {
+     "question": "Only a little of the paintings attributed to the artist are now believed to be genuine.",
+     "options": [
+      "a little",
+      "attributed",
+      "are",
+      "now"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Paintings\" es contable: \"a few\"."
+    }
+   ]
+  },
+  {
+   "skill": 56,
+   "titulo": "Reconocer preposiciones incorrectas",
+   "ancla_html": "#habilidad-56-reconocer-preposiciones-incorrectas",
+   "explicacion": "Algunas expresiones idiomáticas requieren preposiciones específicas.",
+   "preguntas": [
+    {
+     "question": "The economy of the region has traditionally been based of fishing, forestry, and the export of timber.",
+     "options": [
+      "has",
+      "of",
+      "fishing",
+      "forestry"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "La expresión es \"based on\"."
+    },
+    {
+     "question": "The novelist's later works were strongly influenced for his travels in Asia.",
+     "options": [
+      "later",
+      "strongly",
+      "for",
+      "travels"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Pasiva: \"influenced by\"."
+    }
+   ]
+  },
+  {
+   "skill": 57,
+   "titulo": "Reconocer cuándo se han omitido preposiciones",
+   "ancla_html": "#habilidad-57-reconocer-cuando-se-han-omitido-preposiciones",
+   "explicacion": "Algunos verbos requieren preposición obligatoria.",
+   "preguntas": [
+    {
+     "question": "Many tropical plants depend insects and birds to carry their pollen from one flower to another.",
+     "options": [
+      "Many",
+      "plants",
+      "depend",
+      "to carry"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Falta la preposición: \"depend on\"."
+    },
+    {
+     "question": "The results of the second experiment differed those of the first in several important ways.",
+     "options": [
+      "results",
+      "second",
+      "differed",
+      "important"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Falta la preposición: \"differed from\"."
+    }
+   ]
+  },
+  {
+   "skill": 58,
+   "titulo": "Distinguir make y do",
+   "ancla_html": "#habilidad-58-distinguir-make-y-do",
+   "explicacion": "'Make' = crear/construir. 'Do' = completar/realizar.",
+   "preguntas": [
+    {
+     "question": "Before an architect begins a project, engineers usually do a decision about the type of foundation required.",
+     "options": [
+      "begins",
+      "project",
+      "usually",
+      "do"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "La expresión es \"make a decision\"."
+    }
+   ]
+  },
+  {
+   "skill": 59,
+   "titulo": "Distinguir like, alike, unlike y dislike",
+   "ancla_html": "#habilidad-59-distinguir-like-alike-unlike-y-dislike",
+   "explicacion": "'Like' y 'unlike' son preposiciones. 'Alike' es adjetivo.",
+   "preguntas": [
+    {
+     "question": "Alike most other birds, the ostrich has feathers, but it is unable to fly.",
+     "options": [
+      "Alike",
+      "has",
+      "is unable",
+      "fly"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Antes de un sustantivo va \"Like\"."
+    },
+    {
+     "question": "Although the two metals look like, they react very differently when they are heated.",
+     "options": [
+      "look",
+      "like",
+      "react",
+      "differently"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Sin objeto después: \"alike\"."
+    }
+   ]
+  },
+  {
+   "skill": 60,
+   "titulo": "Distinguir other, another y others",
+   "ancla_html": "#habilidad-60-distinguir-other-another-y-others",
+   "explicacion": "'Another' = singular indefinido. 'Other' = adjetivo. 'Others' = pronombre plural.",
+   "preguntas": [
+    {
+     "question": "One of Mars's two moons is called Phobos, and the another, which is much smaller, is called Deimos.",
+     "options": [
+      "is",
+      "called",
+      "another",
+      "smaller"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "De dos, el que falta es \"the other\"."
+    },
+    {
+     "question": "Some species of bamboo flower every year, while other flower only once in a century.",
+     "options": [
+      "other",
+      "flower",
+      "once",
+      "century"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Pronombre plural sin sustantivo: \"others\"."
+    }
+   ]
+  }
+ ]
+}

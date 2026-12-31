@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 56,
+   "question": "The committee is composed by twelve members.",
+   "options": [
+    "committee",
+    "is",
+    "composed",
+    "by"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "La expresión es \"composed of\"."
+  },
+  {
+   "id": 2,
+   "skill": 20,
+   "question": "The paintings on the ceiling of the chapel was restored by experts from Italy.",
+   "options": [
+    "on",
+    "ceiling",
+    "chapel",
+    "was"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El sujeto es \"paintings\" (plural): debe ser \"were\"."
+  },
+  {
+   "id": 3,
+   "skill": 41,
+   "question": "Mouses are often used in laboratory studies because they reproduce quickly.",
+   "options": [
+    "Mouses",
+    "often",
+    "laboratory",
+    "because"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Plural irregular: \"mice\"."
+  },
+  {
+   "id": 4,
+   "skill": 44,
+   "question": "The artists signed theirs names on the back of the canvas.",
+   "options": [
+    "theirs",
+    "names",
+    "back",
+    "canvas"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Ante un sustantivo: \"their\"."
+  },
+  {
+   "id": 5,
+   "skill": 49,
+   "question": "The journal publishes a month review of new research in physics.",
+   "options": [
+    "journal",
+    "publishes",
+    "month",
+    "new"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El adjetivo es \"monthly\"."
+  },
+  {
+   "id": 6,
+   "skill": 46,
+   "question": "The Hopi are known for their beautifully baskets and pottery.",
+   "options": [
+    "their",
+    "beautifully",
+    "baskets",
+    "pottery"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Describe a un sustantivo: adjetivo \"beautiful\"."
+  },
+  {
+   "id": 7,
+   "skill": 27,
+   "question": "Silver is expensiver than copper but conducts electricity slightly better.",
+   "options": [
+    "Silver",
+    "is",
+    "expensiver",
+    "slightly"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Adjetivo largo: \"more expensive\"."
+  },
+  {
+   "id": 8,
+   "skill": 28,
+   "question": "The summer of 1936 was one of the hotter ever recorded in North America.",
+   "options": [
+    "summer",
+    "was",
+    "hotter",
+    "North"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"One of the...\" pide superlativo: \"hottest\"."
+  },
+  {
+   "id": 9,
+   "skill": 51,
+   "question": "The police recovered the stealing paintings from an empty warehouse.",
+   "options": [
+    "police",
+    "stealing",
+    "from",
+    "warehouse"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Los cuadros reciben la acción: \"stolen\"."
+  },
+  {
+   "id": 10,
+   "skill": 26,
+   "question": "To repair an old bridge may cost as much as building a new one.",
+   "options": [
+    "bridge",
+    "cost",
+    "much",
+    "building"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Paralelismo: \"to repair... to build\"."
+  },
+  {
+   "id": 11,
+   "skill": 25,
+   "question": "The medicine can be taken either with water and with milk.",
+   "options": [
+    "can",
+    "taken",
+    "water",
+    "and"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Either... or\": debe ser \"or\"."
+  },
+  {
+   "id": 12,
+   "skill": 31,
+   "question": "The first public library in the town was build with money given by a local merchant.",
+   "options": [
+    "first",
+    "public",
+    "library",
+    "build"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Pasiva: \"was built\"."
+  },
+  {
+   "id": 13,
+   "skill": 47,
+   "question": "Milk becomes sourly if it is left in a warm place.",
+   "options": [
+    "sourly",
+    "if",
+    "left",
+    "warm"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Become\" es verbo de enlace: \"sour\"."
+  },
+  {
+   "id": 14,
+   "skill": 40,
+   "question": "There is many evidence that the island was once connected to the mainland.",
+   "options": [
+    "There",
+    "many",
+    "that",
+    "once"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Evidence\" es incontable: \"much\"."
+  },
+  {
+   "id": 15,
+   "skill": 38,
+   "question": "Penicillin discovered by Alexander Fleming in 1928, and it soon changed modern medicine.",
+   "options": [
+    "Penicillin",
+    "discovered",
+    "changed",
+    "modern"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La penicilina recibe la acción: \"was discovered\"."
+  },
+  {
+   "id": 16,
+   "skill": 21,
+   "question": "Some of the equipment used by the divers have been damaged by salt water.",
+   "options": [
+    "Some",
+    "equipment",
+    "used",
+    "have been"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Equipment\" es incontable: debe ser \"has been\"."
+  },
+  {
+   "id": 17,
+   "skill": 29,
+   "question": "More high the altitude, the thinner the air becomes.",
+   "options": [
+    "More high",
+    "thinner",
+    "air",
+    "becomes"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"The higher the altitude, the thinner...\"."
+  },
+  {
+   "id": 18,
+   "skill": 44,
+   "question": "This method of dating rocks is older than our, but it is still reliable.",
+   "options": [
+    "method",
+    "older",
+    "our",
+    "still"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Sin sustantivo va el pronombre posesivo: \"ours\"."
+  },
+  {
+   "id": 19,
+   "skill": 55,
+   "question": "There is few hope that the missing manuscript will ever be found.",
+   "options": [
+    "few",
+    "hope",
+    "missing",
+    "found"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Hope\" es incontable aquí: \"little\"."
+  },
+  {
+   "id": 20,
+   "skill": 49,
+   "question": "The voyage was cost and dangerous, but the profits were enormous.",
+   "options": [
+    "voyage",
+    "was",
+    "cost",
+    "enormous"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El adjetivo es \"costly\"."
+  },
+  {
+   "id": 21,
+   "skill": 20,
+   "question": "The cause of most forest fires in the western states are human carelessness.",
+   "options": [
+    "most",
+    "forest",
+    "fires",
+    "are"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El sujeto es \"cause\": debe ser \"is\"."
+  },
+  {
+   "id": 22,
+   "skill": 34,
+   "question": "After the river has flooded the valley, the villagers moved to higher ground.",
+   "options": [
+    "After",
+    "has",
+    "valley",
+    "higher"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Anterior a \"moved\": \"had flooded\"."
+  },
+  {
+   "id": 23,
+   "skill": 54,
+   "question": "Any of the settlers stayed, but others returned to the coast.",
+   "options": [
+    "Any",
+    "settlers",
+    "but",
+    "returned"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "En afirmaciones: \"Some\"."
+  },
+  {
+   "id": 24,
+   "skill": 58,
+   "question": "The volunteers made most of the work without pay.",
+   "options": [
+    "made",
+    "most",
+    "work",
+    "without"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "La expresión es \"do work\": \"did\"."
+  },
+  {
+   "id": 25,
+   "skill": 52,
+   "question": "The journey by train takes about a hour and a half.",
+   "options": [
+    "a",
+    "hour",
+    "and",
+    "half"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "La \"h\" de \"hour\" es muda: \"an\"."
+  }
+ ]
+}

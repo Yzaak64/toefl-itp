@@ -1,0 +1,293 @@
+{
+  "_instrucciones": {
+    "seccion": "structure",
+    "nombre": "Estructura (Structure) — Práctica por Skill",
+    "tipo": "multiple_choice",
+    "descripcion": "Cada skill contiene UNA pregunta de estructura en formato TOEFL ITP. La pregunta presenta una oración incompleta con 4 opciones (A, B, C, D). Solo una opción es correcta.",
+    "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+    "reglas_de_generacion": [
+      "Cada pregunta debe tener EXACTAMENTE 4 opciones de respuesta (A, B, C, D).",
+      "Exactamente UNA opción es correcta.",
+      "Las opciones incorrectas deben ser plausibles pero gramaticalmente incorrectas en el contexto.",
+      "Distribuir la respuesta correcta (A/B/C/D) de forma equilibrada.",
+      "Cada skill tiene su propia pregunta y explicación.",
+      "La explicación debe ser breve (1-2 oraciones)."
+    ],
+    "formato_de_cada_pregunta": {
+      "pregunta": "oración con espacio en blanco (___)",
+      "opciones": ["A. ...", "B. ...", "C. ...", "D. ..."],
+      "respuesta": "'A' | 'B' | 'C' | 'D'",
+      "explicacion_respuesta": "Explicación breve"
+    }
+  },
+  "section": "structure",
+  "nombre": "Estructura (Structure)",
+  "skills": [
+    {
+      "skill": 1,
+      "titulo": "Asegúrate de que la oración tenga sujeto y verbo",
+      "explicacion": "Cada oración en inglés debe tener un sujeto y un verbo. Los errores más comunes son falta de sujeto, falta de verbo, o ambos.",
+      "ancla_html": "#habilidad-1-asegurate-de-que-la-oracion-tenga-sujeto-y-verbo",
+      "preguntas": [
+        {
+          "pregunta": "___ the first woman to win a Nobel Prize in two different scientific fields.",
+          "opciones": ["A. Marie Curie was", "B. Marie Curie", "C. Because Marie Curie", "D. Who Marie Curie"],
+          "respuesta": "A",
+          "explicacion_respuesta": "La oración necesita un sujeto y un verbo. 'Marie Curie was' proporciona ambos elementos esenciales."
+        }
+      ]
+    },
+    {
+      "skill": 2,
+      "titulo": "Cuidado con los objetos de preposiciones",
+      "explicacion": "Un objeto de una preposición NO es el sujeto de la oración, aunque aparezca antes del verbo.",
+      "ancla_html": "#habilidad-2-cuidado-con-los-objetos-de-preposiciones",
+      "preguntas": [
+        {
+          "pregunta": "The effects of the new policy ___ still unknown to the general public.",
+          "opciones": ["A. are", "B. is", "C. has", "D. have"],
+          "respuesta": "A",
+          "explicacion_respuesta": "El sujeto es 'effects' (plural). 'of the new policy' es una frase preposicional y no afecta la concordancia."
+        }
+      ]
+    },
+    {
+      "skill": 3,
+      "titulo": "Cuidado con las aposiciones",
+      "explicacion": "Una aposición es un sustantivo que describe a otro sustantivo. NO es el sujeto ni el verbo principal.",
+      "ancla_html": "#habilidad-3-cuidado-con-las-aposiciones",
+      "preguntas": [
+        {
+          "pregunta": "Dr. Smith, ___, will give a lecture on quantum physics tomorrow.",
+          "opciones": ["A. he is a famous physicist", "B. a famous physicist", "C. who a famous physicist", "D. is a famous physicist"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'a famous physicist' es una aposición que describe a Dr. Smith. No puede contener un verbo conjugado."
+        }
+      ]
+    },
+    {
+      "skill": 4,
+      "titulo": "Cuidado con los participios presentes",
+      "explicacion": "Un participio presente (-ing) es parte del verbo solo si va con 'be'. Si no, funciona como adjetivo.",
+      "ancla_html": "#habilidad-4-cuidado-con-los-participios-presentes",
+      "preguntas": [
+        {
+          "pregunta": "The children ___ in the park right now are my cousins.",
+          "opciones": ["A. are playing", "B. playing", "C. played", "D. play"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'playing' es un adjetivo (participio presente) que describe a 'children'. El verbo principal de la oración es 'are'."
+        }
+      ]
+    },
+    {
+      "skill": 5,
+      "titulo": "Cuidado con los participios pasados",
+      "explicacion": "Un participio pasado es parte del verbo con 'have' o 'be'. Sin ellos, funciona como adjetivo.",
+      "ancla_html": "#habilidad-5-cuidado-con-los-participios-pasados",
+      "preguntas": [
+        {
+          "pregunta": "The documents ___ by the committee yesterday were highly classified.",
+          "opciones": ["A. reviewing", "B. reviewed", "C. were reviewed", "D. have reviewed"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'reviewed' funciona como adjetivo (participio pasado) describiendo 'documents'. El verbo principal es 'were'."
+        }
+      ]
+    },
+    {
+      "skill": 6,
+      "titulo": "Usa correctamente los conectores coordinantes",
+      "explicacion": "And, but, or, so, yet conectan dos cláusulas completas, generalmente precedidas por una coma.",
+      "ancla_html": "#habilidad-6-usa-correctamente-los-conectores-coordinantes",
+      "preguntas": [
+        {
+          "pregunta": "The weather was absolutely terrible, ___ we decided to cancel the outdoor picnic.",
+          "opciones": ["A. but", "B. so", "C. or", "D. yet"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'so' expresa resultado o consecuencia. 'but' y 'yet' expresarían contraste; 'or' expresaría alternativa."
+        }
+      ]
+    },
+    {
+      "skill": 7,
+      "titulo": "Usa correctamente los conectores de tiempo y causa",
+      "explicacion": "Los conectores adverbiales de tiempo y causa siguen dos patrones: S V (conector) S V, o (conector) S V, S V.",
+      "ancla_html": "#habilidad-7-usa-correctamente-los-conectores-de-tiempo-y-causa",
+      "preguntas": [
+        {
+          "pregunta": "___ the heavy rain finally stopped, we went for a long walk in the woods.",
+          "opciones": ["A. After", "B. After that", "C. Because of", "D. Due to"],
+          "respuesta": "A",
+          "explicacion_respuesta": "'After' es un conector de tiempo que une dos cláusulas (S V). 'Because of' y 'Due to' deben ir seguidos de un sustantivo."
+        }
+      ]
+    },
+    {
+      "skill": 8,
+      "titulo": "Usa correctamente otros conectores adverbiales",
+      "explicacion": "Además de tiempo y causa, existen conectores de condición, contraste, manera y lugar.",
+      "ancla_html": "#habilidad-8-usa-correctamente-otros-conectores-adverbiales",
+      "preguntas": [
+        {
+          "pregunta": "___ it was raining heavily, they continued the football match without hesitation.",
+          "opciones": ["A. Despite", "B. In spite of", "C. Although", "D. Because"],
+          "respuesta": "C",
+          "explicacion_respuesta": "'Although' es un conector de contraste seguido de una cláusula completa (S V). 'Despite' e 'In spite of' van con sustantivo."
+        }
+      ]
+    },
+    {
+      "skill": 9,
+      "titulo": "Usa correctamente los conectores de cláusulas sustantivas",
+      "explicacion": "Las cláusulas sustantivas funcionan como sustantivo y usan conectores como what, when, where, why, how, whether, if, that.",
+      "ancla_html": "#habilidad-9-usa-correctamente-los-conectores-de-clausulas-sustantivas",
+      "preguntas": [
+        {
+          "pregunta": "The teacher carefully explained ___ the chemical experiment would work.",
+          "opciones": ["A. how", "B. what", "C. which", "D. who"],
+          "respuesta": "A",
+          "explicacion_respuesta": "'how' introduce la cláusula sustantiva como objeto del verbo 'explained', indicando el modo o manera."
+        }
+      ]
+    },
+    {
+      "skill": 10,
+      "titulo": "Usa correctamente los conectores/sujetos de cláusulas sustantivas",
+      "explicacion": "Algunos conectores también son el sujeto de la cláusula (who, what, which, whoever, whatever, whichever).",
+      "ancla_html": "#habilidad-10-usa-correctamente-los-conectores-sujetos-de-clausulas-sustantivas",
+      "preguntas": [
+        {
+          "pregunta": "___ wins the national competition will receive a full university scholarship.",
+          "opciones": ["A. Whoever", "B. Whomever", "C. Who", "D. Whom"],
+          "respuesta": "A",
+          "explicacion_respuesta": "'Whoever' actúa como sujeto de la cláusula sustantiva y del verbo 'wins'. 'Whomever' sería objeto."
+        }
+      ]
+    },
+    {
+      "skill": 11,
+      "titulo": "Usa correctamente los conectores de cláusulas adjetivas",
+      "explicacion": "Las cláusulas adjetivas describen sustantivos y usan whom, which, that, whose, where.",
+      "ancla_html": "#habilidad-11-usa-correctamente-los-conectores-de-clausulas-adjetivas",
+      "preguntas": [
+        {
+          "pregunta": "The small coastal city ___ I was born is very peaceful.",
+          "opciones": ["A. which", "B. where", "C. that", "D. who"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'where' se usa para lugares en cláusulas adjetivas. 'which' o 'that' requerirían una preposición (in which)."
+        }
+      ]
+    },
+    {
+      "skill": 12,
+      "titulo": "Usa correctamente los conectores/sujetos de cláusulas adjetivas",
+      "explicacion": "Cuando el conector de cláusula adjetiva es también el sujeto (who, which, that), no se añade otro sujeto.",
+      "ancla_html": "#habilidad-12-usa-correctamente-los-conectores-sujetos-de-clausulas-adjetivas",
+      "preguntas": [
+        {
+          "pregunta": "The new software ___ was installed yesterday is already crashing the system.",
+          "opciones": ["A. who", "B. whom", "C. which", "D. whose"],
+          "respuesta": "C",
+          "explicacion_respuesta": "'which' es el sujeto de la cláusula adjetiva y se refiere a 'software' (cosa, no persona)."
+        }
+      ]
+    },
+    {
+      "skill": 13,
+      "titulo": "Usa correctamente las cláusulas adjetivas reducidas",
+      "explicacion": "En las cláusulas adjetivas reducidas se omite el conector y el verbo 'be', dejando solo el participio.",
+      "ancla_html": "#habilidad-13-usa-correctamente-las-clausulas-adjetivas-reducidas",
+      "preguntas": [
+        {
+          "pregunta": "The students ___ in the front row answered the complex question correctly.",
+          "opciones": ["A. who sitting", "B. sitting", "C. sat", "D. are sitting"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'sitting' es la forma reducida correcta de la cláusula adjetiva 'who are sitting'."
+        }
+      ]
+    },
+    {
+      "skill": 14,
+      "titulo": "Usa correctamente las cláusulas adverbiales reducidas",
+      "explicacion": "Para reducir una cláusula adverbial, se omite el sujeto y el verbo be, o se cambia el verbo a -ing.",
+      "ancla_html": "#habilidad-14-usa-correctamente-las-clausulas-adverbiales-reducidas",
+      "preguntas": [
+        {
+          "pregunta": "___ exhausted from the long trip, he went straight to bed.",
+          "opciones": ["A. Because", "B. Being", "C. He was", "D. Because of"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'Being' es la forma reducida correcta de la cláusula adverbial 'Because he was'."
+        }
+      ]
+    },
+    {
+      "skill": 15,
+      "titulo": "Inversión sujeto-verbo con palabras de pregunta",
+      "explicacion": "Cuando la palabra de pregunta introduce una pregunta, hay inversión. Si conecta cláusulas, no hay inversión.",
+      "ancla_html": "#habilidad-15-inversion-sujeto-verbo-con-palabras-de-pregunta",
+      "preguntas": [
+        {
+          "pregunta": "Can you tell me what time ___?",
+          "opciones": ["A. does the train leave", "B. the train leaves", "C. leaves the train", "D. is leaving the train"],
+          "respuesta": "B",
+          "explicacion_respuesta": "Cuando la palabra de pregunta conecta dos cláusulas (pregunta indirecta), NO hay inversión del sujeto y el verbo."
+        }
+      ]
+    },
+    {
+      "skill": 16,
+      "titulo": "Invertir sujeto y verbo con expresiones de lugar",
+      "explicacion": "Cuando la expresión de lugar es necesaria al inicio de la oración, el sujeto y el verbo se invierten.",
+      "ancla_html": "#habilidad-16-invertir-sujeto-y-verbo-con-expresiones-de-lugar",
+      "preguntas": [
+        {
+          "pregunta": "On the wall ___ a beautiful painting of the countryside.",
+          "opciones": ["A. hang", "B. hangs", "C. hanging", "D. hanged"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El sujeto real es 'a beautiful painting' (singular). Después de una expresión de lugar necesaria, hay inversión."
+        }
+      ]
+    },
+    {
+      "skill": 17,
+      "titulo": "Invertir sujeto y verbo con negativos",
+      "explicacion": "Cuando una expresión negativa (never, not, hardly, only, rarely) va al inicio, se invierte el sujeto y el verbo.",
+      "ancla_html": "#habilidad-17-invertir-sujeto-y-verbo-con-negativos",
+      "preguntas": [
+        {
+          "pregunta": "Rarely ___ such a talented musician in my entire life.",
+          "opciones": ["A. I have met", "B. have I met", "C. I met", "D. met I"],
+          "respuesta": "B",
+          "explicacion_respuesta": "Con 'Rarely' al inicio de la oración, se invierte el sujeto y el verbo auxiliar ('have I met')."
+        }
+      ]
+    },
+    {
+      "skill": 18,
+      "titulo": "Invertir sujeto y verbo con condicionales",
+      "explicacion": "Cuando se omite 'if' en condicionales con had, should o were, se invierten sujeto y verbo.",
+      "ancla_html": "#habilidad-18-invertir-sujeto-y-verbo-con-condicionales",
+      "preguntas": [
+        {
+          "pregunta": "___ she asked me, I would have told her the absolute truth.",
+          "opciones": ["A. If", "B. Should", "C. Had", "D. Were"],
+          "respuesta": "C",
+          "explicacion_respuesta": "'Had she asked' es la inversión formal correcta para el condicional tipo 3 cuando se omite 'if'."
+        }
+      ]
+    },
+    {
+      "skill": 19,
+      "titulo": "Invertir sujeto y verbo con comparaciones",
+      "explicacion": "Después de una comparación, la inversión del sujeto y verbo es opcional (más formal).",
+      "ancla_html": "#habilidad-19-invertir-sujeto-y-verbo-con-comparaciones",
+      "preguntas": [
+        {
+          "pregunta": "The new software processes data much faster than ___ the previous version.",
+          "opciones": ["A. does", "B. is", "C. has", "D. was"],
+          "respuesta": "A",
+          "explicacion_respuesta": "'does' es la inversión formal correcta que reemplaza al verbo principal 'processes' en la comparación."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 10,
+   "question": "Scientists are studying ___ causes the sudden changes in the magnetic field.",
+   "options": [
+    "A. it",
+    "B. how",
+    "C. that",
+    "D. what"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"What\" conecta y a la vez es el sujeto de \"causes\". \"That\" no puede ser sujeto aquí."
+  },
+  {
+   "id": 2,
+   "skill": 14,
+   "question": "When ___ to high temperatures, some plastics release harmful gases.",
+   "options": [
+    "A. exposed",
+    "B. are exposed",
+    "C. expose",
+    "D. they exposed"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Cláusula adverbial reducida de \"when they are exposed\"."
+  },
+  {
+   "id": 3,
+   "skill": 9,
+   "question": "Astronomers do not know exactly ___ the rings of Saturn were formed.",
+   "options": [
+    "A. what",
+    "B. how",
+    "C. of",
+    "D. which"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Tras \"know exactly\" va una cláusula sustantiva completa; \"how\" indica la manera."
+  },
+  {
+   "id": 4,
+   "skill": 15,
+   "question": "Historians are not certain when ___.",
+   "options": [
+    "A. did the city found",
+    "B. the city was founded",
+    "C. was the city founded",
+    "D. the city founding"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"When\" conecta dos cláusulas, no inicia una pregunta: no hay inversión."
+  },
+  {
+   "id": 5,
+   "skill": 17,
+   "question": "Not until 1920 ___ the right to vote in national elections.",
+   "options": [
+    "A. American women did gain",
+    "B. American women gained",
+    "C. gained American women",
+    "D. did American women gain"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Not until...\" al inicio invierte sujeto y auxiliar en la cláusula principal."
+  },
+  {
+   "id": 6,
+   "skill": 7,
+   "question": "Copper was used widely in early tools ___ it is easy to shape.",
+   "options": [
+    "A. because of",
+    "B. because",
+    "C. so",
+    "D. due to"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Sigue una cláusula (it is easy), así que se necesita \"because\", no \"because of\"."
+  },
+  {
+   "id": 7,
+   "skill": 1,
+   "question": "The first transcontinental railroad in the United States ___ in 1869.",
+   "options": [
+    "A. which was completed",
+    "B. to complete",
+    "C. was completed",
+    "D. completing"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Hay sujeto (railroad), pero falta un verbo conjugado. \"Completing\" y \"to complete\" no lo son."
+  },
+  {
+   "id": 8,
+   "skill": 3,
+   "question": "___, the platypus lays eggs instead of giving birth to live young.",
+   "options": [
+    "A. Is an unusual mammal",
+    "B. An unusual mammal is",
+    "C. An unusual mammal",
+    "D. It is an unusual mammal"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Antes del sujeto (the platypus) puede ir una aposición, pero no otra oración con verbo."
+  },
+  {
+   "id": 9,
+   "skill": 9,
+   "question": "___ the earth is round was accepted by most educated Greeks.",
+   "options": [
+    "A. Although",
+    "B. That",
+    "C. What",
+    "D. It is"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La cláusula \"That the earth is round\" es el sujeto de \"was accepted\"."
+  },
+  {
+   "id": 10,
+   "skill": 11,
+   "question": "The composer ___ the orchestra honored was born in Finland.",
+   "options": [
+    "A. whom",
+    "B. he",
+    "C. whose",
+    "D. which"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Para personas como objeto se usa \"whom\": la orquesta honró al compositor."
+  },
+  {
+   "id": 11,
+   "skill": 16,
+   "question": "Nowhere in the world ___ as many species of orchid as in Colombia.",
+   "options": [
+    "A. are there",
+    "B. are",
+    "C. they are",
+    "D. there are"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Nowhere\" al inicio exige inversión: \"are there\"."
+  },
+  {
+   "id": 12,
+   "skill": 12,
+   "question": "Animals ___ at night usually have excellent hearing.",
+   "options": [
+    "A. hunt",
+    "B. that hunt",
+    "C. they hunt",
+    "D. that they hunt"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"That\" es conector y sujeto de \"hunt\". Con \"hunt\" solo habría dos verbos sin unir."
+  },
+  {
+   "id": 13,
+   "skill": 14,
+   "question": "Before ___ into the wild, the young eagles are taught to hunt.",
+   "options": [
+    "A. they released",
+    "B. being released",
+    "C. are released",
+    "D. released"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Tras \"before\" la forma reducida pasiva es \"being released\"."
+  },
+  {
+   "id": 14,
+   "skill": 10,
+   "question": "___ wins the election will take office in January.",
+   "options": [
+    "A. Whoever",
+    "B. Who is",
+    "C. Anyone",
+    "D. Whom"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Whoever\" es sujeto de \"wins\", y toda la cláusula es sujeto de \"will take\"."
+  },
+  {
+   "id": 15,
+   "skill": 13,
+   "question": "___ in a remote valley, the village was not reached by road until 1950.",
+   "options": [
+    "A. Locates",
+    "B. Located",
+    "C. Is located",
+    "D. It is located"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Cláusula adjetiva reducida al inicio: \"(Which was) located...\"."
+  }
+ ]
+}

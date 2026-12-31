@@ -1,0 +1,223 @@
+{
+  "_instrucciones": {
+    "seccion": "reading",
+    "nombre": "Comprensión Lectora (Reading) — Práctica por Skill",
+    "descripcion": "Cada skill contiene UNA pregunta en formato examen: un pasaje corto (texto) + una pregunta con 4 opciones. El pasaje se muestra a la izquierda y la pregunta a la derecha, igual que en el examen de Reading del TOEFL ITP.",
+    "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+    "reglas_de_generacion": [
+      "Cada pasaje (campo 'texto') debe tener entre 2 y 5 oraciones, con registro académico.",
+      "El pasaje debe ser lo suficientemente largo para sustentar la pregunta pero corto para lectura rápida.",
+      "Cada skill tiene su propio pasaje único, diseñado para ejercitar la habilidad específica.",
+      "Las opciones van precedidas de 'A. ', 'B. ', 'C. ', 'D. '.",
+      "Distribuir la respuesta correcta (A/B/C/D) equilibradamente.",
+      "La explicación debe ser breve (1-2 oraciones) y referirse al pasaje.",
+      "Todas las preguntas deben tener EXACTAMENTE 4 opciones de respuesta (A, B, C, D)."
+    ],
+    "formato_de_cada_pregunta": {
+      "texto": "pasaje corto (2-5 oraciones)",
+      "pregunta": "pregunta en inglés (como en el TOEFL real)",
+      "opciones": ["A. ...", "B. ...", "C. ...", "D. ..."],
+      "respuesta": "'A' | 'B' | 'C' | 'D'",
+      "explicacion_respuesta": "Explicación breve"
+    }
+  },
+  "section": "reading",
+  "nombre": "Comprensión Lectora (Reading)",
+  "skills": [
+    {
+      "skill": 1,
+      "titulo": "Responder correctamente las preguntas de idea principal",
+      "explicacion": "La idea principal suele estar en la primera oración de cada párrafo (oración temática).",
+      "ancla_html": "#habilidad-1-responder-correctamente-las-preguntas-de-idea-principal",
+      "preguntas": [
+        {
+          "texto": "Bees are essential pollinators for many crops and wild plants. Without them, fruits and vegetables would struggle to reproduce. Unfortunately, bee populations have declined sharply in recent decades due to pesticides, habitat loss, and disease.",
+          "pregunta": "What is the main topic of the passage?",
+          "opciones": ["A. Honey production", "B. The importance of bees and their decline", "C. Pesticides in agriculture", "D. Plant reproduction"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El pasaje cubre tanto la importancia de las abejas como su declive."
+        }
+      ]
+    },
+    {
+      "skill": 2,
+      "titulo": "Reconocer la organización de ideas",
+      "explicacion": "Determinar cómo se relacionan las ideas entre párrafos.",
+      "ancla_html": "#habilidad-2-reconocer-la-organizacion-de-ideas",
+      "preguntas": [
+        {
+          "texto": "Global temperatures have risen dramatically in recent decades. As a result, rainfall patterns have shifted and droughts have become more frequent. To adapt, farmers in many regions are now experimenting with drought-resistant crops and new irrigation techniques.",
+          "pregunta": "How is the information in the passage organized?",
+          "opciones": ["A. Comparison and contrast", "B. Cause-effect and solution", "C. Chronological order", "D. Order of importance"],
+          "respuesta": "B",
+          "explicacion_respuesta": "Presenta la causa (calentamiento), el efecto (sequías) y la solución (cultivos resistentes)."
+        }
+      ]
+    },
+    {
+      "skill": 3,
+      "titulo": "Responder correctamente las preguntas de detalle declarado",
+      "explicacion": "Las respuestas suelen ser paráfrasis de lo que está en el pasaje, en orden.",
+      "ancla_html": "#habilidad-3-responder-correctamente-las-preguntas-de-detalle-declarado",
+      "preguntas": [
+        {
+          "texto": "Thomas Edison invented the incandescent light bulb in 1879. His invention revolutionized indoor lighting and made electric power practical for everyday use.",
+          "pregunta": "According to the passage, when did Edison invent the light bulb?",
+          "opciones": ["A. 1869", "B. 1879", "C. 1897", "D. 1907"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El pasaje declara explícitamente que fue en 1879."
+        }
+      ]
+    },
+    {
+      "skill": 4,
+      "titulo": "Encontrar detalles no declarados",
+      "explicacion": "Tres respuestas son verdaderas en el pasaje, una no. Hay que encontrar la que NO aparece.",
+      "ancla_html": "#habilidad-4-encontrar-detalles-no-declarados",
+      "preguntas": [
+        {
+          "texto": "Dolphins are intelligent marine mammals. They use echolocation to navigate and hunt, and they live in complex social groups called pods.",
+          "pregunta": "Which of the following is NOT mentioned about dolphins?",
+          "opciones": ["A. They are mammals", "B. They use echolocation", "C. They live in pods", "D. They are reptiles"],
+          "respuesta": "D",
+          "explicacion_respuesta": "El pasaje dice que son mamíferos, no reptiles."
+        }
+      ]
+    },
+    {
+      "skill": 5,
+      "titulo": "Encontrar referencias de pronombres",
+      "explicacion": "Los pronombres generalmente se refieren a un sustantivo que aparece antes.",
+      "ancla_html": "#habilidad-5-encontrar-referencias-de-pronombres",
+      "preguntas": [
+        {
+          "texto": "The scientist carefully studied the rock because it contained rare minerals found only in volcanic regions.",
+          "pregunta": "The word 'it' in the passage refers to:",
+          "opciones": ["A. The scientist", "B. The rock", "C. Minerals", "D. Volcanic regions"],
+          "respuesta": "B",
+          "explicacion_respuesta": "'It' se refiere al sustantivo más cercano y coherente: 'the rock'."
+        }
+      ]
+    },
+    {
+      "skill": 6,
+      "titulo": "Responder correctamente las preguntas de detalle implícito",
+      "explicacion": "Se infiere a partir de la información dada, no se declara directamente.",
+      "ancla_html": "#habilidad-6-responder-correctamente-las-preguntas-de-detalle-implicito",
+      "preguntas": [
+        {
+          "texto": "Many students arrived late to the exam. Some of them had been stuck in traffic caused by an accident on the main highway.",
+          "pregunta": "What can be inferred from the passage?",
+          "opciones": ["A. The exam was easy", "B. Something prevented students from arriving on time", "C. The exam was canceled", "D. The students did not study"],
+          "respuesta": "B",
+          "explicacion_respuesta": "Si llegaron tarde, algo los retrasó (el accidente). Es una inferencia lógica."
+        }
+      ]
+    },
+    {
+      "skill": 7,
+      "titulo": "Responder correctamente las preguntas de transición",
+      "explicacion": "Se pregunta qué podría venir antes o después del pasaje.",
+      "ancla_html": "#habilidad-7-responder-correctamente-las-preguntas-de-transicion",
+      "preguntas": [
+        {
+          "texto": "As a result of these dramatic changes in climate, agricultural production has declined in many regions worldwide.",
+          "pregunta": "What was most likely discussed BEFORE this sentence?",
+          "opciones": ["A. The causes of climate change", "B. A conclusion about agriculture", "C. A definition of climate", "D. A question about farming"],
+          "respuesta": "A",
+          "explicacion_respuesta": "'As a result of these changes' sugiere que antes se describieron los cambios climáticos."
+        }
+      ]
+    },
+    {
+      "skill": 8,
+      "titulo": "Encontrar definiciones a partir de pistas estructurales",
+      "explicacion": "Guiones (—), comas, y expresiones como 'tales como' suelen introducir definiciones.",
+      "ancla_html": "#habilidad-8-encontrar-definiciones-a-partir-de-pistas-estructurales",
+      "preguntas": [
+        {
+          "texto": "Geology—the study of rocks and the Earth's structure—is a fascinating scientific field. Geologists examine rock formations to understand the planet's history.",
+          "pregunta": "What is geology, according to the passage?",
+          "opciones": ["A. The study of animals", "B. The study of rocks and Earth's structure", "C. The study of weather", "D. The study of space"],
+          "respuesta": "B",
+          "explicacion_respuesta": "La definición está entre guiones (—): 'the study of rocks and the Earth's structure'."
+        }
+      ]
+    },
+    {
+      "skill": 9,
+      "titulo": "Determinar significados a partir de partes de palabras",
+      "explicacion": "Reconocer prefijos, raíces y sufijos ayuda a deducir significados.",
+      "ancla_html": "#habilidad-9-determinar-significados-a-partir-de-partes-de-palabras",
+      "preguntas": [
+        {
+          "texto": "The tiny organisms were invisible to the naked eye. To observe them, the researcher used a powerful microscope.",
+          "pregunta": "The word 'invisible' means:",
+          "opciones": ["A. Very visible", "B. Not visible", "C. Visible again", "D. Previously visible"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El prefijo 'in-' significa 'no'. Por lo tanto, 'invisible' = no visible."
+        }
+      ]
+    },
+    {
+      "skill": 10,
+      "titulo": "Usar el contexto para determinar significados de palabras difíciles",
+      "explicacion": "El contexto da pistas sobre palabras desconocidas.",
+      "ancla_html": "#habilidad-10-usar-el-contexto-para-determinar-significados-de-palabras-dificiles",
+      "preguntas": [
+        {
+          "texto": "The ship navigated through turbulent waters for three days. The crew struggled against strong winds and enormous waves.",
+          "pregunta": "The word 'navigated' is closest in meaning to:",
+          "opciones": ["A. Flew", "B. Traveled by water", "C. Walked", "D. Stopped"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El contexto (ship, waters, waves) indica que 'navigated' significa viajar por agua."
+        }
+      ]
+    },
+    {
+      "skill": 11,
+      "titulo": "Usar el contexto para determinar significados de palabras simples",
+      "explicacion": "Palabras comunes pueden tener significados específicos según el contexto.",
+      "ancla_html": "#habilidad-11-usar-el-contexto-para-determinar-significados-de-palabras-simples",
+      "preguntas": [
+        {
+          "texto": "The hikers rested on the bank of the river, watching the water flow past them.",
+          "pregunta": "The word 'bank' in the passage means:",
+          "opciones": ["A. Financial institution", "B. River edge", "C. Deposit", "D. Building"],
+          "respuesta": "B",
+          "explicacion_respuesta": "En el contexto de 'river', 'bank' significa 'orilla'."
+        }
+      ]
+    },
+    {
+      "skill": 12,
+      "titulo": "Determinar dónde se encuentra información específica",
+      "explicacion": "Se busca la información en las líneas mencionadas en la pregunta.",
+      "ancla_html": "#habilidad-12-determinar-donde-se-encuentra-informacion-especifica",
+      "preguntas": [
+        {
+          "texto": "Bees are critical pollinators for many flowering plants. They transfer pollen from flower to flower, enabling reproduction.\n\nTheir natural habitat includes meadows, forests, and gardens where flowers bloom. However, urbanization and pesticide use have destroyed much of this habitat in recent decades.\n\nScientists now advocate for planting bee-friendly gardens to help reverse the decline.",
+          "pregunta": "Where does the passage discuss the bees' habitat?",
+          "opciones": ["A. In the first paragraph", "B. In the second paragraph", "C. In the third paragraph", "D. Nowhere"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El segundo párrafo describe el hábitat natural de las abejas."
+        }
+      ]
+    },
+    {
+      "skill": 13,
+      "titulo": "Determinar el tono, propósito o curso",
+      "explicacion": "El tono puede ser informativo, humorístico, apasionado. El propósito indica qué busca el autor. El curso indica en qué materia se usaría.",
+      "ancla_html": "#habilidad-13-determinar-el-tono-proposito-o-curso",
+      "preguntas": [
+        {
+          "texto": "Climate change represents one of the greatest challenges facing humanity today. Urgent action is needed to reduce greenhouse gas emissions and protect vulnerable communities around the world.",
+          "pregunta": "The tone of the passage can best be described as:",
+          "opciones": ["A. Humorous", "B. Concerned", "C. Indifferent", "D. Celebratory"],
+          "respuesta": "B",
+          "explicacion_respuesta": "El uso de 'urgent action is needed' y 'greatest challenges' indica un tono de preocupación."
+        }
+      ]
+    }
+  ]
+}

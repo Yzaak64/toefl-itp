@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 23,
+   "question": "Each of the planets have its own path around the Sun.",
+   "options": [
+    "Each",
+    "planets",
+    "have",
+    "its"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Each\" es siempre singular: debe ser \"has\"."
+  },
+  {
+   "id": 2,
+   "skill": 56,
+   "question": "The success of the project depends of the cooperation of local residents.",
+   "options": [
+    "success",
+    "project",
+    "depends",
+    "of"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "La expresión es \"depend on\"."
+  },
+  {
+   "id": 3,
+   "skill": 24,
+   "question": "The new law was intended to reduce crime, improve schools, and the creation of jobs.",
+   "options": [
+    "reduce",
+    "schools",
+    "the creation of",
+    "jobs"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Paralelismo: reduce, improve y \"create\"."
+  },
+  {
+   "id": 4,
+   "skill": 45,
+   "question": "The giraffe uses their long tongue to pull leaves from trees.",
+   "options": [
+    "giraffe",
+    "their",
+    "pull",
+    "from"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"The giraffe\" es singular: \"its\"."
+  },
+  {
+   "id": 5,
+   "skill": 58,
+   "question": "The researchers did a serious mistake in their calculations.",
+   "options": [
+    "researchers",
+    "did",
+    "mistake",
+    "their"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La expresión es \"make a mistake\": \"made\"."
+  },
+  {
+   "id": 6,
+   "skill": 42,
+   "question": "Louis Sullivan was an architecture whose buildings influenced a generation of designers.",
+   "options": [
+    "was",
+    "architecture",
+    "whose",
+    "influenced"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Se necesita la persona: \"architect\"."
+  },
+  {
+   "id": 7,
+   "skill": 20,
+   "question": "The behavior of migrating birds have been studied for centuries.",
+   "options": [
+    "migrating",
+    "birds",
+    "have",
+    "studied"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El sujeto es \"behavior\" (singular): debe ser \"has\". \"Birds\" es objeto de \"of\"."
+  },
+  {
+   "id": 8,
+   "skill": 34,
+   "question": "By the time the rescue party arrived, the storm has already ended.",
+   "options": [
+    "time",
+    "rescue",
+    "party",
+    "has"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Una acción anterior a otra pasada: \"had already ended\"."
+  },
+  {
+   "id": 9,
+   "skill": 44,
+   "question": "The beaver uses it flat tail to warn other beavers of danger.",
+   "options": [
+    "beaver",
+    "uses",
+    "it",
+    "warn"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Ante un sustantivo va el adjetivo posesivo: \"its\"."
+  },
+  {
+   "id": 10,
+   "skill": 25,
+   "question": "The sculptor worked not only in marble and in bronze.",
+   "options": [
+    "sculptor",
+    "worked",
+    "marble",
+    "and"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Not only... but also\": debe ser \"but also\"."
+  },
+  {
+   "id": 11,
+   "skill": 28,
+   "question": "Of the two rivers, the Missouri is the longest, but the Mississippi carries more water.",
+   "options": [
+    "the longest",
+    "carries",
+    "more",
+    "water"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Entre dos se usa el comparativo: \"the longer\"."
+  },
+  {
+   "id": 12,
+   "skill": 54,
+   "question": "The desert plant does not have some leaves but stores water in its thick stem.",
+   "options": [
+    "does not have some",
+    "but",
+    "water",
+    "thick"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "En oraciones negativas: \"does not have any\"."
+  },
+  {
+   "id": 13,
+   "skill": 48,
+   "question": "The committee discussed carefully the plan before voting on it.",
+   "options": [
+    "discussed carefully",
+    "before",
+    "voting",
+    "on"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "El adverbio no va entre el verbo y su objeto: \"carefully discussed the plan\"."
+  },
+  {
+   "id": 14,
+   "skill": 57,
+   "question": "The students listened the speaker with great attention.",
+   "options": [
+    "students",
+    "listened the",
+    "speaker",
+    "attention"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Falta la preposición: \"listened to the\"."
+  },
+  {
+   "id": 15,
+   "skill": 35,
+   "question": "The university has been founded in 1851 by a group of merchants.",
+   "options": [
+    "university",
+    "has been",
+    "by",
+    "merchants"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"In 1851\" es un momento terminado: pasado simple, \"was founded\"."
+  },
+  {
+   "id": 16,
+   "skill": 46,
+   "question": "The temperature of the lake changes slow throughout the year.",
+   "options": [
+    "temperature",
+    "lake",
+    "changes",
+    "slow"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Describe al verbo \"changes\": adverbio \"slowly\"."
+  },
+  {
+   "id": 17,
+   "skill": 38,
+   "question": "The statue carved from a single block of marble in 1504.",
+   "options": [
+    "statue",
+    "carved",
+    "single",
+    "in"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La estatua recibe la acción: \"was carved\"."
+  },
+  {
+   "id": 18,
+   "skill": 31,
+   "question": "The ancient manuscript was wrote on sheets of dried animal skin.",
+   "options": [
+    "ancient",
+    "was",
+    "wrote",
+    "animal"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras \"was\" (pasiva) va participio pasado: \"written\"."
+  },
+  {
+   "id": 19,
+   "skill": 52,
+   "question": "The climber carried a oxygen tank and a small radio.",
+   "options": [
+    "climber",
+    "carried",
+    "a",
+    "and"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Ante sonido vocálico: \"an\"."
+  },
+  {
+   "id": 20,
+   "skill": 55,
+   "question": "Only a little visitors reached the island each year.",
+   "options": [
+    "Only",
+    "a little",
+    "visitors",
+    "each"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Visitors\" es contable: \"a few\"."
+  },
+  {
+   "id": 21,
+   "skill": 59,
+   "question": "The wings of a bat are alike those of a bird in function but not in structure.",
+   "options": [
+    "alike",
+    "function",
+    "not",
+    "structure"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Va seguido de un objeto: \"like\"."
+  },
+  {
+   "id": 22,
+   "skill": 27,
+   "question": "The cheetah is the most fast of all the animals that live on land.",
+   "options": [
+    "cheetah",
+    "is",
+    "most fast",
+    "all"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Fast\" es corto: \"the fastest\"."
+  },
+  {
+   "id": 23,
+   "skill": 51,
+   "question": "The audience listened to the fascinated story of the voyage.",
+   "options": [
+    "audience",
+    "fascinated",
+    "story",
+    "of"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "La historia causa la fascinación: \"fascinating\"."
+  },
+  {
+   "id": 24,
+   "skill": 39,
+   "question": "Many river in the region dry up completely during the summer.",
+   "options": [
+    "Many",
+    "river",
+    "dry up",
+    "summer"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Many\" pide plural: \"rivers\"."
+  },
+  {
+   "id": 25,
+   "skill": 49,
+   "question": "The scientist was praised for her friend and patient manner with students.",
+   "options": [
+    "friend",
+    "and",
+    "manner",
+    "with"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Falta el adjetivo: \"friendly\", que termina en -ly pero es adjetivo."
+  }
+ ]
+}

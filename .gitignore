@@ -1,0 +1,13 @@
+/target
+/toefl-itp
+/toefl-itp.exe
+
+# Material de terceros (Longman, audios de YouTube y sus transcripciones).
+# Se queda en tu computadora: no tienes derechos para publicarlo.
+/instalar_audios.sh
+/GUIA_COMPLETA_DEL_TOEFL_ORGANIZADA.html
+/Data/Listening/*
+!/Data/Listening/itp_1.*
+/Data/Practice/Listening/*
+/Data/Shadowing/*
+!/Data/Shadowing/LEEME.txt

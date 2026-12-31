@@ -1,0 +1,333 @@
+{
+ "_instrucciones": {
+  "seccion": "structure_error",
+  "titulo": "Structure (Error Identification) — TOEFL ITP",
+  "descripcion": "En cada oración hay CUATRO palabras o frases cortas subrayadas (A, B, C, D). Entre ellas hay texto NO subrayado. El estudiante debe identificar cuál fragmento contiene un ERROR.",
+  "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+  "reglas_de_generacion": [
+   "Cada oración debe tener entre 8 y 20 palabras, con estructura académica natural.",
+   "IMPORTANTE: los 4 fragmentos subrayados NO deben cubrir la oración completa. SIEMPRE debe haber palabras SIN subrayar entre ellos.",
+   "Cada fragmento debe tener entre 1 y 3 palabras. NO subrayar frases largas ni la oración entera.",
+   "Los 4 fragmentos aparecen EN ORDEN dentro de la oración, con texto intermedio sin subrayar.",
+   "Exactamente UNA de las cuatro opciones contiene un error.",
+   "Las otras tres opciones deben ser gramaticalmente correctas en su contexto.",
+   "El error debe pertenecer a UNA de estas categorías típicas: concordancia sujeto-verbo, tiempos verbales, pronombres, preposiciones, artículos, comparativos/superlativos, paralelismo, gerundio vs infinitivo, voz pasiva, doble negación, contables/no contables, orden de adjetivos, palabras confundibles.",
+   "Distribuir la letra correcta entre A, B, C y D de forma equilibrada a lo largo del archivo.",
+   "Las opciones deben ser fragmentos EXACTOS tal como aparecen en la oración.",
+   "PROHIBIDO incluir 'A)', 'B)', 'C)', 'D)' dentro del campo 'question'.",
+   "Todas las preguntas deben tener EXACTAMENTE 4 opciones de respuesta (A, B, C, D)."
+  ],
+  "formato_de_cada_pregunta": {
+   "id": "entero, empezando en 1",
+   "question": "oración completa y limpia",
+   "options": [
+    "fragmento A corto",
+    "fragmento B corto",
+    "fragmento C corto",
+    "fragmento D corto"
+   ],
+   "answer": "'A' | 'B' | 'C' | 'D'"
+  },
+  "ejemplo_bueno": {
+   "id": 0,
+   "question": "The books that I read was interesting.",
+   "options": [
+    "books",
+    "read",
+    "was",
+    "interesting"
+   ],
+   "answer": "C",
+   "nota": "Observa: 'The ', ' that I ', y los espacios entre fragmentos NO están subrayados."
+  },
+  "ejemplo_malo": {
+   "id": 0,
+   "question": "The group of students are planning.",
+   "options": [
+    "The group",
+    "of students",
+    "are planning",
+    "trip"
+   ],
+   "answer": "C",
+   "motivo": "Las opciones cubren casi toda la oración — no hay texto sin subrayar visible."
+  }
+ },
+ "questions": [
+  {
+   "id": 1,
+   "question": "The group of students are planning a trip to the science museum.",
+   "options": [
+    "group",
+    "are",
+    "planning",
+    "to"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 2,
+   "question": "Either the manager or the employees is responsible for the mistake.",
+   "options": [
+    "Either",
+    "or",
+    "is",
+    "for"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 3,
+   "question": "Many a student have failed the exam due to lack of preparation.",
+   "options": [
+    "Many a",
+    "have",
+    "failed",
+    "due to"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 4,
+   "question": "The police has arrested the suspect.",
+   "options": [
+    "police",
+    "has",
+    "arrested",
+    "suspect"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 5,
+   "question": "She is one of the girls who sings in the choir.",
+   "options": [
+    "one",
+    "girls",
+    "sings",
+    "in"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 6,
+   "question": "The news are very good today.",
+   "options": [
+    "news",
+    "are",
+    "very",
+    "today"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 7,
+   "question": "He doesn't know nothing about the accident.",
+   "options": [
+    "doesn't",
+    "know",
+    "nothing",
+    "about"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 8,
+   "question": "Neither John nor his friends was at the party.",
+   "options": [
+    "Neither",
+    "nor",
+    "was",
+    "at"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 9,
+   "question": "The majority of the work have been completed.",
+   "options": [
+    "majority",
+    "have",
+    "been",
+    "completed"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 10,
+   "question": "Each of the books are on the shelf.",
+   "options": [
+    "Each",
+    "of",
+    "are",
+    "on"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 11,
+   "question": "The number of cars on the road are increasing.",
+   "options": [
+    "number",
+    "cars",
+    "are",
+    "increasing"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 12,
+   "question": "There is many reasons to study abroad.",
+   "options": [
+    "There",
+    "is",
+    "many",
+    "to"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 13,
+   "question": "The United States have a large economy.",
+   "options": [
+    "United States",
+    "have",
+    "a",
+    "large"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 14,
+   "question": "Either of the two solutions are acceptable.",
+   "options": [
+    "Either",
+    "of",
+    "are",
+    "acceptable"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 15,
+   "question": "The furniture in the room are old.",
+   "options": [
+    "furniture",
+    "in",
+    "are",
+    "old"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 16,
+   "question": "He is one of those people who always complains about everything.",
+   "options": [
+    "one",
+    "those",
+    "complains",
+    "about"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 17,
+   "question": "Neither of the two candidates have the required skills.",
+   "options": [
+    "Neither",
+    "of",
+    "have",
+    "the"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 18,
+   "question": "The teacher, with all her students, are going on a field trip.",
+   "options": [
+    "teacher",
+    "with",
+    "are",
+    "on"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 19,
+   "question": "Two-thirds of the book were read by the students.",
+   "options": [
+    "Two-thirds",
+    "of",
+    "were",
+    "read"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 20,
+   "question": "The number of people who attended the concert were surprising.",
+   "options": [
+    "number",
+    "people",
+    "were",
+    "surprising"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 21,
+   "question": "The committee have decided to postpone the meeting.",
+   "options": [
+    "committee",
+    "have",
+    "to postpone",
+    "meeting"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 22,
+   "question": "Everyone have finished the final examination.",
+   "options": [
+    "Everyone",
+    "have",
+    "finished",
+    "final"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 23,
+   "question": "The police is investigating the case.",
+   "options": [
+    "police",
+    "is",
+    "investigating",
+    "case"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 24,
+   "question": "A series of lectures were held last month.",
+   "options": [
+    "series",
+    "were",
+    "held",
+    "month"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 25,
+   "question": "Neither the teacher nor the students was happy with the result.",
+   "options": [
+    "Neither",
+    "nor",
+    "was",
+    "happy"
+   ],
+   "answer": "C"
+  }
+ ]
+}

@@ -1,0 +1,883 @@
+1
+00:00:01,000 --> 00:00:13,032
+Section One. Listening Comprehension. Part A. In this part you will hear short conversations between two people. After each conversation, you will hear a question about the conversation. Choose the best answer.
+
+2
+00:00:15,032 --> 00:00:16,845
+Did you enjoy the lecture this morning?
+
+3
+00:00:17,195 --> 00:00:20,032
+It was so dull that I could barely keep my eyes open.
+
+4
+00:00:20,882 --> 00:00:22,120
+What does the woman mean?
+
+5
+00:00:34,120 --> 00:00:36,509
+Has Professor Allen returned the papers yet?
+
+6
+00:00:36,859 --> 00:00:38,224
+No, he's still grading them.
+
+7
+00:00:39,074 --> 00:00:41,186
+What does the man say about Professor Allen?
+
+8
+00:00:53,186 --> 00:00:54,509
+Do you know where Diane went?
+
+9
+00:00:54,859 --> 00:00:57,760
+She had to drop off a package at the post office.
+
+10
+00:00:58,610 --> 00:01:00,338
+What does the man say about Diane?
+
+11
+00:01:12,338 --> 00:01:14,536
+I'd like to have this prescription filled, please.
+
+12
+00:01:14,886 --> 00:01:17,467
+Certainly. It will be ready in about fifteen minutes.
+
+13
+00:01:18,317 --> 00:01:20,365
+Who is the woman most likely to be?
+
+14
+00:01:32,365 --> 00:01:35,586
+I want to return these books, and I'm afraid they're two weeks late.
+
+15
+00:01:35,936 --> 00:01:37,579
+That'll be a fine of three dollars.
+
+16
+00:01:38,429 --> 00:01:40,882
+Where does this conversation probably take place?
+
+17
+00:01:52,882 --> 00:01:55,229
+Why isn't Peter playing in the game tonight?
+
+18
+00:01:55,579 --> 00:01:58,032
+He was told by the doctor to rest his ankle.
+
+19
+00:01:58,882 --> 00:02:00,120
+What does the woman mean?
+
+20
+00:02:12,120 --> 00:02:13,848
+The computer lab looks different.
+
+21
+00:02:14,198 --> 00:02:16,822
+Yes, the old machines were replaced over the weekend.
+
+22
+00:02:17,672 --> 00:02:18,952
+What does the man mean?
+
+23
+00:02:30,952 --> 00:02:32,658
+Was it Carol who wrote the article?
+
+24
+00:02:33,008 --> 00:02:36,336
+No, Carol took the photographs. Her sister did the writing.
+
+25
+00:02:37,186 --> 00:02:38,381
+What does the woman say?
+
+26
+00:02:50,381 --> 00:02:51,512
+How was the restaurant?
+
+27
+00:02:51,862 --> 00:02:53,718
+The food wasn't bad at all.
+
+28
+00:02:54,568 --> 00:02:55,848
+What does the man mean?
+
+29
+00:03:07,848 --> 00:03:09,469
+Did many people come to the meeting?
+
+30
+00:03:09,819 --> 00:03:11,803
+Nobody from our department showed up.
+
+31
+00:03:12,653 --> 00:03:13,890
+What does the woman mean?
+
+32
+00:03:25,890 --> 00:03:27,960
+Do you think the committee will approve the plan?
+
+33
+00:03:28,310 --> 00:03:29,440
+It's not unlikely.
+
+34
+00:03:30,290 --> 00:03:31,570
+What does the man mean?
+
+35
+00:03:43,570 --> 00:03:46,514
+I didn't get the job, but I wasn't disappointed.
+
+36
+00:03:46,864 --> 00:03:49,382
+Neither was I when they turned me down last year.
+
+37
+00:03:50,232 --> 00:03:52,088
+What do the speakers have in common?
+
+38
+00:04:04,088 --> 00:04:05,453
+Did you finish the exam?
+
+39
+00:04:05,803 --> 00:04:08,448
+I hardly had time to look at the last two questions.
+
+40
+00:04:09,298 --> 00:04:10,578
+What does the man mean?
+
+41
+00:04:22,578 --> 00:04:24,264
+Does your brother ever write to you?
+
+42
+00:04:24,614 --> 00:04:26,491
+He seldom does. He'd rather call.
+
+43
+00:04:27,341 --> 00:04:29,133
+What does the woman say about her brother?
+
+44
+00:04:41,133 --> 00:04:42,989
+What did you think of the final exam?
+
+45
+00:04:43,339 --> 00:04:44,811
+It couldn't have been easier.
+
+46
+00:04:45,661 --> 00:04:46,941
+What does the man mean?
+
+47
+00:04:58,941 --> 00:05:00,477
+Is Dr. Reed a good teacher?
+
+48
+00:05:00,827 --> 00:05:03,430
+No one explains things more clearly than she does.
+
+49
+00:05:04,280 --> 00:05:05,517
+What does the woman mean?
+
+50
+00:05:17,517 --> 00:05:19,480
+This assignment is taking forever.
+
+51
+00:05:19,830 --> 00:05:21,003
+You can say that again!
+
+52
+00:05:21,853 --> 00:05:23,133
+What does the man mean?
+
+53
+00:05:35,133 --> 00:05:37,288
+I don't think the new schedule is fair.
+
+54
+00:05:37,638 --> 00:05:38,619
+Neither do I.
+
+55
+00:05:39,469 --> 00:05:40,706
+What does the woman mean?
+
+56
+00:05:52,706 --> 00:05:55,672
+I can never find a quiet place to study in the dormitory.
+
+57
+00:05:56,022 --> 00:05:58,240
+Why not try the third floor of the library?
+
+58
+00:05:59,090 --> 00:06:00,541
+What does the man suggest?
+
+59
+00:06:12,541 --> 00:06:14,610
+The bookstore closes at nine, doesn't it?
+
+60
+00:06:14,960 --> 00:06:16,006
+As far as I know.
+
+61
+00:06:16,856 --> 00:06:18,093
+What does the woman mean?
+
+62
+00:06:30,093 --> 00:06:32,056
+I just got back from my swimming lesson.
+
+63
+00:06:32,406 --> 00:06:34,240
+So you do know how to swim!
+
+64
+00:06:35,090 --> 00:06:37,117
+What had the man assumed about the woman?
+
+65
+00:06:49,117 --> 00:06:50,952
+I'll be at the party with Lisa tonight.
+
+66
+00:06:51,302 --> 00:06:52,966
+Then she is back from Chicago!
+
+67
+00:06:53,816 --> 00:06:55,074
+What had the woman thought?
+
+68
+00:07:07,074 --> 00:07:08,845
+Are you coming to the mountains with us?
+
+69
+00:07:09,195 --> 00:07:11,264
+I wish I didn't have to work this weekend.
+
+70
+00:07:12,114 --> 00:07:13,480
+What does the man imply?
+
+71
+00:07:25,480 --> 00:07:26,973
+How was the concert?
+
+72
+00:07:27,323 --> 00:07:29,030
+I wish I had gotten there on time.
+
+73
+00:07:29,880 --> 00:07:31,117
+What does the woman mean?
+
+74
+00:07:43,117 --> 00:07:45,826
+The train was an hour late, and I missed the interview.
+
+75
+00:07:46,176 --> 00:07:48,800
+If you had taken the bus, you would have been there on time.
+
+76
+00:07:49,650 --> 00:07:51,016
+What does the man imply?
+
+77
+00:08:03,016 --> 00:08:04,402
+Did Mark pass chemistry?
+
+78
+00:08:04,752 --> 00:08:06,950
+Had he studied a little harder, he would have.
+
+79
+00:08:07,800 --> 00:08:09,506
+What does the woman say about Mark?
+
+80
+00:08:21,506 --> 00:08:23,405
+Is the picnic still on for Saturday?
+
+81
+00:08:23,755 --> 00:08:26,358
+No, they had to call it off because of the weather.
+
+82
+00:08:27,208 --> 00:08:28,488
+What does the man mean?
+
+83
+00:08:40,488 --> 00:08:41,362
+You look tired.
+
+84
+00:08:41,712 --> 00:08:43,718
+I am. I'm coming down with a cold.
+
+85
+00:08:44,568 --> 00:08:45,805
+What does the woman mean?
+
+86
+00:08:57,805 --> 00:08:59,618
+How did you do on the driving test?
+
+87
+00:08:59,968 --> 00:09:01,099
+It was a piece of cake.
+
+88
+00:09:01,949 --> 00:09:03,229
+What does the man mean?
+
+89
+00:09:15,229 --> 00:09:18,130
+Do you think I should tell Ann that I lost her notes?
+
+90
+00:09:18,480 --> 00:09:20,635
+I'd let sleeping dogs lie if I were you.
+
+91
+00:09:21,485 --> 00:09:22,936
+What does the woman suggest?
+
+92
+00:09:35,936 --> 00:09:42,272
+Part B. In this part you will hear longer conversations. After each conversation, you will hear several questions.
+
+93
+00:09:44,272 --> 00:09:49,200
+Questions 31 through 34. Listen to a conversation between two students.
+
+94
+00:09:50,200 --> 00:09:51,138
+Hi, Tom.
+
+95
+00:09:51,288 --> 00:09:52,291
+You look worried.
+
+96
+00:09:52,441 --> 00:09:53,508
+Is something wrong?
+
+97
+00:09:53,958 --> 00:09:55,643
+It's my history paper.
+
+98
+00:09:55,793 --> 00:09:59,441
+It's due on Friday, and I haven't even chosen a topic.
+
+99
+00:09:59,891 --> 00:10:00,744
+Friday?
+
+100
+00:10:00,894 --> 00:10:02,452
+That's only three days away.
+
+101
+00:10:02,602 --> 00:10:04,500
+What's the paper supposed to be about?
+
+102
+00:10:04,950 --> 00:10:08,982
+Anything connected with the American West in the nineteenth century.
+
+103
+00:10:09,132 --> 00:10:10,327
+That's the trouble.
+
+104
+00:10:10,477 --> 00:10:11,757
+It's too broad.
+
+105
+00:10:12,207 --> 00:10:14,404
+Well, why don't you write about something small?
+
+106
+00:10:14,554 --> 00:10:18,394
+Last year I wrote about the food that people carried on the Oregon Trail.
+
+107
+00:10:18,844 --> 00:10:19,655
+Really?
+
+108
+00:10:19,805 --> 00:10:21,704
+Did you find enough information?
+
+109
+00:10:22,154 --> 00:10:23,114
+More than enough.
+
+110
+00:10:23,264 --> 00:10:27,104
+The library has a special collection of diaries on the fourth floor.
+
+111
+00:10:27,254 --> 00:10:34,592
+The travelers wrote down everything: how much flour they bought, what they cooked, even what they threw away when the wagons were too heavy.
+
+112
+00:10:35,042 --> 00:10:36,941
+Can I check the diaries out?
+
+113
+00:10:37,391 --> 00:10:38,714
+No, they're too fragile.
+
+114
+00:10:38,864 --> 00:10:40,250
+You have to read them there.
+
+115
+00:10:40,400 --> 00:10:43,238
+But the librarian made copies of some pages for me.
+
+116
+00:10:43,688 --> 00:10:45,181
+That sounds perfect.
+
+117
+00:10:45,331 --> 00:10:48,168
+I could compare what two families took with them.
+
+118
+00:10:48,618 --> 00:10:49,536
+Good idea.
+
+119
+00:10:49,686 --> 00:10:51,392
+But you'd better go this afternoon.
+
+120
+00:10:51,542 --> 00:10:55,041
+The collection closes at five, and it isn't open on Thursdays.
+
+121
+00:10:55,491 --> 00:10:57,859
+Then I'll skip lunch and go right now.
+
+122
+00:10:58,009 --> 00:10:59,182
+Thanks, Susan.
+
+123
+00:10:59,332 --> 00:11:00,804
+You've saved my life!
+
+124
+00:11:02,254 --> 00:11:03,833
+What is Tom's main problem?
+
+125
+00:11:15,833 --> 00:11:17,710
+What did Susan write about last year?
+
+126
+00:11:29,710 --> 00:11:31,652
+What does Susan say about the diaries?
+
+127
+00:11:43,652 --> 00:11:45,380
+What will Tom probably do next?
+
+128
+00:11:57,380 --> 00:12:02,137
+Questions 35 through 38. Listen to a conversation about an apartment.
+
+129
+00:12:03,137 --> 00:12:05,334
+Good morning, University Housing Office.
+
+130
+00:12:05,484 --> 00:12:06,423
+May I help you?
+
+131
+00:12:06,873 --> 00:12:12,462
+Yes, I'm calling about the apartment on Maple Street that you advertised on the bulletin board.
+
+132
+00:12:12,612 --> 00:12:13,658
+Is it still available?
+
+133
+00:12:14,108 --> 00:12:14,897
+Let me see.
+
+134
+00:12:15,047 --> 00:12:16,327
+The one with two bedrooms?
+
+135
+00:12:16,477 --> 00:12:17,330
+Yes, it is.
+
+136
+00:12:17,480 --> 00:12:20,062
+The present tenants are leaving at the end of August.
+
+137
+00:12:20,512 --> 00:12:21,152
+Oh, dear.
+
+138
+00:12:21,302 --> 00:12:24,395
+My roommate and I were hoping to move in on the fifteenth.
+
+139
+00:12:24,545 --> 00:12:26,209
+Our summer lease runs out then.
+
+140
+00:12:26,659 --> 00:12:28,280
+I'm afraid that won't be possible.
+
+141
+00:12:28,430 --> 00:12:34,510
+But the university lets students stay in the dormitories for a small fee until the fall semester begins.
+
+142
+00:12:34,660 --> 00:12:36,132
+You could stay there for two weeks.
+
+143
+00:12:36,582 --> 00:12:37,457
+That might work.
+
+144
+00:12:37,607 --> 00:12:38,631
+How much is the rent?
+
+145
+00:12:39,081 --> 00:12:43,838
+Six hundred dollars a month, and that includes heat and water, but not electricity.
+
+146
+00:12:44,288 --> 00:12:46,230
+That's a little less than we're paying now.
+
+147
+00:12:46,380 --> 00:12:47,532
+Is it far from campus?
+
+148
+00:12:47,982 --> 00:12:51,587
+About a fifteen-minute walk, and there's a bus that stops at the corner.
+
+149
+00:12:52,037 --> 00:12:53,189
+Could we see it today?
+
+150
+00:12:53,639 --> 00:12:55,303
+I can show it to you at four o'clock.
+
+151
+00:12:55,453 --> 00:12:58,354
+You'll need to bring your student identification cards.
+
+152
+00:12:58,804 --> 00:12:59,380
+Fine.
+
+153
+00:12:59,530 --> 00:13:04,096
+My roommate has a laboratory class until three thirty, so four is just right.
+
+154
+00:13:05,546 --> 00:13:08,212
+What is the main purpose of the woman's telephone call?
+
+155
+00:13:20,212 --> 00:13:22,474
+Why can the woman not move in on the fifteenth?
+
+156
+00:13:34,474 --> 00:13:36,116
+What is NOT included in the rent?
+
+157
+00:13:48,116 --> 00:13:50,271
+At what time will the woman see the apartment?
+
+158
+00:14:02,271 --> 00:14:07,412
+Part C. In this part you will hear several talks. After each talk, you will hear some questions.
+
+159
+00:14:09,412 --> 00:14:13,722
+Questions 39 through 42. Listen to a talk by a park ranger.
+
+160
+00:14:14,722 --> 00:14:16,599
+Welcome to Redwood National Park.
+
+161
+00:14:16,899 --> 00:14:20,547
+My name is Helen Carter, and I'll be your guide on this morning's walk.
+
+162
+00:14:20,847 --> 00:14:24,516
+Before we start, let me tell you a little about the trees you're going to see.
+
+163
+00:14:24,816 --> 00:14:27,846
+The coast redwood is the tallest living thing in the world.
+
+164
+00:14:28,146 --> 00:14:34,076
+Many of the trees along our trail are more than three hundred feet high, which is taller than the Statue of Liberty.
+
+165
+00:14:34,376 --> 00:14:41,054
+You might expect such a giant to have very deep roots, but in fact the roots go down only about ten or twelve feet.
+
+166
+00:14:41,354 --> 00:14:48,074
+They spread out sideways, however, sometimes for a hundred feet, and they twist together with the roots of neighboring trees.
+
+167
+00:14:48,374 --> 00:14:50,934
+In other words, the redwoods hold each other up.
+
+168
+00:14:51,234 --> 00:14:56,610
+The trees also depend on the fog that rolls in from the ocean in summer, when there is almost no rain.
+
+169
+00:14:56,910 --> 00:14:59,640
+Water collects on the needles and drips to the ground.
+
+170
+00:14:59,940 --> 00:15:01,412
+Now, I have two requests.
+
+171
+00:15:01,712 --> 00:15:06,982
+Please stay on the trail, because walking on the soil presses it down and harms those shallow roots.
+
+172
+00:15:07,282 --> 00:15:10,674
+And please don't feed the squirrels, no matter how friendly they seem.
+
+173
+00:15:10,974 --> 00:15:12,595
+The walk takes about two hours.
+
+174
+00:15:12,895 --> 00:15:14,580
+If you brought a jacket, put it on.
+
+175
+00:15:14,880 --> 00:15:17,483
+It's quite cool under the trees, even in July.
+
+176
+00:15:19,083 --> 00:15:21,024
+What is the main topic of the talk?
+
+177
+00:15:33,024 --> 00:15:35,584
+What does the speaker say about the roots of the redwoods?
+
+178
+00:15:47,584 --> 00:15:49,611
+How do the trees get water in the summer?
+
+179
+00:16:01,611 --> 00:16:03,680
+What will the listeners probably do next?
+
+180
+00:16:15,680 --> 00:16:21,163
+Questions 43 through 46. Listen to part of a lecture in an American history class.
+
+181
+00:16:22,163 --> 00:16:26,494
+Last time we talked about how Americans traveled before the Civil War.
+
+182
+00:16:26,794 --> 00:16:30,804
+Today I want to look at something we take for granted: time itself.
+
+183
+00:16:31,104 --> 00:16:37,867
+Until the 1880s, there was no such thing as standard time in the United States.
+
+184
+00:16:38,167 --> 00:16:40,706
+Every town set its clocks by the sun.
+
+185
+00:16:41,006 --> 00:16:47,278
+When it was noon in Chicago, it was about twelve thirty in Pittsburgh and eleven fifty in Saint Louis.
+
+186
+00:16:47,578 --> 00:16:53,039
+That didn't matter much when people traveled by horse, but it was a nightmare for the railroads.
+
+187
+00:16:53,339 --> 00:16:59,120
+Some large stations had half a dozen clocks on the wall, one for each railroad company.
+
+188
+00:16:59,420 --> 00:17:04,263
+Passengers missed their trains, and, what was worse, trains sometimes collided.
+
+189
+00:17:04,563 --> 00:17:09,171
+The government was slow to act, so the railroads solved the problem themselves.
+
+190
+00:17:09,471 --> 00:17:20,458
+They divided the country into four zones, and on November eighteenth, 1883, at noon, stations across the nation reset their clocks.
+
+191
+00:17:20,758 --> 00:17:26,838
+People called it the day of two noons, because in many eastern cities the clocks struck twelve twice.
+
+192
+00:17:27,138 --> 00:17:28,780
+Not everyone was pleased.
+
+193
+00:17:29,080 --> 00:17:35,054
+Some people said that they preferred to run their lives by God's time rather than by the railroad's.
+
+194
+00:17:35,354 --> 00:17:39,983
+Congress did not make the zones official until 1918.
+
+195
+00:17:40,283 --> 00:17:46,000
+For Monday, please read chapter nine, which deals with the effects of the railroads on farming.
+
+196
+00:17:47,600 --> 00:17:49,627
+What is the main subject of the lecture?
+
+197
+00:18:01,627 --> 00:18:05,360
+How did towns set their clocks before the 1880s?
+
+198
+00:18:17,360 --> 00:18:19,174
+Who created the four time zones?
+
+199
+00:18:31,174 --> 00:18:33,584
+What will the class probably discuss on Monday?
+
+200
+00:18:45,584 --> 00:18:50,512
+Questions 47 through 50. Listen to a talk given in a biology class.
+
+201
+00:18:51,512 --> 00:18:53,518
+I'd like to begin today with a question.
+
+202
+00:18:53,818 --> 00:18:57,914
+How does an octopus, which has no shell and no bones, protect itself?
+
+203
+00:18:58,214 --> 00:19:02,822
+The answer is that it has several methods, and the first is simply not to be seen.
+
+204
+00:19:03,122 --> 00:19:07,132
+The skin of an octopus contains thousands of tiny sacs of color.
+
+205
+00:19:07,432 --> 00:19:14,088
+By stretching or squeezing these sacs, the animal can change from pale gray to dark red in less than a second.
+
+206
+00:19:14,388 --> 00:19:19,764
+It can also change the texture of its skin, so that it looks like a rock or a piece of seaweed.
+
+207
+00:19:20,064 --> 00:19:25,056
+What makes this so remarkable is that most species of octopus appear to be color-blind.
+
+208
+00:19:25,356 --> 00:19:29,260
+We still don't know how they match colors that they apparently can't see.
+
+209
+00:19:29,560 --> 00:19:32,632
+If hiding fails, the octopus has a second method.
+
+210
+00:19:32,932 --> 00:19:34,810
+It shoots out a cloud of dark ink.
+
+211
+00:19:35,110 --> 00:19:39,867
+The ink not only hides the animal but also dulls the attacker's sense of smell.
+
+212
+00:19:40,167 --> 00:19:43,730
+And if that doesn't work, an octopus can give up one of its arms.
+
+213
+00:19:44,030 --> 00:19:50,195
+The arm goes on moving for several minutes, and while the enemy is busy with it, the octopus gets away.
+
+214
+00:19:50,495 --> 00:19:54,442
+It isn't a great loss, because a new arm grows back within a few months.
+
+215
+00:19:54,742 --> 00:19:58,411
+In the laboratory this afternoon, you'll observe a live octopus.
+
+216
+00:19:58,711 --> 00:20:00,162
+Please don't tap on the glass.
+
+217
+00:20:00,462 --> 00:20:04,643
+It frightens the animal, and you may find that you can't see anything but ink.
+
+218
+00:20:06,243 --> 00:20:08,078
+What does the speaker mainly discuss?
+
+219
+00:20:20,078 --> 00:20:22,019
+What does the speaker find remarkable?
+
+220
+00:20:34,019 --> 00:20:36,408
+What happens when an octopus loses an arm?
+
+221
+00:20:48,408 --> 00:20:50,222
+What are the students asked not to do?

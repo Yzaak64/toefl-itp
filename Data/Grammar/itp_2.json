@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 40,
+   "question": "The amount of visitors to the park has risen every year.",
+   "options": [
+    "amount",
+    "park",
+    "risen",
+    "year"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Visitors\" es contable: \"number\"."
+  },
+  {
+   "id": 2,
+   "skill": 33,
+   "question": "When the explorers reached the coast, they build a small fort and waited for spring.",
+   "options": [
+    "reached",
+    "they",
+    "build",
+    "small"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Todo el relato está en pasado: \"built\"."
+  },
+  {
+   "id": 3,
+   "skill": 47,
+   "question": "The surface of the stone feels smoothly after years of exposure to water.",
+   "options": [
+    "surface",
+    "stone",
+    "feels",
+    "smoothly"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Feel\" es verbo de enlace: adjetivo \"smooth\"."
+  },
+  {
+   "id": 4,
+   "skill": 53,
+   "question": "A Moon affects the tides more strongly than the Sun does.",
+   "options": [
+    "A",
+    "tides",
+    "more",
+    "strongly"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Solo hay una Luna: \"The\"."
+  },
+  {
+   "id": 5,
+   "skill": 43,
+   "question": "The prize was divided between the chemist and I by the committee.",
+   "options": [
+    "divided",
+    "between",
+    "I",
+    "committee"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras la preposición \"between\" va pronombre objeto: \"me\"."
+  },
+  {
+   "id": 6,
+   "skill": 36,
+   "question": "The experts predicted that the comet will be visible for several weeks.",
+   "options": [
+    "that",
+    "will",
+    "visible",
+    "several"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Con \"predicted\" (pasado) va \"would\"."
+  },
+  {
+   "id": 7,
+   "skill": 21,
+   "question": "Most of the information in the ancient records were lost when the library burned.",
+   "options": [
+    "Most",
+    "information",
+    "ancient",
+    "were"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Con \"most of\", el verbo concuerda con \"information\", que es incontable: \"was\"."
+  },
+  {
+   "id": 8,
+   "skill": 29,
+   "question": "The deeper a diver goes, the great the pressure becomes.",
+   "options": [
+    "deeper",
+    "diver",
+    "goes",
+    "the great"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"The -er..., the -er\": debe ser \"the greater\"."
+  },
+  {
+   "id": 9,
+   "skill": 30,
+   "question": "The committee has chose a design for the new museum.",
+   "options": [
+    "committee",
+    "has",
+    "chose",
+    "design"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras \"has\" va participio: \"chosen\"."
+  },
+  {
+   "id": 10,
+   "skill": 26,
+   "question": "Growing plants in a greenhouse is often more expensive than to grow them outdoors.",
+   "options": [
+    "greenhouse",
+    "often",
+    "more",
+    "to grow"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Comparación paralela: \"growing... than growing\"."
+  },
+  {
+   "id": 11,
+   "skill": 41,
+   "question": "The discovery of this phenomena surprised physicists around the world.",
+   "options": [
+    "discovery",
+    "phenomena",
+    "surprised",
+    "physicists"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"This\" pide singular: \"phenomenon\"."
+  },
+  {
+   "id": 12,
+   "skill": 50,
+   "question": "The asleep child was carried to her room by her father.",
+   "options": [
+    "asleep",
+    "carried",
+    "her",
+    "by"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Asleep\" no va antes del sustantivo: \"sleeping\"."
+  },
+  {
+   "id": 13,
+   "skill": 60,
+   "question": "Some metals rust quickly, but other do not rust at all.",
+   "options": [
+    "rust",
+    "other",
+    "not",
+    "rust"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Es un pronombre plural: \"others\"."
+  },
+  {
+   "id": 14,
+   "skill": 37,
+   "question": "The first stamps were printing in sheets and cut apart with scissors.",
+   "options": [
+    "first",
+    "stamps",
+    "were",
+    "printing"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Pasiva: be + participio pasado, \"printed\"."
+  },
+  {
+   "id": 15,
+   "skill": 32,
+   "question": "The new telescope will allows astronomers to see very distant galaxies.",
+   "options": [
+    "allows",
+    "to see",
+    "distant",
+    "galaxies"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Tras \"will\" va la forma base: \"allow\"."
+  },
+  {
+   "id": 16,
+   "skill": 22,
+   "question": "Beneath the surface of the desert lies enormous reserves of fresh water.",
+   "options": [
+    "Beneath",
+    "surface",
+    "desert",
+    "lies"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Verbo invertido: el sujeto es \"reserves\" (plural), así que \"lie\"."
+  },
+  {
+   "id": 17,
+   "skill": 37,
+   "question": "The results of the survey will announced at the end of the month.",
+   "options": [
+    "results",
+    "survey",
+    "will",
+    "announced"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Falta \"be\": \"will be announced\"."
+  },
+  {
+   "id": 18,
+   "skill": 30,
+   "question": "By 1900 the company had began to manufacture bicycles as well.",
+   "options": [
+    "company",
+    "had",
+    "began",
+    "manufacture"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras \"had\" va participio: \"begun\"."
+  },
+  {
+   "id": 19,
+   "skill": 55,
+   "question": "With a few luck, the divers will recover the wreck this summer.",
+   "options": [
+    "a few",
+    "divers",
+    "recover",
+    "wreck"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Luck\" es incontable: \"a little\"."
+  },
+  {
+   "id": 20,
+   "skill": 35,
+   "question": "Since 1970 the population of the city doubled, and it continues to grow.",
+   "options": [
+    "population",
+    "city",
+    "doubled",
+    "continues"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Since 1970\" pide presente perfecto: \"has doubled\"."
+  },
+  {
+   "id": 21,
+   "skill": 52,
+   "question": "She was elected president of an university in the Midwest.",
+   "options": [
+    "elected",
+    "president",
+    "an",
+    "in"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"University\" empieza con sonido /y/, consonántico: \"a\"."
+  },
+  {
+   "id": 22,
+   "skill": 47,
+   "question": "The explanation seemed reasonably to most of the scientists present.",
+   "options": [
+    "explanation",
+    "seemed",
+    "reasonably",
+    "scientists"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Seem\" es verbo de enlace: \"reasonable\"."
+  },
+  {
+   "id": 23,
+   "skill": 53,
+   "question": "The compass needle points toward a North Pole because of the Earth's magnetism.",
+   "options": [
+    "compass",
+    "a",
+    "because",
+    "magnetism"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Solo hay un Polo Norte: \"the\"."
+  },
+  {
+   "id": 24,
+   "skill": 25,
+   "question": "Neither the captain or the crew saw the iceberg in time.",
+   "options": [
+    "captain",
+    "or",
+    "crew",
+    "iceberg"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Neither... nor\": debe ser \"nor\"."
+  },
+  {
+   "id": 25,
+   "skill": 51,
+   "question": "The exhausting runners rested in the shade after the race.",
+   "options": [
+    "exhausting",
+    "rested",
+    "after",
+    "race"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Los corredores reciben el cansancio: \"exhausted\"."
+  }
+ ]
+}

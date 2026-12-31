@@ -1,0 +1,615 @@
+{
+ "_instrucciones": {
+  "seccion": "reading_exam",
+  "titulo": "Reading Comprehension — TOEFL ITP (Examen)",
+  "descripcion": "Cada pasaje contiene 10 preguntas de comprensión lectora. Cada pregunta tiene 4 opciones (A, B, C, D) y una sola respuesta correcta.",
+  "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+  "reglas_de_generacion": [
+   "Cada pasaje debe tener entre 3 y 5 párrafos breves, con registro académico.",
+   "Cada pasaje debe tener exactamente 10 preguntas.",
+   "Todas las preguntas deben tener EXACTAMENTE 4 opciones de respuesta (A, B, C, D).",
+   "Las opciones deben ir precedidas por 'A. ', 'B. ', 'C. ', 'D. '.",
+   "Distribuir la respuesta correcta (A/B/C/D) de forma equilibrada.",
+   "Incluir preguntas de idea principal, detalle, vocabulario en contexto, referencia, inferencia y tono/propósito."
+  ],
+  "formato_de_cada_pasaje": {
+   "id": "entero, empezando en 1",
+   "text": "pasaje completo",
+   "questions": [
+    {
+     "id": "entero",
+     "question": "pregunta",
+     "options": [
+      "A. ...",
+      "B. ...",
+      "C. ...",
+      "D. ..."
+     ],
+     "answer": "'A' | 'B' | 'C' | 'D'"
+    }
+   ]
+  }
+ },
+ "passages": [
+  {
+   "id": 1,
+   "text": "The concept of zero, a number representing nothing, is one of the most important inventions in human history. It emerged independently in several ancient cultures, but its first clear use appears in India around the fifth century CE. Indian mathematicians developed a symbol for zero and treated it as a full number, not merely a placeholder. This innovation spread to the Middle East and later to Europe, where it transformed mathematics and science.\n\nBefore zero, calculations were cumbersome. Roman numerals, for instance, had no symbol for nothing, which made arithmetic difficult. The introduction of zero allowed for the development of algebra, calculus, and modern computing. Without zero, the digital age would be impossible.\n\nDespite its importance, zero was met with resistance in some societies. Some scholars viewed it with suspicion because it represented emptiness. However, its practical value soon overcame philosophical objections. Today, zero is fundamental to mathematics, physics, and engineering.",
+   "questions": [
+    {
+     "id": 1,
+     "question": "What is the main topic of the passage?",
+     "options": [
+      "A. The history of Roman numerals",
+      "B. The invention and importance of zero",
+      "C. Indian mathematics",
+      "D. The development of algebra"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 2,
+     "question": "The word 'emerged' in paragraph 1 is closest in meaning to:",
+     "options": [
+      "A. disappeared",
+      "B. appeared",
+      "C. declined",
+      "D. evolved"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 3,
+     "question": "According to the passage, where did zero first appear clearly?",
+     "options": [
+      "A. Rome",
+      "B. India",
+      "C. Greece",
+      "D. China"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 4,
+     "question": "The word 'cumbersome' in paragraph 2 is closest in meaning to:",
+     "options": [
+      "A. simple",
+      "B. difficult",
+      "C. fast",
+      "D. modern"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 5,
+     "question": "What did Roman numerals lack?",
+     "options": [
+      "A. A symbol for zero",
+      "B. Large numbers",
+      "C. Fractions",
+      "D. Addition signs"
+     ],
+     "answer": "A"
+    },
+    {
+     "id": 6,
+     "question": "The word 'it' in paragraph 3 refers to:",
+     "options": [
+      "A. mathematics",
+      "B. zero",
+      "C. India",
+      "D. the digital age"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 7,
+     "question": "Why did some scholars resist zero?",
+     "options": [
+      "A. It was too difficult",
+      "B. It represented emptiness",
+      "C. It came from India",
+      "D. It was useless"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 8,
+     "question": "What fields rely on zero today?",
+     "options": [
+      "A. Only mathematics",
+      "B. Mathematics, physics, and engineering",
+      "C. Only computing",
+      "D. History and literature"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 9,
+     "question": "The word 'fundamental' in paragraph 3 is closest in meaning to:",
+     "options": [
+      "A. optional",
+      "B. basic",
+      "C. complex",
+      "D. minor"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 10,
+     "question": "What can be inferred about the spread of zero?",
+     "options": [
+      "A. It happened instantly",
+      "B. It faced resistance but eventually became universal",
+      "C. It was never accepted in Europe",
+      "D. It remained only in India"
+     ],
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "The Great Barrier Reef, located off the coast of Australia, is the largest coral reef system in the world. It stretches over 2,300 kilometers and consists of nearly 3,000 individual reefs and 900 islands. The reef is home to an extraordinary diversity of marine life, including over 1,500 species of fish, 400 types of coral, and numerous species of sharks, turtles, and dolphins.\n\nThe reef faces serious threats from climate change, pollution, and overfishing. Rising ocean temperatures cause coral bleaching, a process in which corals expel the symbiotic algae that give them their color and nutrients. Bleached corals are weaker and more susceptible to disease. Pollution from agricultural runoff introduces harmful chemicals that damage the fragile ecosystem. Overfishing disrupts the food chain and destroys habitats.\n\nEfforts to protect the reef include the establishment of marine protected areas, restrictions on fishing, and programs to reduce pollution. Scientists are also experimenting with coral restoration techniques, such as growing corals in nurseries and transplanting them to damaged areas. The future of the reef depends on global action to reduce greenhouse gas emissions and local efforts to manage the ecosystem sustainably.",
+   "questions": [
+    {
+     "id": 11,
+     "question": "What is the main topic of the passage?",
+     "options": [
+      "A. Australian tourism",
+      "B. The Great Barrier Reef and its challenges",
+      "C. Coral species",
+      "D. Marine biology"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 12,
+     "question": "The word 'diversity' in paragraph 1 is closest in meaning to:",
+     "options": [
+      "A. similarity",
+      "B. variety",
+      "C. decline",
+      "D. location"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 13,
+     "question": "How many species of fish live in the reef?",
+     "options": [
+      "A. 400",
+      "B. 900",
+      "C. 1,500",
+      "D. 2,300"
+     ],
+     "answer": "C"
+    },
+    {
+     "id": 14,
+     "question": "What is coral bleaching?",
+     "options": [
+      "A. Corals growing too fast",
+      "B. Corals expelling symbiotic algae",
+      "C. Corals changing color to blue",
+      "D. Corals dying instantly"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 15,
+     "question": "The word 'fragile' in paragraph 2 is closest in meaning to:",
+     "options": [
+      "A. strong",
+      "B. delicate",
+      "C. large",
+      "D. deep"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 16,
+     "question": "What disrupts the food chain according to the passage?",
+     "options": [
+      "A. Pollution",
+      "B. Coral bleaching",
+      "C. Overfishing",
+      "D. Tourism"
+     ],
+     "answer": "C"
+    },
+    {
+     "id": 17,
+     "question": "The word 'it' in paragraph 1 refers to:",
+     "options": [
+      "A. Australia",
+      "B. the reef",
+      "C. the coast",
+      "D. the ocean"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 18,
+     "question": "What is one conservation effort mentioned?",
+     "options": [
+      "A. Building hotels",
+      "B. Marine protected areas",
+      "C. Increasing fishing",
+      "D. Expanding agriculture"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 19,
+     "question": "What does the future of the reef depend on?",
+     "options": [
+      "A. Only local action",
+      "B. Global and local efforts",
+      "C. Only coral restoration",
+      "D. Nothing can help"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 20,
+     "question": "The tone of the passage can be described as:",
+     "options": [
+      "A. humorous",
+      "B. concerned",
+      "C. indifferent",
+      "D. celebratory"
+     ],
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "The Industrial Revolution, which began in Britain in the eighteenth century, transformed economies and societies across the globe. Before industrialization, most people lived in rural areas and worked in agriculture. The development of machines, such as the steam engine, allowed for the mass production of goods. Factories sprang up in cities, attracting workers from the countryside.\n\nWhile the Industrial Revolution brought economic growth, it also created serious social problems. Working conditions in factories were harsh, with long hours, low wages, and dangerous machinery. Child labor was widespread. Cities became overcrowded, and disease spread rapidly. These conditions led to the rise of labor movements and eventually to government regulation.\n\nDespite its negative aspects, the Industrial Revolution raised living standards in the long term. New technologies improved transportation, communication, and medicine. Education became more accessible. By the twentieth century, industrialized nations enjoyed unprecedented prosperity. The legacy of the Industrial Revolution is complex, but its impact on modern life is undeniable.",
+   "questions": [
+    {
+     "id": 21,
+     "question": "What is the main purpose of the passage?",
+     "options": [
+      "A. To argue that the Industrial Revolution was harmful",
+      "B. To discuss both benefits and drawbacks",
+      "C. To describe factory machinery",
+      "D. To explain labor movements"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 22,
+     "question": "The word 'sprang up' in paragraph 1 is closest in meaning to:",
+     "options": [
+      "A. disappeared",
+      "B. grew quickly",
+      "C. moved",
+      "D. closed"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 23,
+     "question": "What was one negative effect of industrialization?",
+     "options": [
+      "A. Higher wages",
+      "B. Child labor",
+      "C. Better housing",
+      "D. More leisure time"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 24,
+     "question": "The word 'harsh' in paragraph 2 is closest in meaning to:",
+     "options": [
+      "A. pleasant",
+      "B. difficult",
+      "C. fair",
+      "D. short"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 25,
+     "question": "What did labor movements lead to?",
+     "options": [
+      "A. More factories",
+      "B. Government regulation",
+      "C. Lower wages",
+      "D. Rural migration"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 26,
+     "question": "The word 'its' in the last sentence refers to:",
+     "options": [
+      "A. the revolution",
+      "B. government",
+      "C. education",
+      "D. medicine"
+     ],
+     "answer": "A"
+    },
+    {
+     "id": 27,
+     "question": "What was a long-term benefit of the Industrial Revolution?",
+     "options": [
+      "A. Increased child labor",
+      "B. Higher living standards",
+      "C. Overcrowded cities",
+      "D. Disease spread"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 28,
+     "question": "The word 'unprecedented' in paragraph 3 is closest in meaning to:",
+     "options": [
+      "A. never seen before",
+      "B. expected",
+      "C. decreasing",
+      "D. temporary"
+     ],
+     "answer": "A"
+    },
+    {
+     "id": 29,
+     "question": "What is the author's overall view of the Industrial Revolution?",
+     "options": [
+      "A. Entirely negative",
+      "B. Balanced",
+      "C. Overwhelmingly positive",
+      "D. Indifferent"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 30,
+     "question": "What can be inferred about pre-industrial life?",
+     "options": [
+      "A. Most people lived in cities",
+      "B. Agriculture was the main occupation",
+      "C. Factories were common",
+      "D. Education was widespread"
+     ],
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "The Amazon rainforest, often called the lungs of the Earth, produces about 20% of the world's oxygen and hosts an estimated 10% of all known species. Covering over 5.5 million square kilometers across nine countries, it is the largest tropical rainforest on the planet. The Amazon River, which flows through the forest, is the second longest river in the world and carries more water than any other river.\n\nDeforestation is the greatest threat to the Amazon. Every year, thousands of square kilometers are cleared for cattle ranching, soybean farming, and logging. This destruction releases massive amounts of carbon dioxide, contributing to climate change. It also destroys habitats and threatens the survival of countless species.\n\nConservation efforts include the creation of protected areas, the promotion of sustainable land use, and international agreements to reduce deforestation. Indigenous communities play a crucial role in protecting the forest, as they have managed the land sustainably for centuries. The future of the Amazon depends on balancing economic development with environmental protection.",
+   "questions": [
+    {
+     "id": 31,
+     "question": "What is the main topic of the passage?",
+     "options": [
+      "A. The Amazon River",
+      "B. The Amazon rainforest and its threats",
+      "C. South American countries",
+      "D. Climate change"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 32,
+     "question": "The word 'hosts' in paragraph 1 is closest in meaning to:",
+     "options": [
+      "A. visits",
+      "B. contains",
+      "C. excludes",
+      "D. destroys"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 33,
+     "question": "What percentage of the world's oxygen does the Amazon produce?",
+     "options": [
+      "A. 5%",
+      "B. 10%",
+      "C. 20%",
+      "D. 50%"
+     ],
+     "answer": "C"
+    },
+    {
+     "id": 34,
+     "question": "The word 'cleared' in paragraph 2 is closest in meaning to:",
+     "options": [
+      "A. planted",
+      "B. removed",
+      "C. protected",
+      "D. expanded"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 35,
+     "question": "What is the main cause of deforestation in the Amazon?",
+     "options": [
+      "A. Tourism",
+      "B. Cattle ranching, soybean farming, and logging",
+      "C. Mining only",
+      "D. Forest fires"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 36,
+     "question": "The word 'it' in paragraph 2 refers to:",
+     "options": [
+      "A. deforestation",
+      "B. the Amazon",
+      "C. carbon dioxide",
+      "D. the forest"
+     ],
+     "answer": "A"
+    },
+    {
+     "id": 37,
+     "question": "What role do indigenous communities play?",
+     "options": [
+      "A. They clear land",
+      "B. They protect the forest",
+      "C. They promote logging",
+      "D. They ignore conservation"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 38,
+     "question": "The word 'sustainably' in paragraph 3 is closest in meaning to:",
+     "options": [
+      "A. destructively",
+      "B. profitably",
+      "C. responsibly",
+      "D. quickly"
+     ],
+     "answer": "C"
+    },
+    {
+     "id": 39,
+     "question": "What does the future of the Amazon depend on?",
+     "options": [
+      "A. Only economic growth",
+      "B. Balancing development and protection",
+      "C. Stopping all activity",
+      "D. International tourism"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 40,
+     "question": "What can be inferred about the Amazon's importance?",
+     "options": [
+      "A. It is only important locally",
+      "B. It has global significance",
+      "C. It is not threatened",
+      "D. It can be replaced"
+     ],
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "The human brain contains about 86 billion neurons, each connected to thousands of others, forming an incredibly complex network. This organ controls everything from basic bodily functions to abstract thought. One of its most remarkable features is neuroplasticity, the ability to reorganize itself by forming new neural connections throughout life.\n\nNeuroplasticity allows the brain to adapt to new experiences, learn new skills, and recover from injuries. For example, if one area is damaged, other areas can sometimes take over its functions. This has important implications for education and rehabilitation. Therapies based on neuroplasticity have helped stroke victims regain movement and children with learning disabilities improve their skills.\n\nHowever, neuroplasticity has limits. It declines with age, and not all damage can be fully repaired. Negative experiences, such as chronic stress, can lead to maladaptive changes that affect mental health. Understanding these limits is essential for developing effective treatments. Despite these challenges, the brain remains one of the most adaptable organs in the human body.",
+   "questions": [
+    {
+     "id": 41,
+     "question": "What is the main idea of the passage?",
+     "options": [
+      "A. The brain has many neurons",
+      "B. Neuroplasticity and its implications",
+      "C. Brain injuries cannot heal",
+      "D. Stress affects the brain"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 42,
+     "question": "The word 'remarkable' in paragraph 1 is closest in meaning to:",
+     "options": [
+      "A. ordinary",
+      "B. extraordinary",
+      "C. small",
+      "D. hidden"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 43,
+     "question": "How many neurons are in the human brain?",
+     "options": [
+      "A. 8.6 billion",
+      "B. 86 billion",
+      "C. 860 billion",
+      "D. 86 million"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 44,
+     "question": "What is neuroplasticity?",
+     "options": [
+      "A. Neuron death",
+      "B. The brain's ability to form new connections",
+      "C. A brain scan",
+      "D. A mental disorder"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 45,
+     "question": "The word 'adapt' in paragraph 2 is closest in meaning to:",
+     "options": [
+      "A. refuse",
+      "B. adjust",
+      "C. damage",
+      "D. forget"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 46,
+     "question": "What can neuroplasticity help with?",
+     "options": [
+      "A. Curing all diseases",
+      "B. Recovery from injuries",
+      "C. Preventing aging",
+      "D. Increasing IQ permanently"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 47,
+     "question": "The word 'it' in paragraph 3 refers to:",
+     "options": [
+      "A. neuroplasticity",
+      "B. the brain",
+      "C. age",
+      "D. damage"
+     ],
+     "answer": "A"
+    },
+    {
+     "id": 48,
+     "question": "What happens to neuroplasticity with age?",
+     "options": [
+      "A. It increases",
+      "B. It declines",
+      "C. It stops completely",
+      "D. It stays the same"
+     ],
+     "answer": "B"
+    },
+    {
+     "id": 49,
+     "question": "What negative factor is mentioned?",
+     "options": [
+      "A. Chronic stress",
+      "B. Exercise",
+      "C. Healthy diet",
+      "D. Social interaction"
+     ],
+     "answer": "A"
+    },
+    {
+     "id": 50,
+     "question": "What can be inferred about the brain?",
+     "options": [
+      "A. It is fixed",
+      "B. It is constantly changing",
+      "C. It only changes in childhood",
+      "D. It cannot recover from damage"
+     ],
+     "answer": "B"
+    }
+   ]
+  }
+ ]
+}

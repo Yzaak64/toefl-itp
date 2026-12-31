@@ -1,0 +1,194 @@
+{
+ "_instrucciones": {
+  "seccion": "structure_exam",
+  "titulo": "Structure (Multiple Choice) — TOEFL ITP (Examen)",
+  "descripcion": "Cada pregunta es una oración incompleta. El estudiante debe elegir la opción correcta para completarla. Todas las preguntas tienen 4 opciones (A, B, C, D).",
+  "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+  "reglas_de_generacion": [
+   "Cada oración debe tener entre 8 y 20 palabras, con estructura académica natural.",
+   "Cada pregunta debe tener EXACTAMENTE 4 opciones de respuesta.",
+   "Exactamente UNA opción es correcta.",
+   "Las opciones incorrectas deben ser plausibles pero gramaticalmente incorrectas en el contexto.",
+   "Distribuir la letra correcta entre A, B, C y D de forma equilibrada.",
+   "Los temas gramaticales pueden incluir: concordancia, tiempos verbales, preposiciones, artículos, comparativos, paralelismo, modales, condicionales, inversión, etc."
+  ],
+  "formato_de_cada_pregunta": {
+   "id": "entero, empezando en 1",
+   "question": "oración con espacio en blanco (______)",
+   "options": [
+    "A. ...",
+    "B. ...",
+    "C. ...",
+    "D. ..."
+   ],
+   "answer": "'A' | 'B' | 'C' | 'D'"
+  }
+ },
+ "questions": [
+  {
+   "id": 1,
+   "question": "______ the evidence carefully, the researchers reached a cautious conclusion.",
+   "options": [
+    "A. Examining",
+    "B. Examine",
+    "C. Examined",
+    "D. To examining"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 2,
+   "question": "The committee recommended that the proposal ______ before implementation.",
+   "options": [
+    "A. is revised",
+    "B. be revised",
+    "C. revised",
+    "D. revising"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 3,
+   "question": "The laboratory has operated successfully ______ its new director arrived.",
+   "options": [
+    "A. for",
+    "B. during",
+    "C. since",
+    "D. from"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 4,
+   "question": "Neither the students nor the instructor ______ aware of the scheduling change.",
+   "options": [
+    "A. were",
+    "B. have",
+    "C. are",
+    "D. was"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 5,
+   "question": "The new method is considerably ______ than the previous procedure.",
+   "options": [
+    "A. more efficient",
+    "B. efficient",
+    "C. most efficient",
+    "D. efficiently"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 6,
+   "question": "Only after the data were verified ______ the researchers publish the findings.",
+   "options": [
+    "A. they did",
+    "B. did",
+    "C. they",
+    "D. were"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 7,
+   "question": "The report contains several recommendations ______ could improve public access.",
+   "options": [
+    "A. who",
+    "B. whom",
+    "C. which",
+    "D. where"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 8,
+   "question": "The equipment must be stored ______ a dry, temperature-controlled room.",
+   "options": [
+    "A. on",
+    "B. at",
+    "C. into",
+    "D. in"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 9,
+   "question": "Had the engineers detected the fault earlier, they ______ the failure.",
+   "options": [
+    "A. could have prevented",
+    "B. prevent",
+    "C. will prevent",
+    "D. had prevented"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 10,
+   "question": "The professor explained the theory clearly enough for the students ______ it.",
+   "options": [
+    "A. understand",
+    "B. to understand",
+    "C. understanding",
+    "D. understood"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 11,
+   "question": "A large number of participants ______ completed the survey.",
+   "options": [
+    "A. is",
+    "B. has",
+    "C. have",
+    "D. was"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": 12,
+   "question": "The manager asked whether the documents ______ before the meeting.",
+   "options": [
+    "A. prepare",
+    "B. preparing",
+    "C. are preparing",
+    "D. had been prepared"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": 13,
+   "question": "The study focuses not only on cost but also on ______.",
+   "options": [
+    "A. reliability",
+    "B. reliable",
+    "C. rely",
+    "D. reliably"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 14,
+   "question": "If the temperature ______ below freezing, the pipes may burst.",
+   "options": [
+    "A. fell",
+    "B. falls",
+    "C. will fall",
+    "D. falling"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 15,
+   "question": "The findings are consistent ______ those reported in earlier studies.",
+   "options": [
+    "A. to",
+    "B. for",
+    "C. with",
+    "D. at"
+   ],
+   "answer": "C"
+  }
+ ]
+}

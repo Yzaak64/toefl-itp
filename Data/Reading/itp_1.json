@@ -1,0 +1,684 @@
+{
+ "passages": [
+  {
+   "id": 1,
+   "text": "    Lichens are among the hardiest living things on Earth, yet they are\nnot single organisms at all. Each lichen is a partnership between a\nfungus and an alga or, in some cases, a type of bacterium capable of\nphotosynthesis. The fungus provides the structure of the lichen,\nanchoring it to bark, soil, or bare rock and absorbing moisture from the\nair. The alga, sheltered within the fungal threads, uses sunlight to\nmanufacture food, some of which nourishes its host. Because of this\narrangement, lichens can colonize places where neither partner could\nsurvive alone.\n    Lichens grow with remarkable slowness. Certain species that form\ncrusts on arctic rock expand by less than a millimeter a year, and some\ncolonies are believed to be several thousand years old. Geologists have\nturned this sluggishness to their advantage. By measuring the diameter\nof the largest lichens on a boulder, they can estimate how long the rock\nhas been exposed and thus determine when a glacier retreated from a\nvalley. This technique, known as lichenometry, is most reliable for\nsurfaces less than a thousand years old.\n    Although they tolerate extreme cold, heat, and drought, lichens are\nsurprisingly vulnerable to polluted air. Lacking roots, they take in\nwater and minerals directly from the atmosphere, and they have no means\nof ridding themselves of the poisons they absorb. Sulfur dioxide, a gas\nreleased by the burning of coal, is particularly harmful to them. In the\nnineteenth century, naturalists noticed that lichens were disappearing\nfrom the parks of large European cities while remaining plentiful in the\ncountryside. Today, scientists survey the lichens in a region to obtain\nan inexpensive measure of its air quality, a practice that has proved\nuseful in many industrial areas.",
+   "questions": [
+    {
+     "id": 1,
+     "skill": 1,
+     "question": "What does the passage mainly discuss?",
+     "options": [
+      "A. The causes and dangers of air pollution in European cities",
+      "B. The ways in which fungi and algae compete for their food",
+      "C. The nature of lichens and their usefulness to scientists",
+      "D. The effects of glaciers on arctic plant life"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El primer párrafo explica qué son los líquenes; los otros dos, cómo los usan los científicos. Las demás opciones cubren solo un detalle."
+    },
+    {
+     "id": 2,
+     "skill": 3,
+     "question": "According to the passage, what does the fungus contribute to the partnership?",
+     "options": [
+      "A. It removes minerals from the bodies of insects.",
+      "B. It produces food for both of them by means of sunlight.",
+      "C. It attaches the lichen to a surface and takes in moisture.",
+      "D. It protects the lichen from polluted air and extreme cold."
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Anchoring it to bark...\" = attaches; \"absorbing moisture\" = takes in moisture. Producir alimento es la función del alga."
+    },
+    {
+     "id": 3,
+     "skill": 5,
+     "question": "The word \"its\" in line 7 refers to",
+     "options": [
+      "A. the alga",
+      "B. the fungus",
+      "C. sunlight",
+      "D. food"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El sujeto de la oración es \"the alga\", que alimenta a \"its host\" (su anfitrión, el hongo)."
+    },
+    {
+     "id": 4,
+     "skill": 11,
+     "question": "The word \"turned\" in line 13 could best be replaced by",
+     "options": [
+      "A. returned",
+      "B. rotated",
+      "C. bent",
+      "D. converted"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Turn something to one's advantage\" significa convertirlo en una ventaja. \"Rotated\" es el sentido cotidiano y por eso es la trampa."
+    },
+    {
+     "id": 5,
+     "skill": 10,
+     "question": "The word \"sluggishness\" in line 13 is closest in meaning to",
+     "options": [
+      "A. great age",
+      "B. slowness",
+      "C. small size",
+      "D. toughness"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El contexto lo aclara: el párrafo empieza con \"remarkable slowness\" y \"this sluggishness\" se refiere a eso."
+    },
+    {
+     "id": 6,
+     "skill": 8,
+     "question": "What is \"lichenometry\" (line 16)?",
+     "options": [
+      "A. A way of making lichens grow more rapidly",
+      "B. A method of estimating how long rock has been exposed",
+      "C. An instrument for measuring the size of boulders",
+      "D. The study of organisms that live in the Arctic"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "La estructura \"This technique, known as...\" remite a la definición anterior: medir líquenes para calcular cuánto lleva expuesta la roca."
+    },
+    {
+     "id": 7,
+     "skill": 3,
+     "question": "According to the passage, why are lichens easily harmed by polluted air?",
+     "options": [
+      "A. They need large amounts of clean, cold water in order to grow.",
+      "B. Their crusts are too thin to keep out cold air.",
+      "C. Their roots absorb sulfur dioxide and other gases from the soil.",
+      "D. They cannot get rid of the harmful substances they take in."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"They have no means of ridding themselves of the poisons they absorb\". No tienen raíces, así que la tercera es falsa."
+    },
+    {
+     "id": 8,
+     "skill": 4,
+     "question": "All of the following are mentioned as places where lichens grow EXCEPT",
+     "options": [
+      "A. sand dunes",
+      "B. soil",
+      "C. bark",
+      "D. bare rock"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Bark, soil y bare rock aparecen juntos en el primer párrafo. Las dunas no se mencionan."
+    },
+    {
+     "id": 9,
+     "skill": 6,
+     "question": "It can be inferred from the passage that a city with very few lichens probably",
+     "options": [
+      "A. is located in a cold climate",
+      "B. has been inhabited for thousands of years",
+      "C. has air of poor quality",
+      "D. was once covered by a glacier"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Los líquenes desaparecen con el aire contaminado y sirven para medirlo; si hay pocos, el aire probablemente es malo."
+    },
+    {
+     "id": 10,
+     "skill": 12,
+     "question": "Where in the passage does the author explain how scientists can learn when a glacier disappeared?",
+     "options": [
+      "A. Lines 18-19",
+      "B. Lines 22-24",
+      "C. Lines 2-3",
+      "D. Lines 13-15"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Busca \"glacier retreated\" (disappeared): está en la explicación de la medida del diámetro."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "    Before 1825, moving goods between the Atlantic coast of the United\nStates and the lands beyond the Appalachian Mountains was slow and\nexpensive. Wagons struggled over rough roads, and it often cost more to\ncarry a ton of flour across New York State than the flour itself was\nworth. Political leaders in New York had long discussed the possibility\nof joining the Hudson River to Lake Erie by an artificial waterway, but\nthe distance, some 363 miles, made most people regard the scheme as\nfoolish. When Thomas Jefferson was asked to support it, he is said to\nhave remarked that the idea was little short of madness.\n    DeWitt Clinton, who became governor of New York in 1817, was not\ndiscouraged. He persuaded the state legislature to provide seven million\ndollars, and digging began that summer. The project was carried out by\nmen with almost no formal training, for there were few professional\nengineers in the country at the time. They taught themselves as they\nwent along, inventing a machine that could pull tree stumps from the\nground and discovering a local limestone that produced cement able to\nharden under water. Eighty-three locks were built to raise and lower\nboats along the route, which climbs more than five hundred feet between\nthe Hudson and the lake.\n    When the canal opened in October 1825, its critics were quickly\nsilenced. The cost of shipping a ton of goods from Buffalo to New York\nCity fell from about one hundred dollars to less than ten, and the tolls\ncollected soon repaid the entire cost of construction. Towns such as\nRochester and Syracuse flourished along its banks. Above all, the canal\nturned New York City into the nation's leading port, a position it would\nhold for more than a century. Other states, eager to share in such\nprosperity, hastily began canals of their own, though few of them were\nto enjoy the same success.",
+   "questions": [
+    {
+     "id": 11,
+     "skill": 1,
+     "question": "What is the main topic of the passage?",
+     "options": [
+      "A. The growth of cities along the Hudson River",
+      "B. The training of engineers in the United States",
+      "C. The building of the Erie Canal and its effects",
+      "D. The political career of DeWitt Clinton"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Los tres párrafos tratan del canal: por qué se necesitaba, cómo se construyó y qué efectos tuvo."
+    },
+    {
+     "id": 12,
+     "skill": 3,
+     "question": "According to the passage, what was true of transporting flour across New York before 1825?",
+     "options": [
+      "A. It was usually done by boat on Lake Erie.",
+      "B. It was paid for by the state legislature.",
+      "C. It took place only during the summer months.",
+      "D. It could cost more than the value of the flour."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"It often cost more to carry a ton of flour... than the flour itself was worth\" = más que su valor."
+    },
+    {
+     "id": 13,
+     "skill": 6,
+     "question": "The author mentions Thomas Jefferson in order to show that",
+     "options": [
+      "A. New York politicians had asked for his advice on engineering",
+      "B. even well-known leaders doubted the project would succeed",
+      "C. the national government paid for most of the canal",
+      "D. the project was first suggested by a president"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Jefferson llamó \"madness\" a la idea: es un ejemplo de que casi todos la consideraban absurda."
+    },
+    {
+     "id": 14,
+     "skill": 11,
+     "question": "The word \"regard\" in line 7 is closest in meaning to",
+     "options": [
+      "A. consider",
+      "B. greet",
+      "C. respect",
+      "D. watch"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Regard X as Y\" = considerar X como Y. \"Watch\" y \"respect\" son otros sentidos de la palabra."
+    },
+    {
+     "id": 15,
+     "skill": 3,
+     "question": "What does the passage say about the men who carried out the project?",
+     "options": [
+      "A. They were chosen personally by the governor.",
+      "B. They learned their skills while they were working.",
+      "C. They had previously built several shorter canals.",
+      "D. They had studied engineering in Europe."
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"They taught themselves as they went along\" = aprendieron mientras trabajaban."
+    },
+    {
+     "id": 16,
+     "skill": 5,
+     "question": "The word \"which\" in line 18 refers to",
+     "options": [
+      "A. the route",
+      "B. the lake",
+      "C. the Hudson",
+      "D. the canal's cement"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El antecedente inmediato es \"the route\", que asciende más de quinientos pies."
+    },
+    {
+     "id": 17,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as a result of the opening of the canal?",
+     "options": [
+      "A. The rise of New York City to its position as leading port",
+      "B. The growth of a number of towns along the waterway",
+      "C. A decrease in the number of farms in New York State",
+      "D. A large reduction in shipping costs"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Los costes, los pueblos y el puerto se mencionan en el tercer párrafo; las granjas no."
+    },
+    {
+     "id": 18,
+     "skill": 10,
+     "question": "The word \"flourished\" in line 24 is closest in meaning to",
+     "options": [
+      "A. assembled",
+      "B. prospered",
+      "C. declined",
+      "D. flooded"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Todo el párrafo habla de éxito y luego dice \"such prosperity\"."
+    },
+    {
+     "id": 19,
+     "skill": 7,
+     "question": "The paragraph following the passage most probably discusses",
+     "options": [
+      "A. canals built by other states",
+      "B. the early life of DeWitt Clinton",
+      "C. the invention of underwater cement",
+      "D. the difficulties of traveling by wagon"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "La última oración introduce los canales de otros estados: ese es el tema que seguiría."
+    },
+    {
+     "id": 20,
+     "skill": 13,
+     "question": "The tone of the passage could best be described as",
+     "options": [
+      "A. sorrowful",
+      "B. critical",
+      "C. informative",
+      "D. humorous"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Presenta hechos sin mostrar emoción: tono informativo, el más habitual en el examen."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "    Mary Cassatt was the only American ever invited to exhibit with the\ngroup of painters in Paris who became known as the Impressionists. Born\nin Pennsylvania in 1844, she announced as a young woman that she\nintended to become a professional artist, a decision that horrified her\nfather, a prosperous banker. She studied for several years at the\nPennsylvania Academy of the Fine Arts but found the instruction there\ndull and the attitude toward female students patronizing. In 1866 she\nsailed for Europe, where she would spend most of the rest of her life.\n    Women were not admitted to the leading art school in Paris, so\nCassatt took private lessons and copied the works of earlier masters in\nthe Louvre. Her paintings were accepted several times by the Salon, the\nofficial annual exhibition, but she grew weary of altering her work to\nsuit its conservative judges. In 1877 Edgar Degas, whose pastels she had\nlong admired in a shop window, asked her to join the Impressionists. She\nlater said that she accepted with joy, for at last she could work with\ncomplete independence, without considering the opinion of a jury.\n    Like Degas, Cassatt was interested less in landscapes than in the\nhuman figure. She is remembered chiefly for her scenes of women engaged\nin ordinary activities, such as drinking tea, reading, or caring for\nchildren. These pictures avoid sentimentality; the mothers in them are\noften tired, and the children restless. In 1890 a large exhibition of\nJapanese prints in Paris made a profound impression on her, and she soon\nproduced a series of color prints in which she adopted their flat areas\nof color, strong outlines, and unusual angles of vision. Cassatt also\ninfluenced taste in her native country. She urged her wealthy American\nfriends to purchase Impressionist paintings, and many of the works they\nacquired on her advice now hang in museums across the United States.",
+   "questions": [
+    {
+     "id": 21,
+     "skill": 1,
+     "question": "With what topic is the passage primarily concerned?",
+     "options": [
+      "A. The career of an American artist in Paris",
+      "B. The origins of the Impressionist movement",
+      "C. The influence of Japanese prints on Degas",
+      "D. The admission of women to art schools"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Las primeras líneas de cada párrafo siguen la carrera de Cassatt. Lo demás son detalles."
+    },
+    {
+     "id": 22,
+     "skill": 3,
+     "question": "According to the passage, how did Cassatt's father react to her choice of career?",
+     "options": [
+      "A. He paid little attention to it.",
+      "B. He was proud of it.",
+      "C. He paid for her studies in Paris.",
+      "D. He was shocked by it."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Horrified her father\" = lo escandalizó. No se dice que pagara sus estudios."
+    },
+    {
+     "id": 23,
+     "skill": 10,
+     "question": "The word \"patronizing\" in line 7 most probably means",
+     "options": [
+      "A. demanding a great deal of effort from pupils",
+      "B. showing deep respect",
+      "C. giving generous financial support to artists",
+      "D. treating people as if they were inferior"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "El contexto es negativo (\"dull and...\") y se refiere al trato a las alumnas. \"Financial support\" es la trampa por \"patron\"."
+    },
+    {
+     "id": 24,
+     "skill": 6,
+     "question": "It can be inferred from the passage that the judges of the Salon",
+     "options": [
+      "A. had studied at the Pennsylvania Academy",
+      "B. preferred traditional styles of painting",
+      "C. were members of the Impressionist group",
+      "D. refused to accept paintings by women"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Conservative judges\" y tener que alterar su obra implican que preferían lo tradicional. Sí aceptaron obras de Cassatt."
+    },
+    {
+     "id": 25,
+     "skill": 5,
+     "question": "The word \"its\" in line 13 refers to",
+     "options": [
+      "A. the Salon",
+      "B. the Louvre",
+      "C. her work",
+      "D. the art school"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Busca antes del posesivo: \"accepted... by the Salon\". Los jueces son del Salon."
+    },
+    {
+     "id": 26,
+     "skill": 8,
+     "question": "According to the passage, the Salon was",
+     "options": [
+      "A. a private school for painters and sculptors",
+      "B. an official exhibition held every year",
+      "C. a shop that sold pastels",
+      "D. a museum of works by the earlier masters"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "La definición va entre comas justo después: \"the official annual exhibition\"."
+    },
+    {
+     "id": 27,
+     "skill": 3,
+     "question": "Why did Cassatt accept the invitation from Degas with joy?",
+     "options": [
+      "A. She had never had a painting exhibited before.",
+      "B. She wanted to learn to paint landscapes.",
+      "C. She hoped to sell her work in the United States.",
+      "D. She would no longer have to please a jury."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Without considering the opinion of a jury\". Ya había expuesto en el Salon, así que la última es falsa."
+    },
+    {
+     "id": 28,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as a feature of the Japanese prints?",
+     "options": [
+      "A. Flat areas of color",
+      "B. Unusual angles",
+      "C. Small size",
+      "D. Strong outlines"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Se citan áreas planas, contornos fuertes y ángulos inusuales. El tamaño no."
+    },
+    {
+     "id": 29,
+     "skill": 11,
+     "question": "The word \"taste\" in line 25 is used to mean",
+     "options": [
+      "A. preferences in art",
+      "B. the flavor of food",
+      "C. good manners",
+      "D. a small sample"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "En este contexto son las preferencias artísticas, no el sentido cotidiano de sabor."
+    },
+    {
+     "id": 30,
+     "skill": 12,
+     "question": "Where in the passage does the author describe the subjects that Cassatt usually painted?",
+     "options": [
+      "A. Lines 25-26",
+      "B. Lines 18-19",
+      "C. Lines 21-22",
+      "D. Lines 5-7"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Scenes of women engaged in ordinary activities\" son los temas de su pintura."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "    A geyser is a hot spring that periodically throws a column of water\nand steam into the air. Geysers are extremely rare. Only about a\nthousand are known to exist in the entire world, and roughly half of\nthese are found in Yellowstone National Park in the western United\nStates. Their scarcity is easily explained: a geyser can form only where\nthree conditions occur together. There must be an abundant supply of\nwater, a powerful source of heat close to the surface, and a system of\nunderground channels strong enough to withstand great pressure.\n    The process begins when rain and melted snow seep down through\ncracks in the ground until, thousands of feet below, they reach rock\nthat has been heated by magma. The water becomes far hotter than the\ntemperature at which it would ordinarily boil. It does not turn to\nsteam, however, because the weight of the water above it keeps it under\npressure. As this superheated water rises toward the surface, it passes\nthrough a narrow section of the channel, where it is held back.\nEventually a few bubbles of steam push some of the water out at the top.\nThis small overflow is the trigger for what follows. With less weight\npressing on it, the water below suddenly flashes into steam, which\nexpands to about fifteen hundred times its former volume and hurls\neverything above it skyward. The eruption continues until the channel is\nempty or the water has cooled, after which the cycle starts afresh.\n    The most celebrated geyser in Yellowstone, Old Faithful, owes its\nname to its regularity rather than to its size. Its eruptions occur on\naverage every ninety minutes or so, and park rangers can predict each\none with considerable accuracy by timing the length of the one before.\nGeysers are nonetheless delicate. An earthquake may alter the channels\nthat feed them, and several geysers in other countries have ceased to\nerupt after wells were drilled nearby to provide energy.",
+   "questions": [
+    {
+     "id": 31,
+     "skill": 1,
+     "question": "What is the best title for the passage?",
+     "options": [
+      "A. The Causes of Earthquakes",
+      "B. A Visitor's Guide to Yellowstone",
+      "C. Energy from Hot Springs",
+      "D. How Geysers Work"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "La mayor parte del texto explica las condiciones y el proceso de una erupción."
+    },
+    {
+     "id": 32,
+     "skill": 3,
+     "question": "According to the passage, about how many geysers are in Yellowstone?",
+     "options": [
+      "A. Ninety",
+      "B. One thousand",
+      "C. Five hundred",
+      "D. Fifteen hundred"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"About a thousand... in the entire world, and roughly half of these\" = unos quinientos. Los otros números salen en el texto para confundir."
+    },
+    {
+     "id": 33,
+     "skill": 4,
+     "question": "Which of the following is NOT given as a condition necessary for a geyser?",
+     "options": [
+      "A. A cold climate",
+      "B. Heat near the surface",
+      "C. Strong underground channels",
+      "D. A plentiful water supply"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Las tres condiciones están al final del primer párrafo. El clima frío no."
+    },
+    {
+     "id": 34,
+     "skill": 10,
+     "question": "The word \"seep\" in line 9 is closest in meaning to",
+     "options": [
+      "A. flow slowly",
+      "B. boil rapidly",
+      "C. freeze solid",
+      "D. evaporate"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Agua que baja por grietas del suelo: se filtra, es decir, fluye despacio."
+    },
+    {
+     "id": 35,
+     "skill": 3,
+     "question": "Why does the very hot water deep underground not turn into steam?",
+     "options": [
+      "A. It contains bubbles of air.",
+      "B. It has been mixed with rain and melted snow.",
+      "C. It is cooled by the rock that surrounds it.",
+      "D. It is under pressure from the water above it."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Because the weight of the water above it keeps it under pressure\"."
+    },
+    {
+     "id": 36,
+     "skill": 9,
+     "question": "The word \"superheated\" in line 14 most probably means",
+     "options": [
+      "A. heated only at the surface of the ground",
+      "B. heated beyond the normal boiling point",
+      "C. heated by the sun",
+      "D. heated several times in succession"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El prefijo \"super-\" significa por encima; antes dice \"far hotter than the temperature at which it would ordinarily boil\"."
+    },
+    {
+     "id": 37,
+     "skill": 5,
+     "question": "The word \"it\" in line 18 refers to",
+     "options": [
+      "A. the small overflow",
+      "B. the channel",
+      "C. the water below",
+      "D. steam"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Aquí el sustantivo viene después: \"With less weight pressing on it, the water below...\"."
+    },
+    {
+     "id": 38,
+     "skill": 6,
+     "question": "It can be inferred that Old Faithful",
+     "options": [
+      "A. was discovered by park rangers",
+      "B. is not the largest geyser in Yellowstone",
+      "C. has recently stopped erupting altogether",
+      "D. erupts exactly once every ninety minutes"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Owes its name to its regularity rather than to its size\" implica que no destaca por su tamaño."
+    },
+    {
+     "id": 39,
+     "skill": 11,
+     "question": "The word \"feed\" in line 27 is closest in meaning to",
+     "options": [
+      "A. eat",
+      "B. raise",
+      "C. teach",
+      "D. supply"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Los canales suministran agua a los géiseres. \"Eat\" es el sentido cotidiano."
+    },
+    {
+     "id": 40,
+     "skill": 2,
+     "question": "How is the information in the second paragraph organized?",
+     "options": [
+      "A. Two theories are compared.",
+      "B. Examples are listed from least to most important.",
+      "C. The steps of a process are described in order.",
+      "D. A problem is followed by several solutions."
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"The process begins\", \"As\", \"Eventually\", \"after which\": describe pasos en orden."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "    In the early 1830s, most American newspapers were not written for\nordinary people. They sold for six cents a copy, a considerable sum when\na laborer might earn less than a dollar a day, and they were generally\navailable only by annual subscription. Their pages were filled with\nshipping schedules, the texts of political speeches, and advertisements\nfor wholesale goods, and many were supported financially by political\nparties whose views they faithfully repeated.\n    This situation changed abruptly in September 1833, when a young\nprinter named Benjamin Day began to publish the New York Sun. Day\ncharged a single penny for his paper and sold it not by subscription but\nin the streets, where boys shouted the headlines to people passing by.\nInstead of reporting on commerce, the Sun offered brief, lively accounts\nof fires, crimes, and the comical misfortunes of citizens brought before\nthe city's courts. Within a few years it was selling some thirty\nthousand copies a day, more than any other newspaper in the country, and\nit had inspired a host of imitators.\n    The penny press, as the new papers came to be called, depended on\nimprovements in technology. A hand-operated press could turn out only a\nfew hundred sheets an hour, but the steam-driven cylinder presses\nintroduced in this period could produce several thousand. It depended as\nwell on a new way of doing business. Since a penny did not cover the\ncost of producing a paper, publishers made their profits by selling\nspace to advertisers, who were willing to pay more as the number of\nreaders grew. This gave editors a strong motive to print whatever would\nattract the largest audience. Critics complained that the result was\nvulgar, and they were not altogether wrong. Nevertheless, freed from\ntheir dependence on political parties, the penny papers were able to\ndevelop something that their more respectable predecessors had lacked:\nthe habit of sending reporters out to look for news.",
+   "questions": [
+    {
+     "id": 41,
+     "skill": 1,
+     "question": "What is the main idea of the passage?",
+     "options": [
+      "A. Inexpensive newspapers changed American journalism.",
+      "B. Political parties controlled the American press.",
+      "C. Steam power reduced the price of printing.",
+      "D. Early newspapers contained little advertising."
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Los tres párrafos muestran el antes, la aparición y los efectos de la prensa de un centavo."
+    },
+    {
+     "id": 42,
+     "skill": 3,
+     "question": "According to the passage, newspapers before 1833 were usually sold",
+     "options": [
+      "A. for a penny a copy",
+      "B. by boys in the streets",
+      "C. to political parties only",
+      "D. by yearly subscription"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Generally available only by annual subscription\": annual = yearly."
+    },
+    {
+     "id": 43,
+     "skill": 4,
+     "question": "All of the following are mentioned as contents of the older newspapers EXCEPT",
+     "options": [
+      "A. shipping schedules",
+      "B. political speeches",
+      "C. accounts of crimes",
+      "D. advertisements for goods"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Los crímenes eran el contenido nuevo del Sun, no de los periódicos anteriores."
+    },
+    {
+     "id": 44,
+     "skill": 5,
+     "question": "The word \"they\" in line 7 refers to",
+     "options": [
+      "A. advertisements",
+      "B. newspapers",
+      "C. political parties",
+      "D. speeches"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Many (newspapers)... whose views they faithfully repeated\": los periódicos repetían las opiniones de los partidos."
+    },
+    {
+     "id": 45,
+     "skill": 10,
+     "question": "The word \"abruptly\" in line 8 is closest in meaning to",
+     "options": [
+      "A. secretly",
+      "B. suddenly",
+      "C. slightly",
+      "D. gradually"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Cambió en una fecha concreta, septiembre de 1833: de golpe."
+    },
+    {
+     "id": 46,
+     "skill": 11,
+     "question": "The word \"host\" in line 16 is closest in meaning to",
+     "options": [
+      "A. strong enemy",
+      "B. person who receives guests",
+      "C. new class",
+      "D. large number"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"A host of\" + plural = una multitud de. \"Person who receives guests\" es el sentido cotidiano."
+    },
+    {
+     "id": 47,
+     "skill": 3,
+     "question": "How did the publishers of the penny papers make a profit?",
+     "options": [
+      "A. By raising the price each year",
+      "B. By accepting money from politicians",
+      "C. By selling advertising space",
+      "D. By reducing the pay of reporters"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Publishers made their profits by selling space to advertisers\"."
+    },
+    {
+     "id": 48,
+     "skill": 6,
+     "question": "It can be inferred from the passage that advertisers in the penny press",
+     "options": [
+      "A. wanted to reach as many readers as possible",
+      "B. wrote many of the articles themselves",
+      "C. preferred to buy space in political newspapers",
+      "D. objected to stories about crime"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Pagaban más cuando crecía el número de lectores, así que buscaban la máxima audiencia."
+    },
+    {
+     "id": 49,
+     "skill": 12,
+     "question": "Where in the passage does the author compare the speeds of two kinds of printing equipment?",
+     "options": [
+      "A. Lines 2-4",
+      "B. Lines 18-20",
+      "C. Lines 14-16",
+      "D. Lines 25-26"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Compara la prensa manual (cientos de hojas por hora) con la de vapor (miles)."
+    },
+    {
+     "id": 50,
+     "skill": 13,
+     "question": "The author's attitude toward the penny press is best described as",
+     "options": [
+      "A. hostile",
+      "B. amused",
+      "C. indifferent",
+      "D. balanced"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Reconoce la crítica (\"not altogether wrong\") y también el mérito (\"Nevertheless...\"): es equilibrada."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 36,
+   "question": "Engineers believe that the new material would replace steel in the near future.",
+   "options": [
+    "Engineers",
+    "material",
+    "would",
+    "replace"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Con \"believe\" (presente) va \"will\"."
+  },
+  {
+   "id": 2,
+   "skill": 57,
+   "question": "The results differ those of earlier experiments.",
+   "options": [
+    "results",
+    "differ",
+    "those",
+    "experiments"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Falta la preposición: \"differ from those\"."
+  },
+  {
+   "id": 3,
+   "skill": 23,
+   "question": "Everyone who visits the caves are asked not to touch the walls.",
+   "options": [
+    "Everyone",
+    "who",
+    "visits",
+    "are"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Everyone\" es singular: debe ser \"is\"."
+  },
+  {
+   "id": 4,
+   "skill": 50,
+   "question": "The two languages have alike grammatical structures but different vocabularies.",
+   "options": [
+    "two",
+    "languages",
+    "have",
+    "alike"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Alike\" no va antes del sustantivo: \"similar\"."
+  },
+  {
+   "id": 5,
+   "skill": 28,
+   "question": "Jupiter is the larger of all the planets in the solar system.",
+   "options": [
+    "Jupiter",
+    "is",
+    "larger",
+    "all"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Entre más de dos se usa el superlativo: \"largest\"."
+  },
+  {
+   "id": 6,
+   "skill": 24,
+   "question": "The desert is heat, dry, and almost entirely without vegetation.",
+   "options": [
+    "desert",
+    "is",
+    "heat",
+    "dry"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Se unen adjetivos: debe ser \"hot\"."
+  },
+  {
+   "id": 7,
+   "skill": 42,
+   "question": "The novel was praised by nearly every criticism who reviewed it.",
+   "options": [
+    "novel",
+    "was",
+    "nearly",
+    "criticism"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Se necesita la persona: \"critic\"."
+  },
+  {
+   "id": 8,
+   "skill": 26,
+   "question": "The climate of the coast is much milder than the inland region in winter.",
+   "options": [
+    "much",
+    "milder",
+    "the inland region",
+    "in winter"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Se comparan climas: debe ser \"that of the inland region\"."
+  },
+  {
+   "id": 9,
+   "skill": 31,
+   "question": "Scientists are study the effects of low gravity on the human heart.",
+   "options": [
+    "Scientists",
+    "are",
+    "study",
+    "effects"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Tras \"are\" va -ing: \"studying\"."
+  },
+  {
+   "id": 10,
+   "skill": 32,
+   "question": "Some insects can survived for months without food.",
+   "options": [
+    "insects",
+    "survived",
+    "without",
+    "food"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Tras \"can\" va la forma base: \"survive\"."
+  },
+  {
+   "id": 11,
+   "skill": 39,
+   "question": "Each rooms in the hotel has a view of the lake.",
+   "options": [
+    "Each",
+    "rooms",
+    "hotel",
+    "view"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Each\" pide singular: \"room\"."
+  },
+  {
+   "id": 12,
+   "skill": 38,
+   "question": "The package delivered to the wrong address early yesterday.",
+   "options": [
+    "package",
+    "delivered",
+    "address",
+    "yesterday"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El paquete recibe la acción: \"was delivered\"."
+  },
+  {
+   "id": 13,
+   "skill": 33,
+   "question": "The painter moved to Paris in 1905 and begins to experiment with color.",
+   "options": [
+    "moved",
+    "Paris",
+    "and",
+    "begins"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Pasado con pasado: \"began\"."
+  },
+  {
+   "id": 14,
+   "skill": 48,
+   "question": "The report annual is sent to all members of the society.",
+   "options": [
+    "report annual",
+    "sent",
+    "members",
+    "society"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "El adjetivo va antes del sustantivo: \"annual report\"."
+  },
+  {
+   "id": 15,
+   "skill": 40,
+   "question": "Farmers in the valley use fewer water than they did ten years ago.",
+   "options": [
+    "fewer",
+    "than",
+    "did",
+    "years"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "\"Water\" es incontable: \"less\"."
+  },
+  {
+   "id": 16,
+   "skill": 45,
+   "question": "Volcanic islands often lose its shape as waves wear them away.",
+   "options": [
+    "Volcanic",
+    "islands",
+    "often",
+    "its"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Islands\" es plural: \"their\"."
+  },
+  {
+   "id": 17,
+   "skill": 60,
+   "question": "The first ship arrived in May, and other ship followed a month later.",
+   "options": [
+    "first",
+    "ship",
+    "arrived",
+    "other"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Singular e indefinido: \"another\"."
+  },
+  {
+   "id": 18,
+   "skill": 21,
+   "question": "Half of the students in the program is required to study a second language.",
+   "options": [
+    "Half",
+    "students",
+    "program",
+    "is"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Half of the students\" es plural: debe ser \"are\"."
+  },
+  {
+   "id": 19,
+   "skill": 34,
+   "question": "The town had been a center of trade since it was founded and still is today.",
+   "options": [
+    "town",
+    "had",
+    "since",
+    "founded"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Desde el pasado hasta hoy: \"has been\"."
+  },
+  {
+   "id": 20,
+   "skill": 43,
+   "question": "Them and their guides crossed the mountains in early June.",
+   "options": [
+    "Them",
+    "their",
+    "crossed",
+    "in"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Función de sujeto: \"They\"."
+  },
+  {
+   "id": 21,
+   "skill": 22,
+   "question": "On the north side of the island is several small villages that can be reached only by boat.",
+   "options": [
+    "On",
+    "north",
+    "island",
+    "is"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "El sujeto va después: \"several small villages\". Debe ser \"are\"."
+  },
+  {
+   "id": 22,
+   "skill": 58,
+   "question": "The laboratory makes research on the causes of heart disease.",
+   "options": [
+    "makes",
+    "research",
+    "causes",
+    "disease"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "La expresión es \"do research\": \"does\"."
+  },
+  {
+   "id": 23,
+   "skill": 54,
+   "question": "The investigators did not find some evidence of fire at the site.",
+   "options": [
+    "investigators",
+    "find",
+    "some",
+    "evidence"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "En oraciones negativas: \"any\"."
+  },
+  {
+   "id": 24,
+   "skill": 59,
+   "question": "Dislike most mammals, the platypus lays eggs.",
+   "options": [
+    "Dislike",
+    "platypus",
+    "lays",
+    "eggs"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Significa \"a diferencia de\": \"Unlike\"."
+  },
+  {
+   "id": 25,
+   "skill": 29,
+   "question": "The closer a planet is to the Sun, faster it travels.",
+   "options": [
+    "closer",
+    "to",
+    "Sun",
+    "faster"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Falta \"the\": \"the faster\"."
+  }
+ ]
+}

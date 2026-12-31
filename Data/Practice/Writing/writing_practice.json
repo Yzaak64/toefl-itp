@@ -1,0 +1,113 @@
+{
+  "_instrucciones": {
+    "seccion": "writing",
+    "tipo": "free_writing",
+    "descripcion": "El Test of Written English (TWE) es una sección de ESCRITURA LIBRE. Se da un tema (topic) y el estudiante debe redactar un ensayo completo (introducción, desarrollo, conclusión) en 30 minutos. NO hay opciones múltiples ni respuestas correctas.",
+    "dificultad_objetivo": "TOEFL ITP / TWE — nivel intermedio-avanzado (B1-B2 del MCER).",
+    "reglas_de_generacion": [
+      "Cada tema debe ser una pregunta o afirmación controversial que admita múltiples posiciones.",
+      "El tema (campo 'texto') debe tener 2-4 oraciones: contexto/afirmación + pregunta.",
+      "La instrucción (campo 'instruccion') SIEMPRE pide una opinión personal o el uso de razones y ejemplos.",
+      "PROHIBIDO incluir opciones múltiples o respuestas correctas.",
+      "Los temas deben ser apropiados para el TOEFL: educación, tecnología, medioambiente, trabajo, familia, cultura, dinero, tiempo libre, etc.",
+      "El campo 'tiempo_minutos' es 30 por defecto (estándar del TWE).",
+      "NOTA: Esta sección es de escritura libre; por lo tanto, NO aplica la regla de 4 opciones de respuesta. La regla de 4 opciones aplica solo a las secciones de selección múltiple."
+    ],
+    "formato_de_cada_tema": {
+      "id": "entero, empezando en 1",
+      "categoria": "etiqueta corta (Trabajo, Educación, Medioambiente...)",
+      "texto": "afirmación/contexto (2-4 oraciones)",
+      "instruccion": "oración que pide la opinión o el desarrollo",
+      "tiempo_minutos": "30 (por defecto)"
+    }
+  },
+  "section": "writing",
+  "nombre": "Escritura (TWE)",
+  "default_time_minutes": 30,
+  "topics": [
+    {
+      "id": 1,
+      "categoria": "Trabajo",
+      "texto": "Some people place a high value on loyalty to the employer. To others, it is perfectly acceptable to change jobs every few years to build a career.\n\nDiscuss these two positions. Then indicate which position you agree with and why.",
+      "instruccion": "Use specific reasons and details to support your answer.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 2,
+      "categoria": "Educación",
+      "texto": "Some people believe that technology has greatly improved education. Others argue that traditional methods are still superior for deep learning.\n\nDiscuss both views.",
+      "instruccion": "Give your opinion and support it with specific reasons and examples.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 3,
+      "categoria": "Estilo de vida",
+      "texto": "Some people prefer to live in a big city, while others prefer the peace of rural life.\n\nCompare the advantages and disadvantages of each lifestyle.",
+      "instruccion": "Indicate which one you would choose and explain why.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 4,
+      "categoria": "Educación",
+      "texto": "Studying abroad is often considered the best way to learn a foreign language and understand another culture. Others believe immersion in a local community at home is just as effective.\n\nDiscuss these two positions.",
+      "instruccion": "State which you think is more effective and use specific reasons and details to support your answer.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 5,
+      "categoria": "Trabajo",
+      "texto": "Some people think that a university degree is essential to succeed in life. Others believe that practical experience and skills are more important than formal education.\n\nDiscuss these two views.",
+      "instruccion": "Explain which position you agree with and why.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 6,
+      "categoria": "Medioambiente",
+      "texto": "Many people believe that individuals should take personal responsibility for protecting the environment. Others argue that governments and corporations must lead the effort.\n\nDiscuss these two perspectives.",
+      "instruccion": "Indicate which approach you think is more effective and support your answer with reasons and examples.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 7,
+      "categoria": "Valores",
+      "texto": "Some people believe that money is the most important factor in achieving happiness. Others argue that money has little to do with true happiness.\n\nDiscuss both positions.",
+      "instruccion": "State your opinion and use specific reasons and details to support it.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 8,
+      "categoria": "Educación",
+      "texto": "Online education has become increasingly popular in recent years. Some people believe it is as effective as traditional classroom learning, while others disagree.\n\nDiscuss the two perspectives.",
+      "instruccion": "Give your opinion and support it with specific reasons and examples.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 9,
+      "categoria": "Trabajo",
+      "texto": "Some employers believe that working from home reduces productivity. Others argue that remote work increases efficiency and improves work-life balance.\n\nDiscuss both views.",
+      "instruccion": "Indicate which position you agree with and why, using specific reasons and examples.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 10,
+      "categoria": "Tecnología",
+      "texto": "Some people believe that social media has improved communication and connection between people. Others argue that it has damaged real human relationships.\n\nDiscuss these two positions.",
+      "instruccion": "State your opinion and support it with specific reasons and examples.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 11,
+      "categoria": "Familia",
+      "texto": "In some cultures, families live together across multiple generations. In others, adult children are expected to live independently as soon as possible.\n\nDiscuss the advantages and disadvantages of each arrangement.",
+      "instruccion": "Indicate which model you prefer and explain why.",
+      "tiempo_minutos": 30
+    },
+    {
+      "id": 12,
+      "categoria": "Tiempo libre",
+      "texto": "Some people believe that reading books is a more valuable leisure activity than watching movies or TV shows. Others disagree.\n\nDiscuss both perspectives.",
+      "instruccion": "Give your opinion and support it with reasons and examples.",
+      "tiempo_minutos": 30
+    }
+  ]
+}

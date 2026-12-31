@@ -1,0 +1,783 @@
+{
+ "_instrucciones": {
+  "seccion": "grammar",
+  "nombre": "Gramática (Written Expression) — Práctica por Skill",
+  "tipo": "error_identification",
+  "descripcion": "Cada pregunta muestra una oración. CUATRO fragmentos de la oración están subrayados (A, B, C, D). Exactamente UNO de esos fragmentos contiene un error gramatical o de uso. El estudiante debe seleccionar el fragmento erróneo haciendo clic sobre él.",
+  "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+  "reglas_de_generacion": [
+   "Cada oración debe tener entre 10 y 22 palabras, con registro académico o formal.",
+   "IMPORTANTE: los 4 fragmentos subrayados NO cubren la oración completa. Siempre debe haber palabras SIN subrayar entre ellos.",
+   "Cada fragmento debe tener entre 1 y 4 palabras. No subrayar frases largas ni la oración entera.",
+   "Los 4 fragmentos aparecen EN ORDEN dentro de la oración, pero con texto intermedio sin subrayar.",
+   "Exactamente UN fragmento contiene un error; los otros tres son gramaticalmente correctos en su contexto.",
+   "El error corresponde a la categoría indicada por el 'skill' de esa pregunta.",
+   "PROHIBIDO poner 'A)', 'B)', 'C)', 'D)' dentro del campo 'question'. El campo 'question' contiene la oración LIMPIA.",
+   "PROHIBIDO que los 4 fragmentos, al concatenarse, formen la oración completa (debe haber gaps).",
+   "Distribuir la respuesta correcta (A/B/C/D) de forma equilibrada; no todas B o C.",
+   "La 'explicacion_respuesta' debe ser CONCISA (1-2 oraciones) e indicar la categoría del error.",
+   "Mantener la numeración del skill y su 'ancla_html' sin cambios al regenerar.",
+   "Todas las preguntas deben tener EXACTAMENTE 4 opciones de respuesta (A, B, C, D)."
+  ],
+  "formato_de_cada_pregunta": {
+   "question": "oración completa y limpia",
+   "options": [
+    "fragmento A (subrayado — palabra o frase corta)",
+    "fragmento B (subrayado)",
+    "fragmento C (subrayado)",
+    "fragmento D (subrayado)"
+   ],
+   "answer": "'A' | 'B' | 'C' | 'D'",
+   "explicacion_respuesta": "Explicación breve"
+  },
+  "ejemplo_bueno": {
+   "question": "The books that I read was interesting.",
+   "options": [
+    "books",
+    "that I read",
+    "was",
+    "interesting"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "El sujeto 'books' es plural; debe ser 'were', no 'was'.",
+   "nota": "Observa que 'The' (antes de 'books') y los espacios entre fragmentos NO están subrayados."
+  },
+  "ejemplo_malo": {
+   "question": "The group of students are planning a trip.",
+   "options": [
+    "The group",
+    "of students",
+    "are planning",
+    "a trip"
+   ],
+   "answer": "C",
+   "motivo": "Los 4 fragmentos cubren la oración completa (no hay texto sin subrayar). Así se ve todo subrayado y no es Error Identification real."
+  }
+ },
+ "section": "grammar",
+ "nombre": "Gramática (Written Expression)",
+ "skills": [
+  {
+   "skill": 20,
+   "titulo": "Hacer que los verbos concuerden después de frases preposicionales",
+   "explicacion": "Cuando una frase preposicional va entre sujeto y verbo, el verbo concuerda con el sujeto, no con el objeto de la preposición.",
+   "ancla_html": "#habilidad-20-hacer-que-los-verbos-concuerden-despues-de-frases-preposicionales",
+   "preguntas": [
+    {
+     "question": "The list of items are posted on the bulletin board.",
+     "options": [
+      "list",
+      "of items",
+      "are posted",
+      "on the bulletin board"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El sujeto es 'list' (singular); debe ser 'is posted'."
+    }
+   ]
+  },
+  {
+   "skill": 21,
+   "titulo": "Hacer que los verbos concuerden después de expresiones de cantidad",
+   "explicacion": "Con 'all/most/some of the...', el verbo concuerda con el objeto de 'of'.",
+   "ancla_html": "#habilidad-21-hacer-que-los-verbos-concuerden-despues-de-expresiones-de-cantidad",
+   "preguntas": [
+    {
+     "question": "Most of the equipment in the lab are calibrated before each experiment.",
+     "options": [
+      "Most",
+      "equipment in the lab",
+      "are calibrated",
+      "before each experiment"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "'Equipment' es incontable y singular; debe ser 'is calibrated'."
+    }
+   ]
+  },
+  {
+   "skill": 22,
+   "titulo": "Hacer que los verbos invertidos concuerden",
+   "explicacion": "Cuando el sujeto y el verbo están invertidos, es fácil equivocarse en la concordancia.",
+   "ancla_html": "#habilidad-22-hacer-que-los-verbos-invertidos-concuerden",
+   "preguntas": [
+    {
+     "question": "Along the riverbank was several small fishing boats abandoned years ago.",
+     "options": [
+      "Along",
+      "was",
+      "small",
+      "abandoned"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El sujeto invertido es \"boats\" (plural): \"were\"."
+    }
+   ]
+  },
+  {
+   "skill": 23,
+   "titulo": "Hacer que los verbos concuerden después de ciertas palabras",
+   "explicacion": "Palabras como everybody, anyone, each, every son gramaticalmente singulares.",
+   "ancla_html": "#habilidad-23-hacer-que-los-verbos-concuerden-despues-de-ciertas-palabras",
+   "preguntas": [
+    {
+     "question": "Everyone who attends the seminar are expected to bring a copy of the reading.",
+     "options": [
+      "Everyone",
+      "who attends the seminar",
+      "are expected",
+      "to bring a copy"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "'Everyone' es singular; debe ser 'is expected'."
+    }
+   ]
+  },
+  {
+   "skill": 24,
+   "titulo": "Usa estructura paralela con conjunciones coordinantes",
+   "explicacion": "Lo que está a un lado de and/but/or debe ser paralelo al otro lado.",
+   "ancla_html": "#habilidad-24-usa-estructura-paralela-con-conjunciones-coordinantes",
+   "preguntas": [
+    {
+     "question": "She enjoys swimming in the morning and to dance at night.",
+     "options": [
+      "enjoys",
+      "swimming in the morning",
+      "and",
+      "to dance at night"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Paralelismo: debe ser 'dancing at night' (gerundio) con 'swimming'."
+    }
+   ]
+  },
+  {
+   "skill": 25,
+   "titulo": "Usa estructura paralela con conjunciones pareadas",
+   "explicacion": "Both...and, either...or, neither...nor, not only...but also requieren paralelismo.",
+   "ancla_html": "#habilidad-25-usa-estructura-paralela-con-conjunciones-pareadas",
+   "preguntas": [
+    {
+     "question": "He is not only intelligent and also kind to everyone he meets.",
+     "options": [
+      "not only",
+      "intelligent",
+      "and also",
+      "kind to everyone"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "La conjunción pareada correcta es 'not only...but also', no 'and also'."
+    }
+   ]
+  },
+  {
+   "skill": 27,
+   "titulo": "Formar correctamente comparativos y superlativos",
+   "explicacion": "Comparativo: -er/more + than. Superlativo: the -est/the most + in/of.",
+   "ancla_html": "#habilidad-27-formar-correctamente-comparativos-y-superlativos",
+   "preguntas": [
+    {
+     "question": "Of all the theories proposed so far, this one is the more convincing.",
+     "options": [
+      "Of all the theories",
+      "proposed so far",
+      "the more",
+      "convincing"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Compara con 'all the theories' (3+); debe ser superlativo 'the most'."
+    }
+   ]
+  },
+  {
+   "skill": 28,
+   "titulo": "Usar correctamente comparativos y superlativos",
+   "explicacion": "Comparativo para dos cosas. Superlativo para tres o más.",
+   "ancla_html": "#habilidad-28-usar-correctamente-comparativos-y-superlativos",
+   "preguntas": [
+    {
+     "question": "Between the two brothers, John is the tallest and strongest.",
+     "options": [
+      "Between the two brothers",
+      "John",
+      "is the tallest",
+      "and strongest"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Con solo dos hermanos debe usarse comparativo 'the taller'."
+    }
+   ]
+  },
+  {
+   "skill": 29,
+   "titulo": "Usar correctamente la estructura irregular -er, -er",
+   "explicacion": "La estructura 'the -er..., the -er...' expresa relaciones proporcionales.",
+   "ancla_html": "#habilidad-29-usar-correctamente-la-estructura-irregular-er-er",
+   "preguntas": [
+    {
+     "question": "The more you study, the more better your grades will become.",
+     "options": [
+      "The more you study",
+      "the more better",
+      "your grades",
+      "will become"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "'Better' ya es comparativo; duplicar 'more' es incorrecto."
+    }
+   ]
+  },
+  {
+   "skill": 30,
+   "titulo": "Después de have, usa el participio pasado",
+   "explicacion": "Después de have/has/had/having siempre va el participio pasado.",
+   "ancla_html": "#habilidad-30-despues-de-have-usa-el-participio-pasado",
+   "preguntas": [
+    {
+     "question": "She has went to Paris three times this year.",
+     "options": [
+      "has went",
+      "to Paris",
+      "three times",
+      "this year"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Después de 'has' debe ir el participio pasado 'gone'."
+    }
+   ]
+  },
+  {
+   "skill": 31,
+   "titulo": "Después de be, usa el participio presente o el participio pasado",
+   "explicacion": "Después de be (am, is, are, was, were) va participio presente (-ing) o pasado.",
+   "ancla_html": "#habilidad-31-despues-de-be-usa-el-participio-presente-o-el-participio-pasado",
+   "preguntas": [
+    {
+     "question": "The homework was did by all the students before midnight.",
+     "options": [
+      "The homework",
+      "was did",
+      "by all the students",
+      "before midnight"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Voz pasiva: 'was done', no el pasado simple 'did'."
+    }
+   ]
+  },
+  {
+   "skill": 32,
+   "titulo": "Después de will, would u otros modales, usa la forma base del verbo",
+   "explicacion": "Después de modales (will, would, can, could, may, might, must, shall, should) va la forma base.",
+   "ancla_html": "#habilidad-32-despues-de-will-would-u-otros-modales-usa-la-forma-base-del-verbo",
+   "preguntas": [
+    {
+     "question": "The doctor may arrives soon with the test results.",
+     "options": [
+      "The doctor",
+      "may arrives",
+      "soon",
+      "with the test results"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Después del modal 'may' se usa la forma base 'arrive'."
+    }
+   ]
+  },
+  {
+   "skill": 33,
+   "titulo": "Saber cuándo usar el pasado con el presente",
+   "explicacion": "No mezcles pasado y presente sin razón.",
+   "ancla_html": "#habilidad-33-saber-cuando-usar-el-pasado-con-el-presente",
+   "preguntas": [
+    {
+     "question": "The thief took the money and runs out of the bank before the police arrived.",
+     "options": [
+      "took",
+      "runs",
+      "before",
+      "arrived"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Las acciones son pasadas: \"ran\"."
+    }
+   ]
+  },
+  {
+   "skill": 34,
+   "titulo": "Usar have y had correctamente",
+   "explicacion": "Presente perfecto (have + pp). Pasado perfecto (had + pp).",
+   "ancla_html": "#habilidad-34-usar-have-y-had-correctamente",
+   "preguntas": [
+    {
+     "question": "By the time we arrived, the first part of the concert has already ended.",
+     "options": [
+      "By the time",
+      "arrived",
+      "part",
+      "has"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Acción anterior a otra pasada: \"had already ended\"."
+    }
+   ]
+  },
+  {
+   "skill": 35,
+   "titulo": "Usar el tiempo correcto con expresiones de tiempo",
+   "explicacion": "Expresiones como by 1920, two years ago, since 1980 indican qué tiempo usar.",
+   "ancla_html": "#habilidad-35-usar-el-tiempo-correcto-con-expresiones-de-tiempo",
+   "preguntas": [
+    {
+     "question": "She lives in this city since 2010 and loves it.",
+     "options": [
+      "She",
+      "lives",
+      "in this city since 2010",
+      "and loves it"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Con 'since + fecha' se usa presente perfecto: 'has lived'."
+    }
+   ]
+  },
+  {
+   "skill": 36,
+   "titulo": "Usar el tiempo correcto con will y would",
+   "explicacion": "Presente + will. Pasado + would. No mezclar.",
+   "ancla_html": "#habilidad-36-usar-el-tiempo-correcto-con-will-y-would",
+   "preguntas": [
+    {
+     "question": "I knew that he will arrive late to the meeting.",
+     "options": [
+      "I knew",
+      "that he will",
+      "arrive late",
+      "to the meeting"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Después de un verbo en pasado se usa 'would'."
+    }
+   ]
+  },
+  {
+   "skill": 37,
+   "titulo": "Usar la forma correcta del pasivo",
+   "explicacion": "El pasivo se forma con be + participio pasado.",
+   "ancla_html": "#habilidad-37-usar-la-forma-correcta-del-pasivo",
+   "preguntas": [
+    {
+     "question": "The project will finish by the team next week.",
+     "options": [
+      "The project",
+      "will finish",
+      "by the team",
+      "next week"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Voz pasiva: 'will be finished'."
+    }
+   ]
+  },
+  {
+   "skill": 38,
+   "titulo": "Reconocer significados activos y pasivos",
+   "explicacion": "Si el sujeto hace la acción → activo. Si la recibe → pasivo.",
+   "ancla_html": "#habilidad-38-reconocer-significados-activos-y-pasivos",
+   "preguntas": [
+    {
+     "question": "The letter mailed yesterday without a stamp.",
+     "options": [
+      "The letter",
+      "mailed",
+      "yesterday",
+      "without a stamp"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "La carta recibe la acción: 'was mailed'."
+    }
+   ]
+  },
+  {
+   "skill": 39,
+   "titulo": "Usar el sustantivo singular o plural correcto",
+   "explicacion": "Palabras como each, every, one van con singular.",
+   "ancla_html": "#habilidad-39-usar-el-sustantivo-singular-o-plural-correcto",
+   "preguntas": [
+    {
+     "question": "Each students must bring two pencils and a dictionary to the examination.",
+     "options": [
+      "students",
+      "must",
+      "pencils",
+      "to"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Each\" pide singular: \"student\"."
+    }
+   ]
+  },
+  {
+   "skill": 40,
+   "titulo": "Distinguir sustantivos contables e incontables",
+   "explicacion": "Much/little para incontables. Many/few para contables.",
+   "ancla_html": "#habilidad-40-distinguir-sustantivos-contables-e-incontables",
+   "preguntas": [
+    {
+     "question": "How many money do you have for the trip?",
+     "options": [
+      "How many",
+      "money",
+      "do you have",
+      "for the trip"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "'Money' es incontable; debe usarse 'How much'."
+    }
+   ]
+  },
+  {
+   "skill": 41,
+   "titulo": "Reconocer plurales irregulares de sustantivos",
+   "explicacion": "Palabras como criteria, phenomena, data son plurales irregulares.",
+   "ancla_html": "#habilidad-41-reconocer-plurales-irregulares-de-sustantivos",
+   "preguntas": [
+    {
+     "question": "The criteria for the scholarship is very strict this year.",
+     "options": [
+      "The criteria",
+      "for the scholarship",
+      "is",
+      "very strict this year"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "'Criteria' es plural; debe ser 'are'."
+    }
+   ]
+  },
+  {
+   "skill": 42,
+   "titulo": "Distinguir la persona de la cosa",
+   "explicacion": "Autoridad (persona) vs autorización (cosa).",
+   "ancla_html": "#habilidad-42-distinguir-la-persona-de-la-cosa",
+   "preguntas": [
+    {
+     "question": "She is an authorization in the field of biochemistry.",
+     "options": [
+      "She is",
+      "an authorization",
+      "in the field",
+      "of biochemistry"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Debe ser 'an authority' (persona experta), no 'authorization'."
+    }
+   ]
+  },
+  {
+   "skill": 43,
+   "titulo": "Distinguir pronombres sujeto y objeto",
+   "explicacion": "I/he/she/we/they como sujeto. Me/him/her/us/them como objeto.",
+   "ancla_html": "#habilidad-43-distinguir-pronombres-sujeto-y-objeto",
+   "preguntas": [
+    {
+     "question": "The gift was intended for you and I, but it never arrived.",
+     "options": [
+      "was",
+      "for",
+      "I",
+      "never"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Tras la preposición \"for\" va pronombre objeto: \"me\"."
+    }
+   ]
+  },
+  {
+   "skill": 44,
+   "titulo": "Distinguir adjetivos posesivos y pronombres posesivos",
+   "explicacion": "Adjetivos posesivos van con sustantivo. Pronombres posesivos van solos.",
+   "ancla_html": "#habilidad-44-distinguir-adjetivos-posesivos-y-pronombres-posesivos",
+   "preguntas": [
+    {
+     "question": "The students left theirs books in the library before the lecture began.",
+     "options": [
+      "theirs",
+      "in",
+      "before",
+      "began"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Antes de un sustantivo va \"their\"."
+    }
+   ]
+  },
+  {
+   "skill": 45,
+   "titulo": "Verificar la referencia del pronombre para concordancia",
+   "explicacion": "El pronombre debe concordar en número y género con el sustantivo.",
+   "ancla_html": "#habilidad-45-verificar-la-referencia-del-pronombre-para-concordancia",
+   "preguntas": [
+    {
+     "question": "The boys will cause trouble if you let him stay up late.",
+     "options": [
+      "The boys",
+      "will cause trouble",
+      "if you let him",
+      "stay up late"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El pronombre debe concordar con 'boys' (plural): 'them'."
+    }
+   ]
+  },
+  {
+   "skill": 46,
+   "titulo": "Usar correctamente adjetivos y adverbios básicos",
+   "explicacion": "Adjetivos describen sustantivos. Adverbios describen verbos.",
+   "ancla_html": "#habilidad-46-usar-correctamente-adjetivos-y-adverbios-basicos",
+   "preguntas": [
+    {
+     "question": "The child talked quick to her mother in the kitchen.",
+     "options": [
+      "The child",
+      "talked quick",
+      "to her mother",
+      "in the kitchen"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Debe ser el adverbio 'quickly' para modificar 'talked'."
+    }
+   ]
+  },
+  {
+   "skill": 47,
+   "titulo": "Usar adjetivos después de verbos de enlace",
+   "explicacion": "Después de be, look, seem, feel, taste, smell, become va un adjetivo.",
+   "ancla_html": "#habilidad-47-usar-adjetivos-despues-de-verbos-de-enlace",
+   "preguntas": [
+    {
+     "question": "The soup tastes deliciously after adding fresh herbs.",
+     "options": [
+      "The soup",
+      "tastes deliciously",
+      "after adding",
+      "fresh herbs"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "'Taste' es verbo de enlace; debe usarse el adjetivo 'delicious'."
+    }
+   ]
+  },
+  {
+   "skill": 48,
+   "titulo": "Posicionar correctamente adjetivos y adverbios",
+   "explicacion": "El adjetivo va antes del sustantivo.",
+   "ancla_html": "#habilidad-48-posicionar-correctamente-adjetivos-y-adverbios",
+   "preguntas": [
+    {
+     "question": "The information important is located on the first page of the manual.",
+     "options": [
+      "The information important",
+      "is located",
+      "on the first page",
+      "of the manual"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El adjetivo debe ir antes del sustantivo: 'the important information'."
+    }
+   ]
+  },
+  {
+   "skill": 49,
+   "titulo": "Reconocer adjetivos terminados en -ly",
+   "explicacion": "Palabras como friendly, lovely, weekly son adjetivos, no adverbios.",
+   "ancla_html": "#habilidad-49-reconocer-adjetivos-terminados-en-ly",
+   "preguntas": [
+    {
+     "question": "The manager turned in his week report on Tuesday morning.",
+     "options": [
+      "The manager",
+      "turned in",
+      "his week report",
+      "on Tuesday morning"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Debe ser el adjetivo 'weekly' (semanal)."
+    }
+   ]
+  },
+  {
+   "skill": 50,
+   "titulo": "Usar correctamente los adjetivos predicativos",
+   "explicacion": "Adjetivos como alike, alive, alone, afraid solo van después del verbo.",
+   "ancla_html": "#habilidad-50-usar-correctamente-los-adjetivos-predicativos",
+   "preguntas": [
+    {
+     "question": "The snake on the rock was still live when we found it in the morning.",
+     "options": [
+      "on",
+      "still",
+      "live",
+      "in"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Tras \"was\" va \"alive\"."
+    }
+   ]
+  },
+  {
+   "skill": 51,
+   "titulo": "Usar correctamente los adjetivos terminados en -ed e -ing",
+   "explicacion": "-ing significa activo. -ed significa pasivo.",
+   "ancla_html": "#habilidad-51-usar-correctamente-los-adjetivos-terminados-en-ed-e-ing",
+   "preguntas": [
+    {
+     "question": "The amusing children laughed loudly at the tricks of the clown.",
+     "options": [
+      "amusing",
+      "loudly",
+      "tricks",
+      "of"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Los niños sienten la diversión: \"amused\"."
+    }
+   ]
+  },
+  {
+   "skill": 52,
+   "titulo": "Usar correctamente a y an",
+   "explicacion": "'a' antes de sonido consonante, 'an' antes de sonido vocal.",
+   "ancla_html": "#habilidad-52-usar-correctamente-a-y-an",
+   "preguntas": [
+    {
+     "question": "She is a honest person who always tells the truth.",
+     "options": [
+      "She is",
+      "a honest person",
+      "who always tells",
+      "the truth"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "'Honest' comienza con sonido vocal (h muda); debe ser 'an'."
+    }
+   ]
+  },
+  {
+   "skill": 53,
+   "titulo": "Usar correctamente the",
+   "explicacion": "'The' se usa cuando el sustantivo es único o específico.",
+   "ancla_html": "#habilidad-53-usar-correctamente-the",
+   "preguntas": [
+    {
+     "question": "He sailed across a Pacific Ocean in a small boat last summer.",
+     "options": [
+      "sailed",
+      "across",
+      "a Pacific",
+      "last"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Hay un solo océano Pacífico: \"the Pacific\"."
+    }
+   ]
+  },
+  {
+   "skill": 56,
+   "titulo": "Reconocer preposiciones incorrectas",
+   "explicacion": "Algunas expresiones idiomáticas requieren preposiciones específicas.",
+   "ancla_html": "#habilidad-56-reconocer-preposiciones-incorrectas",
+   "preguntas": [
+    {
+     "question": "I knew I could count in you when things got difficult.",
+     "options": [
+      "I knew",
+      "I could count",
+      "in you",
+      "when things got difficult"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "La expresión es 'count on someone'."
+    }
+   ]
+  },
+  {
+   "skill": 57,
+   "titulo": "Reconocer cuándo se han omitido preposiciones",
+   "explicacion": "Algunos verbos requieren preposición obligatoria.",
+   "ancla_html": "#habilidad-57-reconocer-cuando-se-han-omitido-preposiciones",
+   "preguntas": [
+    {
+     "question": "Can you wait me after the game near the entrance?",
+     "options": [
+      "Can you",
+      "wait me",
+      "after the game",
+      "near the entrance"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "'Wait' requiere 'for': 'wait for me'."
+    }
+   ]
+  },
+  {
+   "skill": 58,
+   "titulo": "Distinguir make y do",
+   "explicacion": "'Make' = crear/construir. 'Do' = completar/realizar.",
+   "ancla_html": "#habilidad-58-distinguir-make-y-do",
+   "preguntas": [
+    {
+     "question": "She usually does a lot of mistakes when she writes in a hurry.",
+     "options": [
+      "does",
+      "a lot",
+      "when",
+      "in"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "La expresión es \"make mistakes\": \"makes\"."
+    }
+   ]
+  },
+  {
+   "skill": 59,
+   "titulo": "Distinguir like, alike, unlike y dislike",
+   "explicacion": "'Like' y 'unlike' son preposiciones. 'Alike' es adjetivo.",
+   "ancla_html": "#habilidad-59-distinguir-like-alike-unlike-y-dislike",
+   "preguntas": [
+    {
+     "question": "Alike Tom, John is very tall and plays basketball well.",
+     "options": [
+      "Alike Tom",
+      "John is",
+      "very tall",
+      "and plays basketball well"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "'Alike' es adjetivo; debe ser la preposición 'Unlike' o 'Like'."
+    }
+   ]
+  },
+  {
+   "skill": 60,
+   "titulo": "Distinguir other, another y others",
+   "explicacion": "'Another' = singular indefinido. 'Other' = adjetivo. 'Others' = pronombre plural.",
+   "ancla_html": "#habilidad-60-distinguir-other-another-y-others",
+   "preguntas": [
+    {
+     "question": "This book is not very useful, so can you show me other one?",
+     "options": [
+      "very",
+      "so",
+      "show",
+      "other"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Singular e indefinido: \"another one\"."
+    }
+   ]
+  }
+ ]
+}

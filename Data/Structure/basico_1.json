@@ -1,0 +1,194 @@
+{
+ "_instrucciones": {
+  "seccion": "structure_exam",
+  "titulo": "Structure (Multiple Choice) — TOEFL ITP (Examen)",
+  "descripcion": "Cada pregunta es una oración incompleta. El estudiante debe elegir la opción correcta para completarla. Todas las preguntas tienen 4 opciones (A, B, C, D).",
+  "dificultad_objetivo": "TOEFL ITP — nivel intermedio-avanzado (B1-B2 del MCER).",
+  "reglas_de_generacion": [
+   "Cada oración debe tener entre 8 y 20 palabras, con estructura académica natural.",
+   "Cada pregunta debe tener EXACTAMENTE 4 opciones de respuesta.",
+   "Exactamente UNA opción es correcta.",
+   "Las opciones incorrectas deben ser plausibles pero gramaticalmente incorrectas en el contexto.",
+   "Distribuir la letra correcta entre A, B, C y D de forma equilibrada.",
+   "Los temas gramaticales pueden incluir: concordancia, tiempos verbales, preposiciones, artículos, comparativos, paralelismo, modales, condicionales, inversión, etc."
+  ],
+  "formato_de_cada_pregunta": {
+   "id": "entero, empezando en 1",
+   "question": "oración con espacio en blanco (______)",
+   "options": [
+    "A. ...",
+    "B. ...",
+    "C. ...",
+    "D. ..."
+   ],
+   "answer": "'A' | 'B' | 'C' | 'D'"
+  }
+ },
+ "questions": [
+  {
+   "id": 1,
+   "question": "______ the heavy rain, the ceremony continued as planned.",
+   "options": [
+    "A. Although",
+    "B. Despite",
+    "C. Because",
+    "D. Since"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 2,
+   "question": "The manager demanded that every employee ______ the new safety protocols.",
+   "options": [
+    "A. follows",
+    "B. follow",
+    "C. followed",
+    "D. following"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 3,
+   "question": "Not until the results were announced ______ how well she had performed.",
+   "options": [
+    "A. she realized",
+    "B. did she realize",
+    "C. realized she",
+    "D. she did realize"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 4,
+   "question": "The company's revenues have grown ______ 30% over the last quarter.",
+   "options": [
+    "A. by",
+    "B. with",
+    "C. for",
+    "D. at"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 5,
+   "question": "______ of the two proposals was acceptable to the board.",
+   "options": [
+    "A. Both",
+    "B. Neither",
+    "C. All",
+    "D. Several"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 6,
+   "question": "She is one of the few authors who ______ in that genre.",
+   "options": [
+    "A. writes",
+    "B. write",
+    "C. writing",
+    "D. has written"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 7,
+   "question": "The experiment was far ______ than we had anticipated.",
+   "options": [
+    "A. more complex",
+    "B. most complex",
+    "C. complexer",
+    "D. the more complex"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 8,
+   "question": "It is essential that each participant ______ the consent form before the trial.",
+   "options": [
+    "A. signs",
+    "B. sign",
+    "C. signed",
+    "D. will sign"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 9,
+   "question": "The professor asked the students where ______ the final exam would be held.",
+   "options": [
+    "A. did they think",
+    "B. they thought",
+    "C. they did think",
+    "D. thought they"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 10,
+   "question": "______ the noise, the baby remained fast asleep.",
+   "options": [
+    "A. Because of",
+    "B. Despite",
+    "C. Although",
+    "D. In spite"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 11,
+   "question": "The project must be finished ______ the end of the month.",
+   "options": [
+    "A. until",
+    "B. by",
+    "C. to",
+    "D. in"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 12,
+   "question": "He has been studying Spanish ______ he was ten years old.",
+   "options": [
+    "A. for",
+    "B. since",
+    "C. from",
+    "D. during"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 13,
+   "question": "______ of the candidates has the necessary qualifications.",
+   "options": [
+    "A. Both",
+    "B. Neither",
+    "C. All",
+    "D. Several"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": 14,
+   "question": "If she ______ more time, she would have completed the report.",
+   "options": [
+    "A. had had",
+    "B. has",
+    "C. would have",
+    "D. had"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": 15,
+   "question": "The city has expanded rapidly, ______ has led to increased traffic congestion.",
+   "options": [
+    "A. which",
+    "B. that",
+    "C. what",
+    "D. it"
+   ],
+   "answer": "A"
+  }
+ ]
+}

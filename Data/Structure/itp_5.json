@@ -1,0 +1,199 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "skill": 1,
+   "question": "___ the largest organ of the human body.",
+   "options": [
+    "A. The skin, which is",
+    "B. That the skin is",
+    "C. The skin is",
+    "D. The skin"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "Faltan sujeto y verbo: \"The skin is\"."
+  },
+  {
+   "id": 2,
+   "skill": 4,
+   "question": "The scientist ___ the volcano was forced to leave the island when it began to erupt.",
+   "options": [
+    "A. studied",
+    "B. studying",
+    "C. she studied",
+    "D. was studying"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "El verbo principal es \"was forced\"; \"studying\" describe a \"scientist\"."
+  },
+  {
+   "id": 3,
+   "skill": 6,
+   "question": "Penguins cannot fly, ___ they are excellent swimmers.",
+   "options": [
+    "A. despite",
+    "B. or",
+    "C. because of",
+    "D. but"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Contraste entre dos cláusulas: \"but\"."
+  },
+  {
+   "id": 4,
+   "skill": 3,
+   "question": "___, Emily Dickinson published only a handful of poems during her lifetime.",
+   "options": [
+    "A. A very private person",
+    "B. Was a very private person",
+    "C. She was a very private person",
+    "D. A very private person was"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Antes del sujeto va una aposición, sin verbo."
+  },
+  {
+   "id": 5,
+   "skill": 8,
+   "question": "___ gold is a metal, it is soft enough to be shaped by hand.",
+   "options": [
+    "A. In spite of",
+    "B. Although",
+    "C. Nevertheless",
+    "D. But"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"Although\" introduce la cláusula de contraste; \"in spite of\" pide un sustantivo."
+  },
+  {
+   "id": 6,
+   "skill": 2,
+   "question": "In the first half of the nineteenth century, ___ linked the farms of the Midwest with the cities of the East.",
+   "options": [
+    "A. by canals",
+    "B. when canals",
+    "C. canals",
+    "D. canals that"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Half\" y \"century\" son objetos de preposición. Falta el sujeto de \"linked\"."
+  },
+  {
+   "id": 7,
+   "skill": 15,
+   "question": "Biologists still do not know exactly how ___ their way across the open ocean.",
+   "options": [
+    "A. sea turtles finding",
+    "B. find sea turtles",
+    "C. do sea turtles find",
+    "D. sea turtles find"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "Pregunta indirecta: orden sujeto + verbo."
+  },
+  {
+   "id": 8,
+   "skill": 12,
+   "question": "Plants ___ in the desert often have long roots or thick, waxy leaves.",
+   "options": [
+    "A. grow",
+    "B. they grow",
+    "C. that grow",
+    "D. which growing"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"That\" conecta y es sujeto de \"grow\". El verbo principal es \"have\"."
+  },
+  {
+   "id": 9,
+   "skill": 9,
+   "question": "___ the continents were once joined together is supported by evidence from fossils.",
+   "options": [
+    "A. That",
+    "B. It is that",
+    "C. There",
+    "D. Because of"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "La cláusula \"That the continents were once joined\" es el sujeto de \"is supported\"."
+  },
+  {
+   "id": 10,
+   "skill": 14,
+   "question": "When ___ under a microscope, a snowflake reveals a complex pattern of crystals.",
+   "options": [
+    "A. is viewed",
+    "B. viewed",
+    "C. viewing it",
+    "D. it viewed"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "Reducción de \"when it is viewed\": sin sujeto ni \"be\"."
+  },
+  {
+   "id": 11,
+   "skill": 19,
+   "question": "Sound travels through water more rapidly than ___ through air.",
+   "options": [
+    "A. traveling it",
+    "B. it does",
+    "C. it is",
+    "D. does"
+   ],
+   "answer": "B",
+   "explicacion_respuesta": "\"It does\" reemplaza a \"sound travels\"; hacen falta sujeto y verbo."
+  },
+  {
+   "id": 12,
+   "skill": 11,
+   "question": "The composer ___ the festival is named was born in this village in 1756.",
+   "options": [
+    "A. which",
+    "B. for who",
+    "C. for whom",
+    "D. whom"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"Named for\" alguien: la preposición va delante de \"whom\"."
+  },
+  {
+   "id": 13,
+   "skill": 17,
+   "question": "Seldom ___ in the northern part of the state after the middle of April.",
+   "options": [
+    "A. snow does fall",
+    "B. falls snow",
+    "C. snow falls",
+    "D. does snow fall"
+   ],
+   "answer": "D",
+   "explicacion_respuesta": "\"Seldom\" al inicio exige inversión con auxiliar."
+  },
+  {
+   "id": 14,
+   "skill": 13,
+   "question": "The theory of continental drift, first ___ in 1912, was not widely accepted until the 1960s.",
+   "options": [
+    "A. proposed",
+    "B. was proposed",
+    "C. it was proposed",
+    "D. proposing"
+   ],
+   "answer": "A",
+   "explicacion_respuesta": "Reducción de \"which was first proposed\"."
+  },
+  {
+   "id": 15,
+   "skill": 16,
+   "question": "So fragile ___ that they can be displayed only in dim light.",
+   "options": [
+    "A. the ancient textiles",
+    "B. the ancient textiles are",
+    "C. are the ancient textiles",
+    "D. they are ancient textiles"
+   ],
+   "answer": "C",
+   "explicacion_respuesta": "\"So\" + adjetivo al inicio provoca inversión: verbo + sujeto."
+  }
+ ]
+}

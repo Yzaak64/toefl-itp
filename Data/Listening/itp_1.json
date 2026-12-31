@@ -1,0 +1,1112 @@
+{
+ "_config": {
+  "standard_pause_ms": 12000
+ },
+ "questions": [
+  {
+   "id": 1,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. She needs new glasses.",
+    "B. She missed the lecture.",
+    "C. She opened the door for the lecturer.",
+    "D. The lecture bored her."
+   ],
+   "answer": "D",
+   "traps": [
+    "literal",
+    "detalle",
+    "sonido",
+    ""
+   ],
+   "skill": 2,
+   "guion": "M: Did you enjoy the lecture this morning?\nF: It was so dull that I could barely keep my eyes open.",
+   "explicacion_respuesta": "\"Dull\" y \"barely keep my eyes open\" se reformulan como \"bored her\".",
+   "start": 15032,
+   "end": 34120
+  },
+  {
+   "id": 2,
+   "question": "What does the man say about Professor Allen?",
+   "options": [
+    "A. He is waiting for the train.",
+    "B. He has not finished marking the papers.",
+    "C. He has already given the papers back.",
+    "D. He bought a new newspaper."
+   ],
+   "answer": "B",
+   "traps": [
+    "sonido",
+    "",
+    "negacion",
+    "sonido"
+   ],
+   "skill": 3,
+   "guion": "F: Has Professor Allen returned the papers yet?\nM: No, he's still grading them.",
+   "explicacion_respuesta": "\"Grading\" suena a otras palabras, pero significa \"marking\" (calificar).",
+   "start": 34120,
+   "end": 53187
+  },
+  {
+   "id": 3,
+   "question": "What does the man say about Diane?",
+   "options": [
+    "A. She posted a notice in the office.",
+    "B. She works at the post office.",
+    "C. She went to mail something.",
+    "D. She dropped a package on the floor."
+   ],
+   "answer": "C",
+   "traps": [
+    "sonido",
+    "detalle",
+    "",
+    "literal"
+   ],
+   "skill": 2,
+   "guion": "F: Do you know where Diane went?\nM: She had to drop off a package at the post office.",
+   "explicacion_respuesta": "\"Drop off a package at the post office\" = ir a enviar algo. \"Dropped\" repite la palabra con otro sentido.",
+   "start": 53187,
+   "end": 72339
+  },
+  {
+   "id": 4,
+   "question": "Who is the woman most likely to be?",
+   "options": [
+    "A. A gas station attendant",
+    "B. A waitress",
+    "C. A pharmacist",
+    "D. A film director"
+   ],
+   "answer": "C",
+   "traps": [
+    "literal",
+    "detalle",
+    "",
+    "sonido"
+   ],
+   "skill": 4,
+   "guion": "M: I'd like to have this prescription filled, please.\nF: Certainly. It will be ready in about fifteen minutes.",
+   "explicacion_respuesta": "\"Prescription filled\" (surtir una receta) indica una farmacia.",
+   "start": 72339,
+   "end": 92365
+  },
+  {
+   "id": 5,
+   "question": "Where does this conversation probably take place?",
+   "options": [
+    "A. In a bookstore",
+    "B. In a library",
+    "C. In a courtroom",
+    "D. In a bank"
+   ],
+   "answer": "B",
+   "traps": [
+    "detalle",
+    "",
+    "literal",
+    "detalle"
+   ],
+   "skill": 4,
+   "guion": "F: I want to return these books, and I'm afraid they're two weeks late.\nM: That'll be a fine of three dollars.",
+   "explicacion_respuesta": "Devolver libros con retraso y pagar una multa (\"fine\"): biblioteca.",
+   "start": 92365,
+   "end": 112883
+  },
+  {
+   "id": 6,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. Peter told the doctor to rest.",
+    "B. Peter is resting before the game.",
+    "C. Peter's uncle is a doctor.",
+    "D. The doctor gave Peter some advice."
+   ],
+   "answer": "D",
+   "traps": [
+    "pasiva",
+    "detalle",
+    "sonido",
+    ""
+   ],
+   "skill": 5,
+   "guion": "M: Why isn't Peter playing in the game tonight?\nF: He was told by the doctor to rest his ankle.",
+   "explicacion_respuesta": "En la pasiva, el que habla es el doctor (\"by the doctor\"), no Peter.",
+   "start": 112883,
+   "end": 132120
+  },
+  {
+   "id": 7,
+   "question": "What does the man mean?",
+   "options": [
+    "A. New computers have been installed.",
+    "B. The lab will be closed this weekend.",
+    "C. The machines replaced the lab workers.",
+    "D. He placed the old machines in the lab."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "detalle",
+    "pasiva",
+    "sonido"
+   ],
+   "skill": 5,
+   "guion": "F: The computer lab looks different.\nM: Yes, the old machines were replaced over the weekend.",
+   "explicacion_respuesta": "\"Were replaced\": alguien cambió las máquinas viejas por nuevas.",
+   "start": 132120,
+   "end": 150952
+  },
+  {
+   "id": 8,
+   "question": "What does the woman say?",
+   "options": [
+    "A. Carol's sister wrote the article.",
+    "B. Carol's sister took the photographs.",
+    "C. Carol wrote to her sister.",
+    "D. Carol wrote the article."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "quien",
+    "quien",
+    "negacion"
+   ],
+   "skill": 6,
+   "guion": "M: Was it Carol who wrote the article?\nF: No, Carol took the photographs. Her sister did the writing.",
+   "explicacion_respuesta": "Hay dos personas y dos acciones: Carol, fotos; su hermana, texto.",
+   "start": 150952,
+   "end": 170381
+  },
+  {
+   "id": 9,
+   "question": "What does the man mean?",
+   "options": [
+    "A. The restaurant had no food.",
+    "B. The food was fairly good.",
+    "C. The food was very bad.",
+    "D. He did not eat at all."
+   ],
+   "answer": "B",
+   "traps": [
+    "negacion",
+    "",
+    "negacion",
+    "negacion"
+   ],
+   "skill": 7,
+   "guion": "F: How was the restaurant?\nM: The food wasn't bad at all.",
+   "explicacion_respuesta": "\"Not bad at all\" = negación + palabra negativa: bastante bueno.",
+   "start": 170381,
+   "end": 187848
+  },
+  {
+   "id": 10,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. Everyone in her department was on time.",
+    "B. The department showed a film.",
+    "C. No one from her department attended.",
+    "D. She was shown the way to the meeting."
+   ],
+   "answer": "C",
+   "traps": [
+    "negacion",
+    "sonido",
+    "",
+    "sonido"
+   ],
+   "skill": 7,
+   "guion": "M: Did many people come to the meeting?\nF: Nobody from our department showed up.",
+   "explicacion_respuesta": "\"Nobody... showed up\" = nadie asistió. \"Shown\" y \"showed\" repiten el sonido con otro sentido.",
+   "start": 187848,
+   "end": 205891
+  },
+  {
+   "id": 11,
+   "question": "What does the man mean?",
+   "options": [
+    "A. He dislikes the committee.",
+    "B. The plan will probably be rejected.",
+    "C. He does not like the plan.",
+    "D. The plan may well be approved."
+   ],
+   "answer": "D",
+   "traps": [
+    "sonido",
+    "negacion",
+    "sonido",
+    ""
+   ],
+   "skill": 8,
+   "guion": "F: Do you think the committee will approve the plan?\nM: It's not unlikely.",
+   "explicacion_respuesta": "\"Not\" + \"unlikely\" = doble negación: es bastante probable.",
+   "start": 205891,
+   "end": 223571
+  },
+  {
+   "id": 12,
+   "question": "What do the speakers have in common?",
+   "options": [
+    "A. Neither one applied for the job.",
+    "B. Both turned the job down.",
+    "C. Neither one was upset about losing the job.",
+    "D. Both of them were given the job."
+   ],
+   "answer": "C",
+   "traps": [
+    "negacion",
+    "modismo",
+    "",
+    "negacion"
+   ],
+   "skill": 8,
+   "guion": "M: I didn't get the job, but I wasn't disappointed.\nF: Neither was I when they turned me down last year.",
+   "explicacion_respuesta": "\"Neither was I\" + \"wasn't disappointed\": ninguno se decepcionó. \"They turned me down\" = la rechazaron a ella.",
+   "start": 223571,
+   "end": 244088
+  },
+  {
+   "id": 13,
+   "question": "What does the man mean?",
+   "options": [
+    "A. He had plenty of time at the end.",
+    "B. He had almost no time for the final questions.",
+    "C. He looked at the questions for two hours.",
+    "D. The last two questions were hard."
+   ],
+   "answer": "B",
+   "traps": [
+    "negacion",
+    "",
+    "detalle",
+    "sonido"
+   ],
+   "skill": 9,
+   "guion": "F: Did you finish the exam?\nM: I hardly had time to look at the last two questions.",
+   "explicacion_respuesta": "\"Hardly\" = casi nada; no es \"hard\" (difícil).",
+   "start": 244088,
+   "end": 262579
+  },
+  {
+   "id": 14,
+   "question": "What does the woman say about her brother?",
+   "options": [
+    "A. He does not write often.",
+    "B. He never calls her.",
+    "C. He writes better than he speaks.",
+    "D. He sells telephones."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "negacion",
+    "detalle",
+    "sonido"
+   ],
+   "skill": 9,
+   "guion": "M: Does your brother ever write to you?\nF: He seldom does. He'd rather call.",
+   "explicacion_respuesta": "\"Seldom\" es casi negativo: casi nunca escribe.",
+   "start": 262579,
+   "end": 281133
+  },
+  {
+   "id": 15,
+   "question": "What does the man mean?",
+   "options": [
+    "A. The exam was extremely easy.",
+    "B. The exam was not easy.",
+    "C. He wishes the exam had been easier.",
+    "D. He could not take the exam."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "negacion",
+    "negacion",
+    "negacion"
+   ],
+   "skill": 10,
+   "guion": "F: What did you think of the final exam?\nM: It couldn't have been easier.",
+   "explicacion_respuesta": "Negación + comparativo = superlativo: facilísimo.",
+   "start": 281133,
+   "end": 298941
+  },
+  {
+   "id": 16,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. Others explain things more clearly.",
+    "B. No one understands Dr. Reed.",
+    "C. Dr. Reed does not explain anything.",
+    "D. Dr. Reed explains things very well."
+   ],
+   "answer": "D",
+   "traps": [
+    "negacion",
+    "negacion",
+    "negacion",
+    ""
+   ],
+   "skill": 10,
+   "guion": "M: Is Dr. Reed a good teacher?\nF: No one explains things more clearly than she does.",
+   "explicacion_respuesta": "\"No one... more clearly than she does\" = ella es la que mejor explica.",
+   "start": 298941,
+   "end": 317517
+  },
+  {
+   "id": 17,
+   "question": "What does the man mean?",
+   "options": [
+    "A. He did not hear the woman.",
+    "B. He wants the woman to repeat what she said.",
+    "C. He agrees with the woman.",
+    "D. He will do the assignment again."
+   ],
+   "answer": "C",
+   "traps": [
+    "modismo",
+    "literal",
+    "",
+    "literal"
+   ],
+   "skill": 11,
+   "guion": "F: This assignment is taking forever.\nM: You can say that again!",
+   "explicacion_respuesta": "\"You can say that again!\" expresa acuerdo total, no una petición de repetir.",
+   "start": 317517,
+   "end": 335133
+  },
+  {
+   "id": 18,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. She has not seen the schedule.",
+    "B. She agrees that the schedule is unfair.",
+    "C. She does not go to the fair.",
+    "D. She thinks the schedule is fair."
+   ],
+   "answer": "B",
+   "traps": [
+    "detalle",
+    "",
+    "sonido",
+    "negacion"
+   ],
+   "skill": 11,
+   "guion": "M: I don't think the new schedule is fair.\nF: Neither do I.",
+   "explicacion_respuesta": "\"Neither do I\" = acuerdo con una frase negativa.",
+   "start": 335133,
+   "end": 352707
+  },
+  {
+   "id": 19,
+   "question": "What does the man suggest?",
+   "options": [
+    "A. That the woman study in the library",
+    "B. That the woman explain why she is not studying",
+    "C. That the woman stop trying",
+    "D. That the woman move to the third floor of the dormitory"
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "literal",
+    "negacion",
+    "quien"
+   ],
+   "skill": 12,
+   "guion": "F: I can never find a quiet place to study in the dormitory.\nM: Why not try the third floor of the library?",
+   "explicacion_respuesta": "\"Why not...?\" es una sugerencia, no una pregunta sobre la causa.",
+   "start": 352707,
+   "end": 372541
+  },
+  {
+   "id": 20,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. The bookstore closes later than nine.",
+    "B. The bookstore is far away.",
+    "C. She does not know the man.",
+    "D. She thinks so, but she is not certain."
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "sonido",
+    "negacion",
+    ""
+   ],
+   "skill": 12,
+   "guion": "M: The bookstore closes at nine, doesn't it?\nF: As far as I know.",
+   "explicacion_respuesta": "\"As far as I know\" indica incertidumbre; no habla de distancia.",
+   "start": 372541,
+   "end": 390093
+  },
+  {
+   "id": 21,
+   "question": "What had the man assumed about the woman?",
+   "options": [
+    "A. That she could not swim",
+    "B. That she was a good swimmer",
+    "C. That she taught swimming",
+    "D. That she had no free time"
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "sorpresa",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 13,
+   "guion": "F: I just got back from my swimming lesson.\nM: So you do know how to swim!",
+   "explicacion_respuesta": "El énfasis \"you DO know\" expresa sorpresa: él creía lo contrario.",
+   "start": 390093,
+   "end": 409117
+  },
+  {
+   "id": 22,
+   "question": "What had the woman thought?",
+   "options": [
+    "A. That Lisa would be at the party",
+    "B. That Lisa lived near the man",
+    "C. That Lisa was still in Chicago",
+    "D. That Lisa had never been to Chicago"
+   ],
+   "answer": "C",
+   "traps": [
+    "sorpresa",
+    "detalle",
+    "",
+    "negacion"
+   ],
+   "skill": 13,
+   "guion": "M: I'll be at the party with Lisa tonight.\nF: Then she is back from Chicago!",
+   "explicacion_respuesta": "\"She IS back!\" con énfasis: pensaba que no había regresado.",
+   "start": 409117,
+   "end": 427075
+  },
+  {
+   "id": 23,
+   "question": "What does the man imply?",
+   "options": [
+    "A. He worked last weekend.",
+    "B. He wishes to work in the mountains.",
+    "C. He does not have to work this weekend.",
+    "D. He has to work this weekend."
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "condicion",
+    "condicion",
+    ""
+   ],
+   "skill": 14,
+   "guion": "F: Are you coming to the mountains with us?\nM: I wish I didn't have to work this weekend.",
+   "explicacion_respuesta": "Un deseo negativo implica una realidad afirmativa: sí tiene que trabajar.",
+   "start": 427075,
+   "end": 445480
+  },
+  {
+   "id": 24,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. She did not go to the concert.",
+    "B. She arrived late.",
+    "C. She lost her watch.",
+    "D. She got there on time."
+   ],
+   "answer": "B",
+   "traps": [
+    "negacion",
+    "",
+    "detalle",
+    "condicion"
+   ],
+   "skill": 14,
+   "guion": "M: How was the concert?\nF: I wish I had gotten there on time.",
+   "explicacion_respuesta": "\"I wish I had gotten there on time\" (pasado perfecto) = no llegó a tiempo.",
+   "start": 445480,
+   "end": 463117
+  },
+  {
+   "id": 25,
+   "question": "What does the man imply?",
+   "options": [
+    "A. The woman took the bus.",
+    "B. The woman arrived on time.",
+    "C. The bus was late too.",
+    "D. The woman did not take the bus."
+   ],
+   "answer": "D",
+   "traps": [
+    "condicion",
+    "condicion",
+    "detalle",
+    ""
+   ],
+   "skill": 15,
+   "guion": "F: The train was an hour late, and I missed the interview.\nM: If you had taken the bus, you would have been there on time.",
+   "explicacion_respuesta": "Condición irreal en pasado: lo contrario es cierto, no tomó el autobús.",
+   "start": 463117,
+   "end": 483016
+  },
+  {
+   "id": 26,
+   "question": "What does the woman say about Mark?",
+   "options": [
+    "A. He failed chemistry.",
+    "B. He had a hard time finding the class.",
+    "C. He studied very hard.",
+    "D. He passed chemistry."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "sonido",
+    "condicion",
+    "condicion"
+   ],
+   "skill": 15,
+   "guion": "M: Did Mark pass chemistry?\nF: Had he studied a little harder, he would have.",
+   "explicacion_respuesta": "\"Had he studied\" = \"If he had studied\": no estudió lo suficiente y no aprobó.",
+   "start": 483016,
+   "end": 501507
+  },
+  {
+   "id": 27,
+   "question": "What does the man mean?",
+   "options": [
+    "A. The picnic was canceled.",
+    "B. They turned off the telephone.",
+    "C. Someone called about the picnic.",
+    "D. The picnic will be held on Sunday."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "sonido",
+    "modismo",
+    "detalle"
+   ],
+   "skill": 16,
+   "guion": "F: Is the picnic still on for Saturday?\nM: No, they had to call it off because of the weather.",
+   "explicacion_respuesta": "\"Call off\" = cancelar. No tiene que ver con llamar por teléfono.",
+   "start": 501507,
+   "end": 520488
+  },
+  {
+   "id": 28,
+   "question": "What does the woman mean?",
+   "options": [
+    "A. She is getting over an illness.",
+    "B. She is feeling cold because of the weather.",
+    "C. She is getting sick.",
+    "D. She just came down the stairs."
+   ],
+   "answer": "C",
+   "traps": [
+    "modismo",
+    "literal",
+    "",
+    "modismo"
+   ],
+   "skill": 16,
+   "guion": "M: You look tired.\nF: I am. I'm coming down with a cold.",
+   "explicacion_respuesta": "\"Come down with\" = enfermarse. \"Get over\" es lo contrario: recuperarse.",
+   "start": 520488,
+   "end": 537805
+  },
+  {
+   "id": 29,
+   "question": "What does the man mean?",
+   "options": [
+    "A. He ate something before the test.",
+    "B. He took a break during the test.",
+    "C. The test was very easy.",
+    "D. He has to take the test again."
+   ],
+   "answer": "C",
+   "traps": [
+    "literal",
+    "modismo",
+    "",
+    "detalle"
+   ],
+   "skill": 17,
+   "guion": "F: How did you do on the driving test?\nM: It was a piece of cake.",
+   "explicacion_respuesta": "\"A piece of cake\" = muy fácil. Una opción que habla de comida es la trampa literal.",
+   "start": 537805,
+   "end": 555229
+  },
+  {
+   "id": 30,
+   "question": "What does the woman suggest?",
+   "options": [
+    "A. That the man get some sleep",
+    "B. That the man say nothing about it",
+    "C. That the man look for Ann's dog",
+    "D. That the man tell Ann a lie"
+   ],
+   "answer": "B",
+   "traps": [
+    "literal",
+    "",
+    "literal",
+    "sonido"
+   ],
+   "skill": 17,
+   "guion": "M: Do you think I should tell Ann that I lost her notes?\nF: I'd let sleeping dogs lie if I were you.",
+   "explicacion_respuesta": "\"Let sleeping dogs lie\" = no remover el asunto. \"Lie\" y \"sleeping\" son trampas de sonido.",
+   "start": 555229,
+   "end": 574936
+  },
+  {
+   "id": 31,
+   "question": "What is Tom's main problem?",
+   "options": [
+    "A. He has lost his history notes.",
+    "B. He is not interested in history.",
+    "C. He cannot find the library.",
+    "D. He has not chosen a topic for his paper."
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "detalle",
+    "detalle",
+    ""
+   ],
+   "skill": 20,
+   "guion": "F: Hi, Tom. You look worried. Is something wrong?\nM: It's my history paper. It's due on Friday, and I haven't even chosen a topic.\nF: Friday? That's only three days away. What's the paper supposed to be about?\nM: Anything connected with the American West in the nineteenth century. That's the trouble. It's too broad.\nF: Well, why don't you write about something small? Last year I wrote about the food that people carried on the Oregon Trail.\nM: Really? Did you find enough information?\nF: More than enough. The library has a special collection of diaries on the fourth floor. The travelers wrote down everything: how much flour they bought, what they cooked, even what they threw away when the wagons were too heavy.\nM: Can I check the diaries out?\nF: No, they're too fragile. You have to read them there. But the librarian made copies of some pages for me.\nM: That sounds perfect. I could compare what two families took with them.\nF: Good idea. But you'd better go this afternoon. The collection closes at five, and it isn't open on Thursdays.\nM: Then I'll skip lunch and go right now. Thanks, Susan. You've saved my life!",
+   "explicacion_respuesta": "El tema aparece en la primera intervención de Tom: \"I haven't even chosen a topic\".",
+   "start": 662255,
+   "end": 675833,
+   "context_start": 584272
+  },
+  {
+   "id": 32,
+   "question": "What did Susan write about last year?",
+   "options": [
+    "A. How wagons were built",
+    "B. What travelers ate on the Oregon Trail",
+    "C. How to write a diary",
+    "D. The history of the library"
+   ],
+   "answer": "B",
+   "traps": [
+    "detalle",
+    "",
+    "sonido",
+    "detalle"
+   ],
+   "skill": 22,
+   "guion": "F: Hi, Tom. You look worried. Is something wrong?\nM: It's my history paper. It's due on Friday, and I haven't even chosen a topic.\nF: Friday? That's only three days away. What's the paper supposed to be about?\nM: Anything connected with the American West in the nineteenth century. That's the trouble. It's too broad.\nF: Well, why don't you write about something small? Last year I wrote about the food that people carried on the Oregon Trail.\nM: Really? Did you find enough information?\nF: More than enough. The library has a special collection of diaries on the fourth floor. The travelers wrote down everything: how much flour they bought, what they cooked, even what they threw away when the wagons were too heavy.\nM: Can I check the diaries out?\nF: No, they're too fragile. You have to read them there. But the librarian made copies of some pages for me.\nM: That sounds perfect. I could compare what two families took with them.\nF: Good idea. But you'd better go this afternoon. The collection closes at five, and it isn't open on Thursdays.\nM: Then I'll skip lunch and go right now. Thanks, Susan. You've saved my life!",
+   "explicacion_respuesta": "\"The food that people carried on the Oregon Trail\" = lo que comían los viajeros.",
+   "start": 675833,
+   "end": 689711
+  },
+  {
+   "id": 33,
+   "question": "What does Susan say about the diaries?",
+   "options": [
+    "A. They are too heavy to carry.",
+    "B. They were written by historians.",
+    "C. They are for sale on the fourth floor.",
+    "D. They may not be taken out of the library."
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "quien",
+    "detalle",
+    ""
+   ],
+   "skill": 22,
+   "guion": "F: Hi, Tom. You look worried. Is something wrong?\nM: It's my history paper. It's due on Friday, and I haven't even chosen a topic.\nF: Friday? That's only three days away. What's the paper supposed to be about?\nM: Anything connected with the American West in the nineteenth century. That's the trouble. It's too broad.\nF: Well, why don't you write about something small? Last year I wrote about the food that people carried on the Oregon Trail.\nM: Really? Did you find enough information?\nF: More than enough. The library has a special collection of diaries on the fourth floor. The travelers wrote down everything: how much flour they bought, what they cooked, even what they threw away when the wagons were too heavy.\nM: Can I check the diaries out?\nF: No, they're too fragile. You have to read them there. But the librarian made copies of some pages for me.\nM: That sounds perfect. I could compare what two families took with them.\nF: Good idea. But you'd better go this afternoon. The collection closes at five, and it isn't open on Thursdays.\nM: Then I'll skip lunch and go right now. Thanks, Susan. You've saved my life!",
+   "explicacion_respuesta": "\"No, they're too fragile. You have to read them there.\" Lo pesado eran los carros.",
+   "start": 689711,
+   "end": 703652
+  },
+  {
+   "id": 34,
+   "question": "What will Tom probably do next?",
+   "options": [
+    "A. Go to his history class",
+    "B. Write to two families",
+    "C. Eat lunch with Susan",
+    "D. Go to the library"
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "detalle",
+    "detalle",
+    ""
+   ],
+   "skill": 21,
+   "guion": "F: Hi, Tom. You look worried. Is something wrong?\nM: It's my history paper. It's due on Friday, and I haven't even chosen a topic.\nF: Friday? That's only three days away. What's the paper supposed to be about?\nM: Anything connected with the American West in the nineteenth century. That's the trouble. It's too broad.\nF: Well, why don't you write about something small? Last year I wrote about the food that people carried on the Oregon Trail.\nM: Really? Did you find enough information?\nF: More than enough. The library has a special collection of diaries on the fourth floor. The travelers wrote down everything: how much flour they bought, what they cooked, even what they threw away when the wagons were too heavy.\nM: Can I check the diaries out?\nF: No, they're too fragile. You have to read them there. But the librarian made copies of some pages for me.\nM: That sounds perfect. I could compare what two families took with them.\nF: Good idea. But you'd better go this afternoon. The collection closes at five, and it isn't open on Thursdays.\nM: Then I'll skip lunch and go right now. Thanks, Susan. You've saved my life!",
+   "explicacion_respuesta": "\"I'll skip lunch and go right now\": irá a la biblioteca ahora mismo.",
+   "start": 703652,
+   "end": 717380
+  },
+  {
+   "id": 35,
+   "question": "What is the main purpose of the woman's telephone call?",
+   "options": [
+    "A. To advertise a room",
+    "B. To complain about her roommate",
+    "C. To ask about an apartment",
+    "D. To register for the fall semester"
+   ],
+   "answer": "C",
+   "traps": [
+    "quien",
+    "detalle",
+    "",
+    "detalle"
+   ],
+   "skill": 20,
+   "guion": "M: Good morning, University Housing Office. May I help you?\nF: Yes, I'm calling about the apartment on Maple Street that you advertised on the bulletin board. Is it still available?\nM: Let me see. The one with two bedrooms? Yes, it is. The present tenants are leaving at the end of August.\nF: Oh, dear. My roommate and I were hoping to move in on the fifteenth. Our summer lease runs out then.\nM: I'm afraid that won't be possible. But the university lets students stay in the dormitories for a small fee until the fall semester begins. You could stay there for two weeks.\nF: That might work. How much is the rent?\nM: Six hundred dollars a month, and that includes heat and water, but not electricity.\nF: That's a little less than we're paying now. Is it far from campus?\nM: About a fifteen-minute walk, and there's a bus that stops at the corner.\nF: Could we see it today?\nM: I can show it to you at four o'clock. You'll need to bring your student identification cards.\nF: Fine. My roommate has a laboratory class until three thirty, so four is just right.",
+   "explicacion_respuesta": "Lo dice en su primera intervención: \"I'm calling about the apartment on Maple Street\".",
+   "start": 785546,
+   "end": 800213,
+   "context_start": 717380
+  },
+  {
+   "id": 36,
+   "question": "Why can the woman not move in on the fifteenth?",
+   "options": [
+    "A. The office is closed in August.",
+    "B. Other people will still be living there.",
+    "C. She will be out of town.",
+    "D. The apartment is being painted."
+   ],
+   "answer": "B",
+   "traps": [
+    "detalle",
+    "",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 22,
+   "guion": "M: Good morning, University Housing Office. May I help you?\nF: Yes, I'm calling about the apartment on Maple Street that you advertised on the bulletin board. Is it still available?\nM: Let me see. The one with two bedrooms? Yes, it is. The present tenants are leaving at the end of August.\nF: Oh, dear. My roommate and I were hoping to move in on the fifteenth. Our summer lease runs out then.\nM: I'm afraid that won't be possible. But the university lets students stay in the dormitories for a small fee until the fall semester begins. You could stay there for two weeks.\nF: That might work. How much is the rent?\nM: Six hundred dollars a month, and that includes heat and water, but not electricity.\nF: That's a little less than we're paying now. Is it far from campus?\nM: About a fifteen-minute walk, and there's a bus that stops at the corner.\nF: Could we see it today?\nM: I can show it to you at four o'clock. You'll need to bring your student identification cards.\nF: Fine. My roommate has a laboratory class until three thirty, so four is just right.",
+   "explicacion_respuesta": "\"The present tenants are leaving at the end of August\".",
+   "start": 800213,
+   "end": 814474
+  },
+  {
+   "id": 37,
+   "question": "What is NOT included in the rent?",
+   "options": [
+    "A. Heat",
+    "B. Water",
+    "C. Electricity",
+    "D. Heat and water"
+   ],
+   "answer": "C",
+   "traps": [
+    "negacion",
+    "negacion",
+    "",
+    "negacion"
+   ],
+   "skill": 22,
+   "guion": "M: Good morning, University Housing Office. May I help you?\nF: Yes, I'm calling about the apartment on Maple Street that you advertised on the bulletin board. Is it still available?\nM: Let me see. The one with two bedrooms? Yes, it is. The present tenants are leaving at the end of August.\nF: Oh, dear. My roommate and I were hoping to move in on the fifteenth. Our summer lease runs out then.\nM: I'm afraid that won't be possible. But the university lets students stay in the dormitories for a small fee until the fall semester begins. You could stay there for two weeks.\nF: That might work. How much is the rent?\nM: Six hundred dollars a month, and that includes heat and water, but not electricity.\nF: That's a little less than we're paying now. Is it far from campus?\nM: About a fifteen-minute walk, and there's a bus that stops at the corner.\nF: Could we see it today?\nM: I can show it to you at four o'clock. You'll need to bring your student identification cards.\nF: Fine. My roommate has a laboratory class until three thirty, so four is just right.",
+   "explicacion_respuesta": "\"Includes heat and water, but not electricity\". Fíjate en el \"not\" de la pregunta y del audio.",
+   "start": 814474,
+   "end": 828117
+  },
+  {
+   "id": 38,
+   "question": "At what time will the woman see the apartment?",
+   "options": [
+    "A. At four o'clock",
+    "B. At three thirty",
+    "C. In fifteen minutes",
+    "D. At five o'clock"
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "detalle",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 22,
+   "guion": "M: Good morning, University Housing Office. May I help you?\nF: Yes, I'm calling about the apartment on Maple Street that you advertised on the bulletin board. Is it still available?\nM: Let me see. The one with two bedrooms? Yes, it is. The present tenants are leaving at the end of August.\nF: Oh, dear. My roommate and I were hoping to move in on the fifteenth. Our summer lease runs out then.\nM: I'm afraid that won't be possible. But the university lets students stay in the dormitories for a small fee until the fall semester begins. You could stay there for two weeks.\nF: That might work. How much is the rent?\nM: Six hundred dollars a month, and that includes heat and water, but not electricity.\nF: That's a little less than we're paying now. Is it far from campus?\nM: About a fifteen-minute walk, and there's a bus that stops at the corner.\nF: Could we see it today?\nM: I can show it to you at four o'clock. You'll need to bring your student identification cards.\nF: Fine. My roommate has a laboratory class until three thirty, so four is just right.",
+   "explicacion_respuesta": "\"I can show it to you at four\". Three thirty es cuando termina la clase de su compañera.",
+   "start": 828117,
+   "end": 842271
+  },
+  {
+   "id": 39,
+   "question": "What is the main topic of the talk?",
+   "options": [
+    "A. The animals of the forest",
+    "B. The characteristics of redwood trees",
+    "C. The history of the Statue of Liberty",
+    "D. The climate of the ocean"
+   ],
+   "answer": "B",
+   "traps": [
+    "detalle",
+    "",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 25,
+   "guion": "F: Welcome to Redwood National Park. My name is Helen Carter, and I'll be your guide on this morning's walk. Before we start, let me tell you a little about the trees you're going to see. The coast redwood is the tallest living thing in the world. Many of the trees along our trail are more than three hundred feet high, which is taller than the Statue of Liberty. You might expect such a giant to have very deep roots, but in fact the roots go down only about ten or twelve feet. They spread out sideways, however, sometimes for a hundred feet, and they twist together with the roots of neighboring trees. In other words, the redwoods hold each other up. The trees also depend on the fog that rolls in from the ocean in summer, when there is almost no rain. Water collects on the needles and drips to the ground. Now, I have two requests. Please stay on the trail, because walking on the soil presses it down and harms those shallow roots. And please don't feed the squirrels, no matter how friendly they seem. The walk takes about two hours. If you brought a jacket, put it on. It's quite cool under the trees, even in July.",
+   "explicacion_respuesta": "La guía anuncia el tema al principio: \"let me tell you a little about the trees\".",
+   "start": 919083,
+   "end": 933025,
+   "context_start": 849413
+  },
+  {
+   "id": 40,
+   "question": "What does the speaker say about the roots of the redwoods?",
+   "options": [
+    "A. They are not very deep.",
+    "B. They grow down toward the ocean.",
+    "C. They are twisted by the wind.",
+    "D. They are three hundred feet long."
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "detalle",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 27,
+   "guion": "F: Welcome to Redwood National Park. My name is Helen Carter, and I'll be your guide on this morning's walk. Before we start, let me tell you a little about the trees you're going to see. The coast redwood is the tallest living thing in the world. Many of the trees along our trail are more than three hundred feet high, which is taller than the Statue of Liberty. You might expect such a giant to have very deep roots, but in fact the roots go down only about ten or twelve feet. They spread out sideways, however, sometimes for a hundred feet, and they twist together with the roots of neighboring trees. In other words, the redwoods hold each other up. The trees also depend on the fog that rolls in from the ocean in summer, when there is almost no rain. Water collects on the needles and drips to the ground. Now, I have two requests. Please stay on the trail, because walking on the soil presses it down and harms those shallow roots. And please don't feed the squirrels, no matter how friendly they seem. The walk takes about two hours. If you brought a jacket, put it on. It's quite cool under the trees, even in July.",
+   "explicacion_respuesta": "\"Only about ten or twelve feet\" y \"shallow roots\" = no muy profundas.",
+   "start": 933025,
+   "end": 947585
+  },
+  {
+   "id": 41,
+   "question": "How do the trees get water in the summer?",
+   "options": [
+    "A. From fog",
+    "B. From heavy rain",
+    "C. From underground rivers",
+    "D. From melting snow"
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "negacion",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 27,
+   "guion": "F: Welcome to Redwood National Park. My name is Helen Carter, and I'll be your guide on this morning's walk. Before we start, let me tell you a little about the trees you're going to see. The coast redwood is the tallest living thing in the world. Many of the trees along our trail are more than three hundred feet high, which is taller than the Statue of Liberty. You might expect such a giant to have very deep roots, but in fact the roots go down only about ten or twelve feet. They spread out sideways, however, sometimes for a hundred feet, and they twist together with the roots of neighboring trees. In other words, the redwoods hold each other up. The trees also depend on the fog that rolls in from the ocean in summer, when there is almost no rain. Water collects on the needles and drips to the ground. Now, I have two requests. Please stay on the trail, because walking on the soil presses it down and harms those shallow roots. And please don't feed the squirrels, no matter how friendly they seem. The walk takes about two hours. If you brought a jacket, put it on. It's quite cool under the trees, even in July.",
+   "explicacion_respuesta": "\"The trees also depend on the fog... when there is almost no rain\" (casi negativo).",
+   "start": 947585,
+   "end": 961611
+  },
+  {
+   "id": 42,
+   "question": "What will the listeners probably do next?",
+   "options": [
+    "A. Feed the squirrels",
+    "B. Put on their jackets and begin walking",
+    "C. Plant some trees",
+    "D. Return to the bus"
+   ],
+   "answer": "B",
+   "traps": [
+    "negacion",
+    "",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 26,
+   "guion": "F: Welcome to Redwood National Park. My name is Helen Carter, and I'll be your guide on this morning's walk. Before we start, let me tell you a little about the trees you're going to see. The coast redwood is the tallest living thing in the world. Many of the trees along our trail are more than three hundred feet high, which is taller than the Statue of Liberty. You might expect such a giant to have very deep roots, but in fact the roots go down only about ten or twelve feet. They spread out sideways, however, sometimes for a hundred feet, and they twist together with the roots of neighboring trees. In other words, the redwoods hold each other up. The trees also depend on the fog that rolls in from the ocean in summer, when there is almost no rain. Water collects on the needles and drips to the ground. Now, I have two requests. Please stay on the trail, because walking on the soil presses it down and harms those shallow roots. And please don't feed the squirrels, no matter how friendly they seem. The walk takes about two hours. If you brought a jacket, put it on. It's quite cool under the trees, even in July.",
+   "explicacion_respuesta": "Les pide ponerse la chaqueta y la caminata está por empezar.",
+   "start": 961611,
+   "end": 975681
+  },
+  {
+   "id": 43,
+   "question": "What is the main subject of the lecture?",
+   "options": [
+    "A. Why trains were often late",
+    "B. How clocks were manufactured",
+    "C. Travel by horse before the Civil War",
+    "D. How standard time began in the United States"
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "detalle",
+    "detalle",
+    ""
+   ],
+   "skill": 25,
+   "guion": "M: Last time we talked about how Americans traveled before the Civil War. Today I want to look at something we take for granted: time itself. Until the 1880s, there was no such thing as standard time in the United States. Every town set its clocks by the sun. When it was noon in Chicago, it was about twelve thirty in Pittsburgh and eleven fifty in Saint Louis. That didn't matter much when people traveled by horse, but it was a nightmare for the railroads. Some large stations had half a dozen clocks on the wall, one for each railroad company. Passengers missed their trains, and, what was worse, trains sometimes collided. The government was slow to act, so the railroads solved the problem themselves. They divided the country into four zones, and on November eighteenth, 1883, at noon, stations across the nation reset their clocks. People called it the day of two noons, because in many eastern cities the clocks struck twelve twice. Not everyone was pleased. Some people said that they preferred to run their lives by God's time rather than by the railroad's. Congress did not make the zones official until 1918. For Monday, please read chapter nine, which deals with the effects of the railroads on farming.",
+   "explicacion_respuesta": "\"Something we take for granted: time itself\". Los viajes a caballo fueron el tema de la clase anterior.",
+   "start": 1067601,
+   "end": 1081627,
+   "context_start": 975681
+  },
+  {
+   "id": 44,
+   "question": "How did towns set their clocks before the 1880s?",
+   "options": [
+    "A. By the arrival of the trains",
+    "B. By a signal from Congress",
+    "C. By telephone",
+    "D. By the position of the sun"
+   ],
+   "answer": "D",
+   "traps": [
+    "detalle",
+    "detalle",
+    "detalle",
+    ""
+   ],
+   "skill": 27,
+   "guion": "M: Last time we talked about how Americans traveled before the Civil War. Today I want to look at something we take for granted: time itself. Until the 1880s, there was no such thing as standard time in the United States. Every town set its clocks by the sun. When it was noon in Chicago, it was about twelve thirty in Pittsburgh and eleven fifty in Saint Louis. That didn't matter much when people traveled by horse, but it was a nightmare for the railroads. Some large stations had half a dozen clocks on the wall, one for each railroad company. Passengers missed their trains, and, what was worse, trains sometimes collided. The government was slow to act, so the railroads solved the problem themselves. They divided the country into four zones, and on November eighteenth, 1883, at noon, stations across the nation reset their clocks. People called it the day of two noons, because in many eastern cities the clocks struck twelve twice. Not everyone was pleased. Some people said that they preferred to run their lives by God's time rather than by the railroad's. Congress did not make the zones official until 1918. For Monday, please read chapter nine, which deals with the effects of the railroads on farming.",
+   "explicacion_respuesta": "\"Every town set its clocks by the sun\".",
+   "start": 1081627,
+   "end": 1097361
+  },
+  {
+   "id": 45,
+   "question": "Who created the four time zones?",
+   "options": [
+    "A. The railroad companies",
+    "B. The people of Chicago",
+    "C. The government",
+    "D. Astronomers"
+   ],
+   "answer": "A",
+   "traps": [
+    "",
+    "quien",
+    "quien",
+    "detalle"
+   ],
+   "skill": 27,
+   "guion": "M: Last time we talked about how Americans traveled before the Civil War. Today I want to look at something we take for granted: time itself. Until the 1880s, there was no such thing as standard time in the United States. Every town set its clocks by the sun. When it was noon in Chicago, it was about twelve thirty in Pittsburgh and eleven fifty in Saint Louis. That didn't matter much when people traveled by horse, but it was a nightmare for the railroads. Some large stations had half a dozen clocks on the wall, one for each railroad company. Passengers missed their trains, and, what was worse, trains sometimes collided. The government was slow to act, so the railroads solved the problem themselves. They divided the country into four zones, and on November eighteenth, 1883, at noon, stations across the nation reset their clocks. People called it the day of two noons, because in many eastern cities the clocks struck twelve twice. Not everyone was pleased. Some people said that they preferred to run their lives by God's time rather than by the railroad's. Congress did not make the zones official until 1918. For Monday, please read chapter nine, which deals with the effects of the railroads on farming.",
+   "explicacion_respuesta": "\"The government was slow to act, so the railroads solved the problem themselves\".",
+   "start": 1097361,
+   "end": 1111174
+  },
+  {
+   "id": 46,
+   "question": "What will the class probably discuss on Monday?",
+   "options": [
+    "A. The Civil War",
+    "B. The invention of the clock",
+    "C. Railroads and agriculture",
+    "D. The election of 1918"
+   ],
+   "answer": "C",
+   "traps": [
+    "detalle",
+    "detalle",
+    "",
+    "detalle"
+   ],
+   "skill": 26,
+   "guion": "M: Last time we talked about how Americans traveled before the Civil War. Today I want to look at something we take for granted: time itself. Until the 1880s, there was no such thing as standard time in the United States. Every town set its clocks by the sun. When it was noon in Chicago, it was about twelve thirty in Pittsburgh and eleven fifty in Saint Louis. That didn't matter much when people traveled by horse, but it was a nightmare for the railroads. Some large stations had half a dozen clocks on the wall, one for each railroad company. Passengers missed their trains, and, what was worse, trains sometimes collided. The government was slow to act, so the railroads solved the problem themselves. They divided the country into four zones, and on November eighteenth, 1883, at noon, stations across the nation reset their clocks. People called it the day of two noons, because in many eastern cities the clocks struck twelve twice. Not everyone was pleased. Some people said that they preferred to run their lives by God's time rather than by the railroad's. Congress did not make the zones official until 1918. For Monday, please read chapter nine, which deals with the effects of the railroads on farming.",
+   "explicacion_respuesta": "El capítulo nueve trata de \"the effects of the railroads on farming\" (agriculture).",
+   "start": 1111174,
+   "end": 1125585
+  },
+  {
+   "id": 47,
+   "question": "What does the speaker mainly discuss?",
+   "options": [
+    "A. How an octopus catches its food",
+    "B. The bones and shells of sea animals",
+    "C. Ways in which an octopus defends itself",
+    "D. Colors found in the ocean"
+   ],
+   "answer": "C",
+   "traps": [
+    "detalle",
+    "negacion",
+    "",
+    "detalle"
+   ],
+   "skill": 25,
+   "guion": "F: I'd like to begin today with a question. How does an octopus, which has no shell and no bones, protect itself? The answer is that it has several methods, and the first is simply not to be seen. The skin of an octopus contains thousands of tiny sacs of color. By stretching or squeezing these sacs, the animal can change from pale gray to dark red in less than a second. It can also change the texture of its skin, so that it looks like a rock or a piece of seaweed. What makes this so remarkable is that most species of octopus appear to be color-blind. We still don't know how they match colors that they apparently can't see. If hiding fails, the octopus has a second method. It shoots out a cloud of dark ink. The ink not only hides the animal but also dulls the attacker's sense of smell. And if that doesn't work, an octopus can give up one of its arms. The arm goes on moving for several minutes, and while the enemy is busy with it, the octopus gets away. It isn't a great loss, because a new arm grows back within a few months. In the laboratory this afternoon, you'll observe a live octopus. Please don't tap on the glass. It frightens the animal, and you may find that you can't see anything but ink.",
+   "explicacion_respuesta": "Es la pregunta con la que abre: \"How does an octopus... protect itself?\".",
+   "start": 1206243,
+   "end": 1220078,
+   "context_start": 1125585
+  },
+  {
+   "id": 48,
+   "question": "What does the speaker find remarkable?",
+   "options": [
+    "A. Octopuses have very sharp eyes.",
+    "B. Octopuses match colors that they probably cannot see.",
+    "C. Octopuses are always dark red.",
+    "D. Octopuses can live without water."
+   ],
+   "answer": "B",
+   "traps": [
+    "negacion",
+    "",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 27,
+   "guion": "F: I'd like to begin today with a question. How does an octopus, which has no shell and no bones, protect itself? The answer is that it has several methods, and the first is simply not to be seen. The skin of an octopus contains thousands of tiny sacs of color. By stretching or squeezing these sacs, the animal can change from pale gray to dark red in less than a second. It can also change the texture of its skin, so that it looks like a rock or a piece of seaweed. What makes this so remarkable is that most species of octopus appear to be color-blind. We still don't know how they match colors that they apparently can't see. If hiding fails, the octopus has a second method. It shoots out a cloud of dark ink. The ink not only hides the animal but also dulls the attacker's sense of smell. And if that doesn't work, an octopus can give up one of its arms. The arm goes on moving for several minutes, and while the enemy is busy with it, the octopus gets away. It isn't a great loss, because a new arm grows back within a few months. In the laboratory this afternoon, you'll observe a live octopus. Please don't tap on the glass. It frightens the animal, and you may find that you can't see anything but ink.",
+   "explicacion_respuesta": "\"Most species appear to be color-blind\": parecen no ver los colores que imitan.",
+   "start": 1220078,
+   "end": 1234019
+  },
+  {
+   "id": 49,
+   "question": "What happens when an octopus loses an arm?",
+   "options": [
+    "A. It can no longer swim.",
+    "B. Another arm grows in its place.",
+    "C. It stops producing ink.",
+    "D. It dies in a few minutes."
+   ],
+   "answer": "B",
+   "traps": [
+    "negacion",
+    "",
+    "detalle",
+    "detalle"
+   ],
+   "skill": 27,
+   "guion": "F: I'd like to begin today with a question. How does an octopus, which has no shell and no bones, protect itself? The answer is that it has several methods, and the first is simply not to be seen. The skin of an octopus contains thousands of tiny sacs of color. By stretching or squeezing these sacs, the animal can change from pale gray to dark red in less than a second. It can also change the texture of its skin, so that it looks like a rock or a piece of seaweed. What makes this so remarkable is that most species of octopus appear to be color-blind. We still don't know how they match colors that they apparently can't see. If hiding fails, the octopus has a second method. It shoots out a cloud of dark ink. The ink not only hides the animal but also dulls the attacker's sense of smell. And if that doesn't work, an octopus can give up one of its arms. The arm goes on moving for several minutes, and while the enemy is busy with it, the octopus gets away. It isn't a great loss, because a new arm grows back within a few months. In the laboratory this afternoon, you'll observe a live octopus. Please don't tap on the glass. It frightens the animal, and you may find that you can't see anything but ink.",
+   "explicacion_respuesta": "\"A new arm grows back within a few months\". Los minutos son lo que el brazo sigue moviéndose.",
+   "start": 1234019,
+   "end": 1248409
+  },
+  {
+   "id": 50,
+   "question": "What are the students asked not to do?",
+   "options": [
+    "A. Drink from a glass",
+    "B. Turn on the light",
+    "C. Touch the ink",
+    "D. Hit the glass"
+   ],
+   "answer": "D",
+   "traps": [
+    "sonido",
+    "detalle",
+    "sonido",
+    ""
+   ],
+   "skill": 26,
+   "guion": "F: I'd like to begin today with a question. How does an octopus, which has no shell and no bones, protect itself? The answer is that it has several methods, and the first is simply not to be seen. The skin of an octopus contains thousands of tiny sacs of color. By stretching or squeezing these sacs, the animal can change from pale gray to dark red in less than a second. It can also change the texture of its skin, so that it looks like a rock or a piece of seaweed. What makes this so remarkable is that most species of octopus appear to be color-blind. We still don't know how they match colors that they apparently can't see. If hiding fails, the octopus has a second method. It shoots out a cloud of dark ink. The ink not only hides the animal but also dulls the attacker's sense of smell. And if that doesn't work, an octopus can give up one of its arms. The arm goes on moving for several minutes, and while the enemy is busy with it, the octopus gets away. It isn't a great loss, because a new arm grows back within a few months. In the laboratory this afternoon, you'll observe a live octopus. Please don't tap on the glass. It frightens the animal, and you may find that you can't see anything but ink.",
+   "explicacion_respuesta": "\"Please don't tap on the glass\": tap = golpear suavemente. \"Glass\" también es vaso: trampa de sonido.",
+   "start": 1248409,
+   "end": 1262222
+  }
+ ]
+}

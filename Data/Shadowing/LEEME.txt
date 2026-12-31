@@ -1,0 +1,7 @@
+Pon aquí audios sueltos para practicar shadowing: mp3, m4a, wav, ogg (Vorbis) o flac.
+
+Si tienes los subtítulos en inglés (.srt o .vtt), guárdalos con el mismo nombre
+que el audio y la app mostrará el texto de cada frase:
+
+  entrevista.mp3
+  entrevista.en.vtt

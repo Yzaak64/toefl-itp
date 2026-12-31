@@ -1,0 +1,684 @@
+{
+ "passages": [
+  {
+   "id": 1,
+   "text": "    The kangaroo rat, a small rodent of the deserts of North America,\ncan live its entire life without taking a single drink. It is not that\nthe animal needs no water; like all mammals, it would soon perish if its\nbody dried out. Rather, it obtains the water it requires in an\nunexpected way and wastes almost none.\n    The diet of the kangaroo rat consists chiefly of dry seeds. When\nthese are digested, the hydrogen they contain combines with oxygen from\nthe air to form water, just as water is produced when a candle burns.\nThis metabolic water, as biologists call it, supplies about nine-tenths\nof the animal's needs. The remainder comes from the slight moisture in\nthe seeds themselves. The kangaroo rat increases this moisture by\nstoring seeds in its burrow, where they soak up dampness from the air\nthe animal breathes out.\n    Such a meager income can be sufficient only if expenses are kept\nlow. The kidneys of the kangaroo rat are extraordinarily efficient,\nproducing urine several times more concentrated than that of a human\nbeing. The animal has no sweat glands except on the pads of its feet,\nand the long, narrow passages of its nose are cool enough that much of\nthe moisture in its breath condenses there and is reabsorbed before it\ncan escape. Behavior is as important as anatomy. During the day, when\nthe surface of the desert may reach seventy degrees Celsius, the\nkangaroo rat stays in its burrow and plugs the entrance with earth.\nThere the air remains relatively cool and humid. It emerges to feed only\nafter dark.\n    These adaptations are so effective that kangaroo rats offered fresh\nwater in a laboratory generally ignore it. When researchers gave them a\ndiet of soybeans, however, the animals had to drink in order to survive.\nSoybeans are rich in protein, and the waste products of protein can be\nremoved from the body only with a considerable quantity of water. Even\nthe most perfect adaptation, it seems, is adapted to a particular way of\nlife.",
+   "questions": [
+    {
+     "id": 1,
+     "skill": 1,
+     "question": "What does the passage mainly discuss?",
+     "options": [
+      "A. How an animal survives with little water",
+      "B. Why desert rodents store seeds",
+      "C. The effect of protein on small animals",
+      "D. The structure of the mammal kidney"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Cada párrafo explica una forma de obtener o ahorrar agua."
+    },
+    {
+     "id": 2,
+     "skill": 10,
+     "question": "The word \"perish\" in line 3 is closest in meaning to",
+     "options": [
+      "A. drink",
+      "B. escape",
+      "C. shrink",
+      "D. die"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Si el cuerpo de un mamífero se seca, muere."
+    },
+    {
+     "id": 3,
+     "skill": 8,
+     "question": "What is \"metabolic water\" (line 9)?",
+     "options": [
+      "A. Water lost through the skin",
+      "B. Water stored in the roots and stems of plants",
+      "C. Water formed in the body when food is digested",
+      "D. Moisture that collects on the walls of a burrow"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"This metabolic water, as biologists call it\" remite a la oración anterior: agua formada al digerir semillas."
+    },
+    {
+     "id": 4,
+     "skill": 5,
+     "question": "The word \"they\" in line 12 refers to",
+     "options": [
+      "A. kangaroo rats",
+      "B. biologists",
+      "C. seeds",
+      "D. needs"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Storing seeds in its burrow, where they soak up dampness\": las semillas."
+    },
+    {
+     "id": 5,
+     "skill": 11,
+     "question": "The word \"income\" in line 14 refers to the animal's",
+     "options": [
+      "A. supply of water",
+      "B. food for the winter",
+      "C. earnings",
+      "D. body temperature"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Es una metáfora: ingresos y gastos de agua. \"Earnings\" es el sentido cotidiano."
+    },
+    {
+     "id": 6,
+     "skill": 4,
+     "question": "All of the following help the kangaroo rat save water EXCEPT",
+     "options": [
+      "A. its efficient kidneys",
+      "B. the shape of its nasal passages",
+      "C. its large ears",
+      "D. its habit of staying underground by day"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Riñones, nariz y madriguera se mencionan; las orejas no."
+    },
+    {
+     "id": 7,
+     "skill": 3,
+     "question": "According to the passage, where does the kangaroo rat have sweat glands?",
+     "options": [
+      "A. On its back",
+      "B. On its feet",
+      "C. In its nose",
+      "D. Around its mouth"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"No sweat glands except on the pads of its feet\"."
+    },
+    {
+     "id": 8,
+     "skill": 3,
+     "question": "Why does the kangaroo rat close the entrance to its burrow?",
+     "options": [
+      "A. To keep sunlight from waking it",
+      "B. To keep the air inside cool and moist",
+      "C. To prevent seeds from rolling out",
+      "D. To protect its young from other animals"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Después de tapar la entrada: \"There the air remains relatively cool and humid\"."
+    },
+    {
+     "id": 9,
+     "skill": 6,
+     "question": "It can be inferred from the passage that dry seeds",
+     "options": [
+      "A. are difficult to digest",
+      "B. are poisonous to other rodents",
+      "C. must be eaten with water",
+      "D. contain less protein than soybeans"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Con soya necesitan beber porque es rica en proteína; con semillas no, así que tienen menos."
+    },
+    {
+     "id": 10,
+     "skill": 12,
+     "question": "Where in the passage does the author compare the kangaroo rat with humans?",
+     "options": [
+      "A. Lines 20-22",
+      "B. Lines 25-26",
+      "C. Lines 15-16",
+      "D. Lines 6-8"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Compara la concentración de la orina: \"than that of a human being\"."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "    The tall office building is often said to have been made possible by\nsteel, but it owes just as much to the elevator. In the middle of the\nnineteenth century, few commercial buildings rose higher than five or\nsix stories. Tenants were unwilling to climb more stairs than that, and\nthe upper floors, being the least convenient, commanded the lowest\nrents. Hoists for lifting freight had existed since ancient times, but\nthey were rightly distrusted: if the rope broke, the platform fell.\n    In 1854, at an exhibition in New York City, Elisha Graves Otis\nstaged a dramatic demonstration. He stood on a platform high above the\ncrowd and ordered an assistant to cut the rope with an ax. The platform\ndropped a few inches and stopped. Otis had fitted it with a spring that,\nas soon as the tension of the rope was released, forced iron teeth into\nnotches along the guide rails on either side. His first passenger\nelevator was installed three years later in a five-story shop on\nBroadway. It climbed at a stately pace of about forty feet a minute.\n    The safe elevator reversed the traditional value of space. Upper\nfloors, now easily reached, offered light, quiet, and a view, and they\nsoon became the most desirable in the building. Owners had every reason\nto build upward. A new obstacle then presented itself, for the walls of\na tall masonry building had to be enormously thick at the base in order\nto support the weight above. The sixteen-story Monadnock Building in\nChicago, completed in 1891, had walls six feet thick at ground level,\nwhich wasted valuable space. The solution, already being tried nearby,\nwas to hang the walls on a metal frame, as skin is supported by a\nskeleton. With the frame to carry the load and electric elevators to\ncarry the occupants, there was no longer any practical limit to how high\na building might rise except the cost of the land and the courage of the\ninvestor.",
+   "questions": [
+    {
+     "id": 11,
+     "skill": 1,
+     "question": "What is the main idea of the passage?",
+     "options": [
+      "A. Elisha Otis was a skillful businessman.",
+      "B. Chicago had the first skyscrapers in the world.",
+      "C. Steel was the most important material of the nineteenth century.",
+      "D. The elevator was essential to the development of tall buildings."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "La primera oración da la tesis: el edificio alto debe tanto al ascensor como al acero."
+    },
+    {
+     "id": 12,
+     "skill": 3,
+     "question": "According to the passage, why were rents lowest on the upper floors before the elevator?",
+     "options": [
+      "A. Those floors were inconvenient to reach.",
+      "B. Those floors were smaller than the others.",
+      "C. Those floors were used to store freight.",
+      "D. Those floors were noisy and dark."
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"The upper floors, being the least convenient, commanded the lowest rents\"."
+    },
+    {
+     "id": 13,
+     "skill": 11,
+     "question": "The word \"commanded\" in line 5 is closest in meaning to",
+     "options": [
+      "A. ordered",
+      "B. brought",
+      "C. refused",
+      "D. governed"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Command a price\" = alcanzar un precio. \"Ordered\" es el sentido cotidiano."
+    },
+    {
+     "id": 14,
+     "skill": 5,
+     "question": "The word \"they\" in line 7 refers to",
+     "options": [
+      "A. hoists",
+      "B. tenants",
+      "C. ancient times",
+      "D. stairs"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Hoists for lifting freight had existed..., but they were rightly distrusted\"."
+    },
+    {
+     "id": 15,
+     "skill": 3,
+     "question": "What happened when the rope was cut during Otis's demonstration?",
+     "options": [
+      "A. The platform crashed to the ground below him.",
+      "B. The assistant who cut it was slightly injured.",
+      "C. The crowd ran out of the building.",
+      "D. The platform fell a short distance and stopped."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"Dropped a few inches and stopped\" = una distancia corta."
+    },
+    {
+     "id": 16,
+     "skill": 10,
+     "question": "The word \"stately\" in line 15 suggests that the elevator moved",
+     "options": [
+      "A. at a dangerous speed",
+      "B. slowly and with dignity",
+      "C. by means of electricity",
+      "D. with a great deal of noise"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Cuarenta pies por minuto es muy poco: lento y solemne."
+    },
+    {
+     "id": 17,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as an advantage of upper floors after the elevator?",
+     "options": [
+      "A. Lower rents",
+      "B. A view",
+      "C. Quiet",
+      "D. Light"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Eran las más bajas antes; luego pasaron a ser las más deseadas."
+    },
+    {
+     "id": 18,
+     "skill": 6,
+     "question": "The author mentions the Monadnock Building as an example of",
+     "options": [
+      "A. a building without elevators",
+      "B. a shop whose elevator was installed by Otis",
+      "C. a building whose thick walls took up useful space",
+      "D. the first building to be supported by a metal frame"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Walls six feet thick at ground level, which wasted valuable space\"."
+    },
+    {
+     "id": 19,
+     "skill": 6,
+     "question": "Why does the author mention a skeleton in line 25?",
+     "options": [
+      "A. To explain how the weight of the human body is carried",
+      "B. To describe a decoration on a building",
+      "C. To help the reader picture how a metal frame works",
+      "D. To show that very tall buildings can be dangerous"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Es una comparación: las paredes cuelgan del armazón como la piel del esqueleto."
+    },
+    {
+     "id": 20,
+     "skill": 7,
+     "question": "The paragraph preceding the passage most likely discussed",
+     "options": [
+      "A. the life of Elisha Otis",
+      "B. the price of land in Chicago",
+      "C. electric lighting in offices",
+      "D. the use of steel in construction"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "La primera línea retoma algo ya dicho: \"often said to have been made possible by steel, but...\"."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "    Long before they speak their first words, infants are busy learning\nthe language around them. Newborns only a few days old prefer the voice\nof their own mother to that of a stranger, and they can distinguish the\nrhythm of the language they heard before birth from that of a foreign\none. More surprising still is their ability to tell apart the individual\nsounds of speech. In experiments, babies are given a pacifier connected\nto a recording device. They suck rapidly when they hear something new\nand more slowly as they lose interest. If a syllable such as \"ba\" is\nrepeated until the sucking slows and is then replaced by \"pa,\" the\nsucking speeds up again, a sign that the infant has detected the change.\n    At six months, infants can make such distinctions not only in their\nown language but in virtually any language on Earth. English-speaking\nadults, for example, have great difficulty hearing the difference\nbetween two \"t\" sounds that are quite separate in Hindi, yet English-\nlearning babies hear it with ease. This talent is short-lived. By the\nend of the first year, babies have become noticeably worse at\nrecognizing foreign contrasts and better at recognizing those of their\nown language. The change is not a loss so much as a form of\nspecialization, for the child is learning which differences matter and\nwhich can safely be ignored.\n    Sound production follows a similar course. Babies begin to babble,\nrepeating syllables such as \"ma-ma\" or \"da-da,\" at about seven months,\nand at first the babbling of children in different countries is much the\nsame. Within a few months, however, it takes on the melody and the\nfavorite sounds of the surrounding language. Deaf infants whose parents\nuse sign language also babble, but with their hands. This finding\nsuggests that babbling is not merely exercise for the mouth and tongue.\nIt appears to be an expression of a deeper capacity for language, one\nthat will make use of whatever channel is available to it.",
+   "questions": [
+    {
+     "id": 21,
+     "skill": 1,
+     "question": "What is the main topic of the passage?",
+     "options": [
+      "A. Why adults cannot learn foreign languages",
+      "B. The use of sign language in schools",
+      "C. How infants begin to acquire language",
+      "D. How mothers speak to newborn babies"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "Percepción (párrafos 1 y 2) y producción (párrafo 3) del lenguaje en bebés."
+    },
+    {
+     "id": 22,
+     "skill": 3,
+     "question": "According to the passage, newborns prefer to listen to",
+     "options": [
+      "A. their mother's voice",
+      "B. the voices of other babies",
+      "C. unfamiliar languages",
+      "D. repeated syllables"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"Prefer the voice of their own mother to that of a stranger\"."
+    },
+    {
+     "id": 23,
+     "skill": 5,
+     "question": "The word \"that\" in line 4 refers to",
+     "options": [
+      "A. the voice",
+      "B. the rhythm",
+      "C. a stranger",
+      "D. birth"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Compara \"the rhythm of the language they heard\" con \"that (the rhythm) of a foreign one\"."
+    },
+    {
+     "id": 24,
+     "skill": 3,
+     "question": "In the experiment described, what shows that an infant has noticed a new sound?",
+     "options": [
+      "A. The infant sucks more quickly.",
+      "B. The infant turns toward the sound.",
+      "C. The infant stops sucking.",
+      "D. The infant repeats the syllable."
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"The sucking speeds up again, a sign that the infant has detected the change\"."
+    },
+    {
+     "id": 25,
+     "skill": 10,
+     "question": "The word \"virtually\" in line 12 is closest in meaning to",
+     "options": [
+      "A. truthfully",
+      "B. only",
+      "C. almost",
+      "D. hardly"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"In virtually any language\" = en casi cualquier idioma. \"Hardly\" es casi negativo, lo contrario."
+    },
+    {
+     "id": 26,
+     "skill": 6,
+     "question": "It can be inferred that an adult who speaks only English would probably",
+     "options": [
+      "A. learn Hindi more quickly than a baby",
+      "B. hear the two Hindi sounds as well as a baby does",
+      "C. learn to prefer the sounds of Hindi to those of English",
+      "D. fail to notice the difference between the two Hindi sounds"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Los adultos \"have great difficulty hearing the difference\"."
+    },
+    {
+     "id": 27,
+     "skill": 8,
+     "question": "According to the passage, to \"babble\" (line 21) means to",
+     "options": [
+      "A. listen carefully",
+      "B. repeat syllables",
+      "C. cry loudly",
+      "D. imitate whole words"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "La definición sigue entre comas: \"repeating syllables such as...\"."
+    },
+    {
+     "id": 28,
+     "skill": 11,
+     "question": "The word \"course\" in line 21 is closest in meaning to",
+     "options": [
+      "A. part of a meal",
+      "B. class at a university",
+      "C. race track",
+      "D. path of development"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Aquí es una trayectoria: la producción sigue una evolución parecida."
+    },
+    {
+     "id": 29,
+     "skill": 6,
+     "question": "Why does the author mention deaf infants?",
+     "options": [
+      "A. To show that babbling involves more than the mouth",
+      "B. To explain why some children speak late",
+      "C. To suggest that hearing is necessary for language",
+      "D. To prove that sign language is easy to learn"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"This finding suggests that babbling is not merely exercise for the mouth and tongue\"."
+    },
+    {
+     "id": 30,
+     "skill": 13,
+     "question": "For which course would this passage most likely be assigned?",
+     "options": [
+      "A. Medical ethics",
+      "B. World history",
+      "C. Music theory",
+      "D. Child psychology"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "Trata del desarrollo del lenguaje en bebés, con experimentos: psicología infantil."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "    Anyone who flies over the farmland of southern Wisconsin or western\nNew York may notice hundreds of low, smooth hills, all shaped like the\nback of a spoon and all pointing in the same direction. These hills,\nknown as drumlins, are the work of glaciers that covered much of North\nAmerica until about eleven thousand years ago. A single drumlin may be a\nmile long and a hundred feet high, but it rarely occurs alone. Drumlins\nare found in groups, or swarms, that may contain several thousand.\n    A glacier is not simply a mass of ice but a kind of slow conveyor\nbelt. As it creeps forward under its own weight, it scrapes up soil and\nboulders and grinds them together into a mixture called till. Where the\nice moves over soft ground, it can mold this material into streamlined\nshapes. The steep, blunt end of a drumlin faces the direction from which\nthe ice came, while the gentler slope trails away in the direction in\nwhich it was moving. For this reason drumlins are of great value to\ngeologists, who use them to reconstruct the movements of ice sheets that\nvanished long ago.\n    Precisely how drumlins are formed remains a matter of dispute.\nAccording to one view, the glacier deposited till in heaps beneath the\nice and later shaped it. Another holds that the hills already existed\nand that the ice merely carved away their sides. A third and more\ncontroversial proposal is that they were created not by ice at all but\nby tremendous floods of water that burst from beneath the glacier as it\nmelted. Part of the difficulty is that the process takes place out of\nsight, under hundreds of feet of ice. In recent years, however,\nscientists using radar in Antarctica have detected what seem to be\ndrumlins forming beneath a moving glacier, and one of them grew\nnoticeably in the space of only seven years. Observations of this kind\nmay eventually settle the question.",
+   "questions": [
+    {
+     "id": 31,
+     "skill": 1,
+     "question": "What does the passage mainly discuss?",
+     "options": [
+      "A. The use of radar in Antarctica",
+      "B. Hills formed by ancient glaciers",
+      "C. Farming in southern Wisconsin",
+      "D. The melting of modern glaciers"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "El texto define los drumlins, su utilidad y las teorías sobre su origen."
+    },
+    {
+     "id": 32,
+     "skill": 3,
+     "question": "According to the passage, drumlins are usually found",
+     "options": [
+      "A. in large groups",
+      "B. near the ocean",
+      "C. at the tops of mountains",
+      "D. one at a time"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"It rarely occurs alone... found in groups, or swarms\"."
+    },
+    {
+     "id": 33,
+     "skill": 8,
+     "question": "What is \"till\" (line 10)?",
+     "options": [
+      "A. A layer of melted snow beneath the ice",
+      "B. A mixture of soil and rock ground up by ice",
+      "C. The front edge of a glacier",
+      "D. A tool used by farmers to break up soil"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "Definición estructural: \"a mixture called till\"."
+    },
+    {
+     "id": 34,
+     "skill": 10,
+     "question": "The word \"creeps\" in line 9 is closest in meaning to",
+     "options": [
+      "A. melts away",
+      "B. grows taller",
+      "C. breaks apart",
+      "D. moves slowly"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "La oración anterior habla de \"a kind of slow conveyor belt\"."
+    },
+    {
+     "id": 35,
+     "skill": 6,
+     "question": "If the blunt end of a drumlin faces north, the glacier that formed it was probably moving",
+     "options": [
+      "A. in several directions",
+      "B. toward the east",
+      "C. toward the south",
+      "D. toward the north"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "El extremo romo mira hacia donde vino el hielo: vino del norte, así que iba al sur."
+    },
+    {
+     "id": 36,
+     "skill": 5,
+     "question": "The word \"them\" in line 15 refers to",
+     "options": [
+      "A. ice sheets",
+      "B. movements",
+      "C. drumlins",
+      "D. geologists"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"Drumlins are of great value to geologists, who use them\"."
+    },
+    {
+     "id": 37,
+     "skill": 11,
+     "question": "The word \"holds\" in line 19 is closest in meaning to",
+     "options": [
+      "A. stops",
+      "B. claims",
+      "C. carries",
+      "D. contains"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Another (view) holds that\" = otra teoría sostiene que."
+    },
+    {
+     "id": 38,
+     "skill": 2,
+     "question": "How is the third paragraph organized?",
+     "options": [
+      "A. Several explanations of one thing are presented.",
+      "B. The advantages of two methods are compared.",
+      "C. A series of events is given in order of time.",
+      "D. A definition is followed by examples."
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"According to one view\", \"Another holds\", \"A third... proposal\": tres explicaciones."
+    },
+    {
+     "id": 39,
+     "skill": 3,
+     "question": "Why has it been difficult to learn how drumlins are formed?",
+     "options": [
+      "A. Few drumlins remain in North America.",
+      "B. The process occurs beneath thick ice.",
+      "C. All drumlins are more than a mile long.",
+      "D. Radar cannot be used near glaciers."
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"The process takes place out of sight, under hundreds of feet of ice\"."
+    },
+    {
+     "id": 40,
+     "skill": 7,
+     "question": "The paragraph following the passage most probably discusses",
+     "options": [
+      "A. the history of flight over the farmland of Wisconsin",
+      "B. crops grown in western New York",
+      "C. the discovery and exploration of Antarctica",
+      "D. further observations of drumlins beneath glaciers"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "La última oración habla de \"Observations of this kind\": lo lógico es que sigan más observaciones."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "    Few chapters in American history are so famous, or were so brief, as\nthat of the Pony Express. In April 1860, a firm of freight carriers\nbegan to offer mail service between St. Joseph, Missouri, where the\nrailroad ended, and Sacramento, California, nearly two thousand miles to\nthe west. Letters sent by stagecoach along the southern route took more\nthan three weeks to arrive. The new company promised to deliver them in\nten days.\n    The plan depended on speed and organization. Some 190 stations were\nset up along the trail, ten to fifteen miles apart, which was about as\nfar as a horse could gallop without tiring. At each one, a rider leaped\ndown, threw his leather mail pouch over a fresh horse, and was off again\nwithin two minutes. After seventy-five miles or more he handed the pouch\nto another man. The riders, most of them under twenty, were chosen for\ntheir light weight as well as their courage. To save every possible\nounce, the mail itself was printed or written on the thinnest paper, and\nat first the company charged five dollars for half an ounce, a price\nthat only businesses, newspapers, and the government could readily\nafford.\n    As a feat of endurance, the Pony Express was a triumph; in hundreds\nof crossings, the mail is said to have been lost only once. As a\nbusiness it was a failure from the start. The company never received the\nlarge government contract on which its owners had counted, and each\nletter cost far more to carry than it brought in. The final blow came\nfrom technology. On October 24, 1861, workers completed the first\ntelegraph line across the continent, and messages that had taken ten\ndays could now be sent in minutes. Two days later the Pony Express\nannounced that it was closing. It had operated for barely eighteen\nmonths. That it is remembered at all is due largely to the traveling\nshows and popular novels of the following decades, which transformed a\nfailed enterprise into a legend.",
+   "questions": [
+    {
+     "id": 41,
+     "skill": 1,
+     "question": "What is the main topic of the passage?",
+     "options": [
+      "A. A mail service that lasted a short time",
+      "B. The construction of the telegraph",
+      "C. The training of horses in the West",
+      "D. Popular novels about the American West"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "Todo el texto sigue el origen, el funcionamiento y el fin del Pony Express."
+    },
+    {
+     "id": 42,
+     "skill": 3,
+     "question": "According to the passage, why was St. Joseph chosen as the starting point?",
+     "options": [
+      "A. The company raised its horses there.",
+      "B. It was halfway between two oceans.",
+      "C. Most of the riders lived there.",
+      "D. The railroad went no farther west."
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"St. Joseph, Missouri, where the railroad ended\"."
+    },
+    {
+     "id": 43,
+     "skill": 3,
+     "question": "Why were the stations ten to fifteen miles apart?",
+     "options": [
+      "A. The law required it.",
+      "B. Towns already existed at those points.",
+      "C. A horse could not run fast for a longer distance.",
+      "D. The riders needed to eat and sleep at each one of them."
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"About as far as a horse could gallop without tiring\"."
+    },
+    {
+     "id": 44,
+     "skill": 5,
+     "question": "The word \"he\" in line 12 refers to",
+     "options": [
+      "A. the owner",
+      "B. a horse",
+      "C. a rider",
+      "D. another man"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"After seventy-five miles or more he handed the pouch to another man\": el jinete."
+    },
+    {
+     "id": 45,
+     "skill": 4,
+     "question": "Which of the following is NOT mentioned as something done to save weight or time?",
+     "options": [
+      "A. Riding only in daylight",
+      "B. Changing horses quickly",
+      "C. Using thin paper",
+      "D. Choosing light riders"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "El papel, el peso de los jinetes y el cambio en dos minutos sí aparecen."
+    },
+    {
+     "id": 46,
+     "skill": 10,
+     "question": "The word \"feat\" in line 19 is closest in meaning to",
+     "options": [
+      "A. extremely serious mistake",
+      "B. remarkable achievement",
+      "C. common practice",
+      "D. long journey"
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"As a feat of endurance... was a triumph\": un logro. Ojo: no es \"feet\"."
+    },
+    {
+     "id": 47,
+     "skill": 6,
+     "question": "It can be inferred that the owners of the Pony Express",
+     "options": [
+      "A. had expected to receive money from the government",
+      "B. had once worked as riders",
+      "C. made large profits during the first year of service",
+      "D. owned the first telegraph line"
+     ],
+     "answer": "A",
+     "explicacion_respuesta": "\"The large government contract on which its owners had counted\": contaban con él y nunca llegó."
+    },
+    {
+     "id": 48,
+     "skill": 11,
+     "question": "The word \"blow\" in line 23 is closest in meaning to",
+     "options": [
+      "A. explosion",
+      "B. breath",
+      "C. strong wind",
+      "D. misfortune"
+     ],
+     "answer": "D",
+     "explicacion_respuesta": "\"The final blow\" = el golpe definitivo. \"Strong wind\" es el sentido cotidiano."
+    },
+    {
+     "id": 49,
+     "skill": 3,
+     "question": "What happened two days after the telegraph line was completed?",
+     "options": [
+      "A. The company lowered its prices.",
+      "B. The Pony Express said that it would stop operating.",
+      "C. The first telegraph message was sent to California.",
+      "D. The government offered the company a new contract."
+     ],
+     "answer": "B",
+     "explicacion_respuesta": "\"Two days later the Pony Express announced that it was closing\"."
+    },
+    {
+     "id": 50,
+     "skill": 12,
+     "question": "Where in the passage does the author explain why the Pony Express is still well known?",
+     "options": [
+      "A. Lines 14-17",
+      "B. Lines 21-23",
+      "C. Lines 28-30",
+      "D. Lines 5-6"
+     ],
+     "answer": "C",
+     "explicacion_respuesta": "\"That it is remembered at all is due largely to the traveling shows and popular novels\"."
+    }
+   ]
+  }
+ ]
+}
