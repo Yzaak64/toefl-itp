@@ -65,13 +65,28 @@ pub fn pick(pool: Vec<Item>, p: &Progress) -> (Vec<Item>, Vec<Skill>) {
     order.sort_by(|a, b| a.0.total_cmp(&b.0).then(a.1.cmp(&b.1)));
     let mut out = vec![];
     let mut skills = vec![];
+    let mut sobran = vec![];
     for (_, _, k) in order.into_iter().take(SKILLS) {
         let mut v = by.remove(&k).unwrap();
         data::shuffle(&mut v);
         // Primero las que nunca salieron; después, las más antiguas.
         v.sort_by_key(|i| p.seen.get(&key(&i.q, i.passage.as_deref(), i.audio.as_ref())).copied().unwrap_or(0));
         skills.push(v[0].skill.clone().unwrap());
-        out.extend(v.into_iter().take(EACH));
+        let resto = v.split_off(EACH.min(v.len()));
+        out.extend(v);
+        sobran.push(resto.into_iter());
+    }
+    // Si una habilidad tiene pocas preguntas, se completa con las otras elegidas.
+    while out.len() < SKILLS * EACH {
+        let antes = out.len();
+        for r in &mut sobran {
+            if out.len() < SKILLS * EACH {
+                out.extend(r.next());
+            }
+        }
+        if out.len() == antes {
+            break;
+        }
     }
     data::shuffle(&mut out);
     (out, skills)
@@ -98,7 +113,7 @@ mod tests {
             assert!(skills.iter().any(|s| s.area == "Gramática" && s.skill == "25"));
             assert!(skills.iter().any(|s| s.area == "Lectura" && s.skill == "5"));
             assert!(!skills.iter().any(|s| s.area == "Estructura" && s.skill == "1"));
-            for i in items.iter().filter(|i| i.skill.as_ref().unwrap().skill == "25") {
+            for i in items.iter().filter(|i| i.skill.as_ref().is_some_and(|s| s.area == "Gramática" && s.skill == "25")) {
                 let k = key(&i.q, i.passage.as_deref(), i.audio.as_ref());
                 assert!(vistas.insert(k.clone()), "repetida");
                 p.seen.insert(k, day);

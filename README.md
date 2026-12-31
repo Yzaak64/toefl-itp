@@ -101,5 +101,5 @@ Pruebas: `cargo test`
 ## Publicar una versión
 Cada etiqueta `v*` hace que GitHub Actions pruebe, compile para los cuatro sistemas y cree el release:
 
-    git tag v1.4.0
-    git push origin v1.4.0
+    git tag v1.4.1
+    git push origin v1.4.1

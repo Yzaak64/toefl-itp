@@ -1,6 +1,6 @@
 [package]
 name = "toefl-itp"
-version = "1.4.0"
+version = "1.4.1"
 description = "Simulador y práctica del TOEFL ITP, nativo en Rust"
 edition = "2024"
 rust-version = "1.95"
